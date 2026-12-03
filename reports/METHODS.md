@@ -247,3 +247,33 @@ Rain helps since 2023 and did nothing in 2014-2022, so by the rule used all nigh
 hold in both windows) it doesn't ship. The line already moves for rain in the forecast, and the
 snow overs are too few to trust. The live setup would read rain from the forecast, which is
 less sure than the gamebook, so the real gain would be smaller still. Nothing changes.
+
+## 10. Seventh round: schedule spots, recent seasons, calibration
+
+**Schedule spots for the over/under.** Each added alone to the current setup, refit every week
+(lab/round16_schedule_totals.py). Division games (over 47.9% of 1,791) and night games (48.0% of
+993) do lean under, but the line already prices it:
+
+| Added | 2014-2022 | 2023 on |
+|---|---:|---:|
+| Division game | -0.01 | -0.03 |
+| Night game | -0.01 | +0.02 |
+| Week 13 on | +0.01 | -0.06 |
+| Playoff game | -0.01 | -0.00 |
+| Thursday short week | -0.01 | -0.01 |
+| Denver altitude | -0.01 | -0.01 |
+| Off a bye | -0.01 | -0.00 |
+
+**Should recent seasons count more?** Training with older seasons faded (half-life 3, 5 or 8
+seasons) changes nothing in 2014-2022 (+0.00 to +0.01) and is a little worse since 2023 (-0.01
+to -0.06). Every season keeps the same weight (lab/round17_recency.py).
+
+**Is the chance of an over calibrated?** Close. Calls of 51-53% went over 50.2% of 993 and calls
+of 47-49% went over 44.7% of 535, so if anything the model is a little too cautious (its nudge
+would be about 1.2 times bigger if fitted after the fact). Not changed: the ridge settings tested
+in the fourth round cover this, and fitting the size after the fact would flatter the replay.
+
+**Over calls or under calls?** Neither side carries the edge for good. From 2014 to 2022 the
+under calls won (55% of 969 at any edge) and the over calls didn't (50%); since 2023 it's the
+other way round (overs 58% of 140 at 2 points or more, unders 54% of 171). Both sides stay
+(lab/round17b_sides.py).
