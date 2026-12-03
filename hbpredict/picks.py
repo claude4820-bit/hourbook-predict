@@ -10,6 +10,13 @@ wins, spread, total).
 Rows are updated until kickoff, then frozen, then scored once the result is
 in. first_made_at/first_p keep the first call and made_at the last one, so
 every logged pick is provably from before the game.
+
+Closing-line tracking: first_line/first_market_p keep the line when the first
+call was made, close_line/close_market_p the closing line once the game is
+played, and clv how far the line moved toward the side the first call leaned to
+(points for spread and over/under, percentage points of win chance for who wins).
+A line that keeps moving toward our calls is the fastest sign of a real edge,
+long before win-loss records mean anything.
 - journal/<season>/week-<NN>/<AWAY>-at-<HOME>.md: every expert's call and
   reasoning for one game, and the result once it's played.
 
@@ -37,7 +44,8 @@ ALIASES = {"LAR": "LA", "STL": "LA", "WSH": "WAS", "JAC": "JAX", "LVR": "LV", "O
 
 PICK_COLS = ["game_id", "espn", "season", "week", "kickoff", "home", "away", "question", "line",
              "market_p", "kalshi_p", "p", "pick", "lean", "flag", "agree", "oppose",
-             "first_made_at", "first_p", "made_at", "version", "y", "hit", "ll_brain", "ll_market", "scored_at"]
+             "first_made_at", "first_p", "made_at", "version", "y", "hit", "ll_brain", "ll_market", "scored_at",
+             "first_line", "first_market_p", "close_line", "close_market_p", "clv"]
 EXPERT_COLS = ["game_id", "kickoff", "question", "expert", "status", "p", "nudge", "weight", "why",
                "first_made_at", "first_p", "made_at", "y", "ll", "ll_market", "scored_at"]
 EASTERN = ZoneInfo("America/New_York")
@@ -183,11 +191,50 @@ def upsert(log: pd.DataFrame, new: list[dict], key: list[str], asked_ids: set[st
                 log.at[i, c] = v
             log.at[i, "made_at"] = stamp
         else:
-            adds.append({**r, "first_made_at": stamp, "first_p": r["p"], "made_at": stamp})
+            first = {f"first_{c}": r.get(c) for c in ("line", "market_p") if f"first_{c}" in cols}
+            adds.append({**r, **first, "first_made_at": stamp, "first_p": r["p"], "made_at": stamp})
     if adds:
         add = pd.DataFrame(adds, columns=cols)
         log = pd.concat([log, add], ignore_index=True) if len(log) else add
     return log[cols].reset_index(drop=True)
+
+
+def fill_first(picks: pd.DataFrame, markets: pd.DataFrame | None) -> pd.DataFrame:
+    """For picks logged before first_line existed, take the line from the last market
+    snapshot at or before the first call."""
+    if markets is None or not len(markets) or not len(picks):
+        return picks
+    picks = picks.copy()
+    need = picks.first_line.isna() & picks.first_made_at.notna()
+    if not need.any():
+        return picks
+    m = markets.assign(_at=pd.to_datetime(markets["at"], utc=True))
+    for i, r in picks[need].iterrows():
+        d = m[(m.game_id == r.game_id) & (m._at <= pd.Timestamp(r.first_made_at))]
+        if d.empty:
+            continue
+        z = d.iloc[-1]
+        picks.at[i, "first_line"] = z.total_line if r.question == "totals" else z.spread_line
+        picks.at[i, "first_market_p"] = z.line_home if r.question == "moneyline" else 0.5
+    return picks
+
+
+def clv(question: str, first_p, first_line, first_market_p, close_line, close_market_p):
+    """How far the line moved toward the side the first call leaned to (negative: away from it).
+    Spread and over/under in points; who wins in percentage points of the home team's chance."""
+    try:
+        fp = float(first_p)
+        if question == "moneyline":
+            a, b = float(first_market_p), float(close_market_p)
+            side = 1.0 if fp >= a else -1.0
+            v = side * (b - a) * 100
+        else:
+            a, b = float(first_line), float(close_line)
+            side = 1.0 if fp >= 0.5 else -1.0
+            v = side * (b - a)
+    except (TypeError, ValueError):
+        return None
+    return None if np.isnan(v) else round(v + 0.0, 2)
 
 
 def outcome(g, q: str, line):
@@ -224,8 +271,14 @@ def score(picks: pd.DataFrame, exps: pd.DataFrame, ctx: pd.DataFrame, now: pd.Ti
             continue
         if r.question != "moneyline" and pd.isna(r.line):
             continue
-        y = outcome(games.loc[r.game_id], r.question, r.line)
+        gm = games.loc[r.game_id]
+        y = outcome(gm, r.question, r.line)
         lm = _ll(y, r.market_p) if r.question == "moneyline" and y != "push" else B.LN2
+        picks.at[i, "close_line"] = gm.total_line if r.question == "totals" else gm.spread_line
+        picks.at[i, "close_market_p"] = round(float(gm.market_prob), 4) if r.question == "moneyline" and pd.notna(
+            gm.get("market_prob")) else (0.5 if r.question != "moneyline" else np.nan)
+        picks.at[i, "clv"] = clv(r.question, r.first_p, r.first_line, r.first_market_p,
+                                 picks.at[i, "close_line"], picks.at[i, "close_market_p"])
         picks.at[i, "scored_at"] = iso(now)
         picks.at[i, "y"] = y if y == "push" else str(int(y))
         if y != "push":
@@ -258,6 +311,11 @@ def scorecard(picks: pd.DataFrame, exps: pd.DataFrame) -> dict:
              "confident": {"n": int(len(conf)), "hits": int(conf.hit.astype(float).sum())}}
         if q == "moneyline":
             r["market_hits"] = int(((x.market_p.astype(float) >= 0.5) == (x.y.astype(str) == "1")).sum())
+        c = pd.to_numeric(x.clv, errors="coerce").dropna()
+        if len(c):
+            r["closing_line"] = {"n": int(len(c)), "toward": int((c > 0).sum()), "against": int((c < 0).sum()),
+                                 "avg": round(float(c.mean()), 2),
+                                 "unit": "percentage points" if q == "moneyline" else "points"}
         ex = exps[(exps.question == q) & pd.to_numeric(exps.ll, errors="coerce").notna()]
         r["experts"] = {n: {"n": int(len(z)), "vs_market": round(float((z.ll_market.astype(float) - z.ll.astype(float)).mean() * 100), 3)}
                         for n, z in ex.groupby("expert")}
@@ -305,6 +363,23 @@ def confidence_note(r) -> str:
     return "Low confidence: fewer than two trusted experts agree."
 
 
+def clv_note(r) -> str:
+    """One line on how the line moved between our first call and the close."""
+    v = pd.to_numeric(r.get("clv"), errors="coerce")
+    if pd.isna(v):
+        return ""
+    if r.question == "moneyline":
+        a, b = _pct(r.first_market_p), _pct(r.close_market_p)
+        span = f"the market's {r.home} chance went from {a} at our first call to {b} at kickoff"
+    else:
+        a, b = float(r.first_line), float(r.close_line)
+        span = (f"the line went from {a:g} at our first call to {b:g} at kickoff" if r.question == "totals"
+                else f"the line went from {r.home} {-a:+g} at our first call to {r.home} {-b:+g} at kickoff")
+    if v == 0:
+        return f"Closing line: {span}, no move."
+    return f"Closing line: {span}, {'toward' if v > 0 else 'against'} our first call."
+
+
 def journal_md(game_picks: pd.DataFrame, game_exps: pd.DataFrame, ctx_row, now: pd.Timestamp) -> str:
     r0 = game_picks.iloc[0]
     ko = pd.Timestamp(r0.kickoff)
@@ -347,6 +422,9 @@ def journal_md(game_picks: pd.DataFrame, game_exps: pd.DataFrame, ctx_row, now: 
                 better = float(r.ll_brain) < float(r.ll_market)
                 L += [f"Result: {'hit' if int(float(r.hit)) else 'miss'}, and the brain's chance was "
                       f"{'better' if better else 'worse'} than the market's.", ""]
+            moved = clv_note(r)
+            if moved:
+                L += [moved, ""]
         what = {"moneyline": f"{r.home} wins", "spread": f"{r.home} covers", "totals": "over"}[q]
         L += [f"| Expert | Trust | Chance {what} | Why |", "|---|---:|---:|---|"]
         ex = game_exps[game_exps.question == q].set_index("expert")
@@ -471,6 +549,7 @@ def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: p
     pp, ep = root / "log" / "picks.csv", root / "log" / "experts.csv"
     picks = upsert(load(pp, PICK_COLS), new_p, ["game_id", "question"], ids, now, PICK_COLS)
     exps = upsert(load(ep, EXPERT_COLS), new_e, ["game_id", "question", "expert"], ids, now, EXPERT_COLS)
+    picks = fill_first(picks, markets)
     picks, exps = score(picks, exps, ctx, now)
     qord = {q: i for i, q in enumerate(E.QUESTIONS)}
     eord = {TM.NAME: -2, "brain": -1, **{e.name: i for i, e in enumerate(E.EXPERTS)}}

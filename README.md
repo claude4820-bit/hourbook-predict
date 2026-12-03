@@ -15,7 +15,7 @@ spends money. It runs free on GitHub Actions and publishes one small file that H
 | `reports/totals_model.json` | The weather and injuries model's replay record since 2023, against the line and the brain. |
 | `journal/<season>/week-NN/AWAY-at-HOME.md` | One page per asked game: every expert's call and reason, the brain's pick, and the result. |
 | `reports/REVIEW.md` | The weekly review: each expert's scoreboard against the market, its trust now and 8 weeks ago, and proposed new experts. |
-| `log/picks.csv` | The brain's calls for asked games: first and last call, both from before kickoff, then the result. |
+| `log/picks.csv` | The calls for asked games: first and last call, both from before kickoff, then the result, and how far the line moved toward the first call by kickoff (closing-line value, `clv`). |
 | `log/experts.csv` | Every expert's call for asked games, scored the same way. |
 | `log/markets.csv` | Kalshi and sportsbook prices for the next 8 days of games, saved as they move. |
 | `reports/BACKTEST.md` | The first study: one model per bet type, variables chosen on 2015-2022, tested week by week from 2023. |

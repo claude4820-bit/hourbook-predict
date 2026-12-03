@@ -136,6 +136,46 @@ class Scoring(unittest.TestCase):
         self.assertEqual(P.pick_text("totals", 0.4, "LA", "KC", 42.5), "under 42.5")
 
 
+class ClosingLine(unittest.TestCase):
+    def test_moves_toward_and_against_the_first_call(self):
+        # Over at 42.5, closes 44: the market moved our way by 1.5 points.
+        self.assertEqual(P.clv("totals", 0.55, 42.5, 0.5, 44.0, 0.5), 1.5)
+        self.assertEqual(P.clv("totals", 0.45, 42.5, 0.5, 44.0, 0.5), -1.5)
+        # Home +1.5 (line -1.5) closes home +3 (line -3): worse for a home call, better for an away call.
+        self.assertEqual(P.clv("spread", 0.6, -1.5, 0.5, -3.0, 0.5), -1.5)
+        self.assertEqual(P.clv("spread", 0.4, -1.5, 0.5, -3.0, 0.5), 1.5)
+        # Who wins: we liked the home team more than the market's 47%; it closed at 52%.
+        self.assertEqual(P.clv("moneyline", 0.52, -1.5, 0.47, -1.5, 0.52), 5.0)
+        self.assertIsNone(P.clv("totals", 0.55, None, 0.5, 44.0, 0.5))
+
+    def test_first_line_is_kept_and_backfilled_and_scored(self):
+        with tempfile.TemporaryDirectory() as t:
+            ctx = tiny_ctx(Path(t))
+            g = ctx[ctx.played].iloc[-1]
+            ko = pd.Timestamp(g.kickoff)
+            row = {"game_id": g.game_id, "kickoff": P.iso(ko), "question": "totals", "line": 44.0,
+                   "market_p": 0.5, "p": 0.56, "pick": "over 44"}
+            log = P.upsert(P.load(Path(t) / "none.csv", P.PICK_COLS), [row], ["game_id", "question"],
+                           {g.game_id}, ko - pd.Timedelta(days=2), P.PICK_COLS)
+            self.assertEqual(float(log.first_line.iloc[0]), 44.0)
+            log = P.upsert(log, [{**row, "line": 45.0}], ["game_id", "question"], {g.game_id},
+                           ko - pd.Timedelta(days=1), P.PICK_COLS)
+            self.assertEqual(float(log.first_line.iloc[0]), 44.0)   # the first line stays
+            self.assertEqual(float(log.line.iloc[0]), 45.0)
+            old = log.assign(first_line=np.nan)
+            mk = pd.DataFrame({"at": [P.iso(ko - pd.Timedelta(days=3)), P.iso(ko - pd.Timedelta(hours=1))],
+                               "game_id": g.game_id, "spread_line": 2.5, "total_line": [43.5, 47.0],
+                               "line_home": 0.55})
+            self.assertEqual(float(P.fill_first(old, mk).first_line.iloc[0]), 43.5)  # snapshot before the call
+            picks, _ = P.score(log, P.load(Path(t) / "none2.csv", P.EXPERT_COLS), ctx, ko + pd.Timedelta(days=1))
+            r = picks.iloc[0]
+            self.assertEqual(float(r.close_line), float(g.total_line))
+            self.assertAlmostEqual(float(r.clv), float(g.total_line) - 44.0)
+            self.assertIn("Closing line:", P.clv_note(r))
+            card = P.scorecard(picks, P.load(Path(t) / "none2.csv", P.EXPERT_COLS))
+            self.assertEqual(card["questions"]["totals"]["closing_line"]["n"], 1)
+
+
 class Trust(unittest.TestCase):
     def test_no_evidence_means_no_trust(self):
         D, spoke = np.zeros((10, 3)), np.zeros((10, 3), bool)

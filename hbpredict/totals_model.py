@@ -46,14 +46,30 @@ def method(root: Path) -> str:
     return m if m in METHODS else NAME
 
 
+def kickoff_weather(ctx: pd.DataFrame) -> tuple[pd.Series, pd.Series]:
+    """Temperature and wind as known at kickoff. Played outdoor games use the gamebook's
+    own kickoff reading where it has one, because the archive's strongest wind over the
+    three hours of play is partly measured after kickoff. Upcoming games use the forecast.
+    (Scored both ways from 2023, the replay gained +0.20 with kickoff readings and +0.21
+    with the archive, so the published record does not lean on after-kickoff weather.)"""
+    temp, wind = ctx.temp_f.copy(), ctx.wind_mph.copy()
+    if "temp" in ctx and "wind" in ctx:
+        took = ctx.played & ~ctx.indoor
+        gt, gw = pd.to_numeric(ctx.temp, errors="coerce"), pd.to_numeric(ctx.wind, errors="coerce")
+        temp = temp.mask(took & gt.notna(), gt)
+        wind = wind.mask(took & gw.notna(), gw)
+    return temp, wind
+
+
 def frame(ctx: pd.DataFrame) -> pd.DataFrame:
     """The model's inputs for every game (ctx needs weather and injuries attached)."""
     x = pd.DataFrame(index=ctx.index)
     out = ~ctx.indoor
-    x["temp_f"] = ctx.temp_f
-    x["cold"] = ((ctx.temp_f <= 32) & out).astype(float).where(ctx.temp_f.notna())
-    x["wind_mph"] = ctx.wind_mph
-    x["windy"] = (ctx.wind_mph >= 15).astype(float).where(ctx.wind_mph.notna())
+    temp, wind = kickoff_weather(ctx)
+    x["temp_f"] = temp
+    x["cold"] = ((temp <= 32) & out).astype(float).where(temp.notna())
+    x["wind_mph"] = wind
+    x["windy"] = (wind >= 15).astype(float).where(wind.notna())
     x["dome"] = ctx.indoor.astype(float)
     for c in ("inj_sum_off", "inj_sum_def"):
         x[c] = ctx[c] if c in ctx else np.nan

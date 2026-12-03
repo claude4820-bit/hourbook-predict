@@ -121,3 +121,37 @@ from the build machine. The study already saves line moves going forward (`log/m
 - Track closing-line value for future picks: whether our early calls move the way the line later
   does, which shows skill much faster than wins and losses.
 - Keep testing new ideas one at a time with the same replay.
+
+## 6. Second round (Dec 3, early morning)
+
+Same honest replay, same chance checks. Nothing here changes who wins or the spread.
+
+**Calibration.** When the closing line says 60%, the favourite wins about 60% of the time: every
+band from 20% to 80% is within 2.5 points (5,061 games since 2008). The brain is the same within
+noise. Stretching or squeezing the chances, fit on earlier seasons only, gained +0.02 (2014-2022)
+and +0.04 (2023 on), both well inside the noise. Nothing to fix.
+
+**A pre-game starting quarterback.** The closing line already knows who starts, because the
+inactive list comes out 90 minutes before kickoff. Before that, a guess from the free nflverse
+depth chart (the QB listed first 3 hours before kickoff) and the injury report (last week's
+starter listed Out or Doubtful) caught 106 of the 121 starter changes in 2025-26, and 106 of its
+124 flags were right (85%). Adding "a new starting QB" to the over/under model:
+
+| | 2014-2022 | 2023 on | All |
+|---|---:|---:|---:|
+| Real starter | +0.04 (p 0.08) | +0.03 (p 0.29) | +0.04 (p 0.08) |
+| Pre-game guess (with its error rate) | +0.02 (p 0.13) | +0.03 (p 0.26) | +0.03 (p 0.11) |
+
+It points the right way (games with two new starters went over 44% of the time, against 50%
+with none) but does not clear the bar, so it stays out. The guess is ready if a later test
+clears it.
+
+**Kickoff-time weather.** The published replay used weather measured during the game (the
+strongest wind over the three hours of play) for recent games. Scored again with only the
+gamebook's kickoff readings, it gains +0.20 against +0.21: the record does not lean on weather
+nobody knew before kickoff. The model now uses kickoff readings for past games.
+
+**Closing-line value.** Every pick now keeps the line at its first call, the closing line, and
+how far the line moved toward the first call (`clv` in `log/picks.csv`, totals in
+`log/scorecard.json`, one line in each game's journal). If the line keeps moving toward our
+calls, that is evidence of an edge long before wins and losses can show one.
