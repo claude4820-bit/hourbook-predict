@@ -2,23 +2,23 @@
  "n": 1027,
  "vs_market": 0.204,
  "se": 0.137,
- "all_picks_hit": 0.5316,
+ "all_picks_hit": 0.5307,
  "confident": {
-  "n": 126,
+  "n": 124,
   "won": 72
  },
  "seasons_up": 3,
  "seasons": 4,
  "by_season": {
-  "2023": 0.484,
+  "2023": 0.487,
   "2024": -0.247,
-  "2025": 0.355,
-  "2026": 0.233
+  "2025": 0.356,
+  "2026": 0.231
  },
  "vs_brain": {
   "n": 1027,
-  "gain": 0.153,
-  "se": 0.167
+  "gain": 0.151,
+  "se": 0.168
  },
  "method_in_use": "weather_injuries"
 }

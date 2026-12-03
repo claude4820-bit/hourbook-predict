@@ -1,6 +1,6 @@
 # KC at LA, 2026 week 13
 
-Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 3:09 AM ET, first Wed Dec 2, 9:12 PM ET.
+Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 3:28 AM ET, first Wed Dec 2, 9:12 PM ET.
 
 ## Who wins
 

@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-03T08:09:33Z",
+ "generated": "2026-12-03T08:28:22Z",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -9,7 +9,7 @@
    "kickoff": "2026-12-04T01:15:00Z",
    "home": "LA",
    "away": "KC",
-   "made_at": "2026-12-03T08:09:33Z",
+   "made_at": "2026-12-03T08:28:22Z",
    "frozen": false,
    "journal": "journal/2026/week-13/KC-at-LA.md",
    "moves": {
@@ -62,7 +62,7 @@
     "line": -1.5
    },
    "totals": {
-    "p": 0.5246,
+    "p": 0.5245,
     "pick": "over 42.5",
     "flag": "low",
     "line": 42.5
@@ -82,19 +82,19 @@
    "n": 1032,
    "brain_acc": 0.686,
    "market_acc": 0.6793,
-   "vs_market": 0.14,
+   "vs_market": 0.139,
    "confident": {
-    "n": 64,
+    "n": 63,
     "won": 38
    }
   },
   "spread": {
    "n": 1008,
-   "hit": 0.498
+   "hit": 0.5069
   },
   "totals": {
    "n": 1027,
-   "hit": 0.5316,
+   "hit": 0.5307,
    "by": "weather_injuries"
   }
  },
