@@ -135,16 +135,21 @@ and +0.04 (2023 on), both well inside the noise. Nothing to fix.
 inactive list comes out 90 minutes before kickoff. Before that, a guess from the free nflverse
 depth chart (the QB listed first 3 hours before kickoff) and the injury report (last week's
 starter listed Out or Doubtful) caught 106 of the 121 starter changes in 2025-26, and 106 of its
-124 flags were right (85%). Adding "a new starting QB" to the over/under model:
+124 flags were right (85%).
 
-| | 2014-2022 | 2023 on | All |
+The pattern is mostly at home: when the home team starts a new quarterback the game went over
+43% of the time (593 games since 2008), against 50% with no new starter. Ten of the last 13
+seasons lean that way. Adding the two quarterback variables (new starters in the game, and away
+minus home) to the over/under model, refit every week:
+
+| | 2014-2022 | 2023 on | 2014 on |
 |---|---:|---:|---:|
-| Real starter | +0.04 (p 0.08) | +0.03 (p 0.29) | +0.04 (p 0.08) |
-| Pre-game guess (with its error rate) | +0.02 (p 0.13) | +0.03 (p 0.26) | +0.03 (p 0.11) |
+| Real starter | +0.08 (p 0.02) | +0.11 (p 0.07) | +0.09 (p 0.008, 9 of 13 seasons) |
+| Guess, with its error rate added at random | +0.06 (p 0.05) | +0.15 (p 0.02) | +0.08 (p 0.005) |
+| The actual guess, 2025-26 only (464 games) | | | +0.00 (real starter on the same games +0.09) |
 
-It points the right way (games with two new starters went over 44% of the time, against 50%
-with none) but does not clear the bar, so it stays out. The guess is ready if a later test
-clears it.
+It is the strongest idea left, but the one direct test of the real guess shows nothing yet, so it
+is not the default. (A version with only "new starters in the game" added about half as much.)
 
 **Kickoff-time weather.** The published replay used weather measured during the game (the
 strongest wind over the three hours of play) for recent games. Scored again with only the
