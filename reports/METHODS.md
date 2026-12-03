@@ -316,7 +316,7 @@ The over/under default's calls since 2014, replayed in kickoff order at the usua
 
 Confident calls by season, in units: 2014 +0.9, 2015 +0.8, 2016 -2.0, 2017 -2.5, 2018 +6.9,
 2019 +0.8, 2020 -4.5, 2021 +3.9, 2022 +6.3, 2023 +4.2, 2024 -8.6, 2025 +2.8, 2026 so far +7.8
-(13 of 17). The worst drawdown ran from the 2023 peak to late October 2025.
+(13 of 17). The worst drawdown ran from late December 2023 to late October 2025, almost two seasons.
 
 Staking a fraction of the Kelly amount from the model's own chance, set at the start of each
 week: a quarter of Kelly averaged 1% of the bankroll a bet and grew 100 to 116, with a worst
