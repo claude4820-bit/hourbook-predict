@@ -106,9 +106,10 @@ def pick_text(q: str, p: float, home: str, away: str, line) -> str:
     return f"{'over' if p >= 0.5 else 'under'} {line:g}"
 
 
-def apply_totals(calls: list[dict], model_calls: dict, ctx: pd.DataFrame) -> list[dict]:
+def apply_totals(calls: list[dict], model_calls: dict, ctx: pd.DataFrame, trial: dict | None = None) -> list[dict]:
     """Over/under from the weather and injuries model. The brain's call stays on record as the
-    expert "brain" (no say in the pick), so the old way keeps being scored."""
+    expert "brain" (no say in the pick), so the old way keeps being scored. trial: the starting-QB
+    trial model's calls, logged the same way."""
     out = []
     for c in calls:
         tm = model_calls.get(ctx.game_id[c["i"]]) if c["question"] == "totals" else None
@@ -120,8 +121,13 @@ def apply_totals(calls: list[dict], model_calls: dict, ctx: pd.DataFrame) -> lis
                "why": "the blend of the experts below", "nudge": round(lo(c["p"]), 4), "weight": 0.0}
         new = {"expert": TM.NAME, "label": TM.LABEL, "status": "live", "p": tm["p"], "why": tm["why"],
                "nudge": round(lo(tm["p"]), 4), "weight": 1.0}
+        extra = []
+        tq = (trial or {}).get(ctx.game_id[c["i"]])
+        if tq is not None:
+            extra = [{"expert": TM.TRIAL, "label": TM.TRIAL_LABEL, "status": "trial", "p": tq["p"],
+                      "why": tq["why"], "nudge": round(lo(tq["p"]), 4), "weight": 0.0}]
         out.append({**c, "p": tm["p"], "confident": bool(tm["confident"]), "agree": TM.NAME, "oppose": "",
-                    "calls": [new, old] + c["calls"], "method": TM.NAME})
+                    "calls": [new] + extra + [old] + c["calls"], "method": TM.NAME})
     return out
 
 
@@ -428,7 +434,8 @@ def journal_md(game_picks: pd.DataFrame, game_exps: pd.DataFrame, ctx_row, now: 
         what = {"moneyline": f"{r.home} wins", "spread": f"{r.home} covers", "totals": "over"}[q]
         L += [f"| Expert | Trust | Chance {what} | Why |", "|---|---:|---:|---|"]
         ex = game_exps[game_exps.question == q].set_index("expert")
-        for name, label in ((TM.NAME, TM.LABEL + " (makes the call)"), ("brain", "Brain (the old way, for the record)")):
+        for name, label in ((TM.NAME, TM.LABEL + " (makes the call)"), (TM.TRIAL, TM.TRIAL_LABEL),
+                            ("brain", "Brain (the old way, for the record)")):
             if name in ex.index:
                 z = ex.loc[name]
                 res = ""
@@ -535,7 +542,8 @@ def public_json(picks: pd.DataFrame, exps: pd.DataFrame, card: dict, sb: dict | 
 def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: pd.DataFrame | None,
         kalshi_now: dict, sb: dict | None, now: pd.Timestamp | None = None, log=print,
         totals: dict | None = None) -> dict:
-    """totals: {"method", "x" (totals_model.frame), "record"} to call over/under with the model."""
+    """totals: {"method", "x" (totals_model.frame), "record"} to call over/under with the model;
+    optional "starters" (starters.by_game) for the starting-QB trial and "starters_card"."""
     now = now or now_utc()
     asked, week, bad = read_ask(root / "ask.txt")
     idx, missing = asked_rows(ctx, asked, week, now)
@@ -543,7 +551,8 @@ def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: p
     calls = B.live_calls(ctx, idx, selected, markets, weights) if len(idx) else []
     use_model = bool(totals) and totals.get("method") == TM.NAME
     if use_model and calls:
-        calls = apply_totals(calls, TM.live(ctx, idx, totals.get("x")), ctx)
+        trial = TM.live_trial(ctx, idx, totals.get("x"), totals.get("starters") or {})
+        calls = apply_totals(calls, TM.live(ctx, idx, totals.get("x")), ctx, trial)
     new_p, new_e = calls_to_rows(ctx, calls, kalshi_now, tag)
     ids = set(ctx.loc[idx, "game_id"])
     pp, ep = root / "log" / "picks.csv", root / "log" / "experts.csv"
@@ -552,7 +561,7 @@ def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: p
     picks = fill_first(picks, markets)
     picks, exps = score(picks, exps, ctx, now)
     qord = {q: i for i, q in enumerate(E.QUESTIONS)}
-    eord = {TM.NAME: -2, "brain": -1, **{e.name: i for i, e in enumerate(E.EXPERTS)}}
+    eord = {TM.NAME: -3, TM.TRIAL: -2, "brain": -1, **{e.name: i for i, e in enumerate(E.EXPERTS)}}
     picks = picks.assign(_q=picks.question.map(qord)).sort_values(["kickoff", "game_id", "_q"]).drop(columns="_q")
     exps = exps.assign(_q=exps.question.map(qord), _e=exps.expert.map(eord)).sort_values(
         ["kickoff", "game_id", "_q", "_e"]).drop(columns=["_q", "_e"])
@@ -560,6 +569,8 @@ def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: p
     picks.to_csv(pp, index=False)
     exps.to_csv(ep, index=False)
     card = scorecard(picks, exps)
+    if totals and totals.get("starters_card"):
+        card["starters"] = totals["starters_card"]
     B.save_json(root / "log" / "scorecard.json", card)
     write_journal(root, picks, exps, ctx, now)
     pub = public_json(picks, exps, card, sb, now, missing, bad, root,

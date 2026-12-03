@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from hbpredict import brain as B, data, experts as E, injuries as I, kalshi, picks as P, ratings as R  # noqa: E402
-from hbpredict import totals_model as TM, variables as V, weather  # noqa: E402
+from hbpredict import starters as S, totals_model as TM, variables as V, weather  # noqa: E402
 
 
 def tiny_games(path: Path, n_weeks: int = 10, unplayed_last: bool = True) -> Path:
@@ -313,6 +313,53 @@ class TotalsMethod(unittest.TestCase):
         self.assertEqual([c["expert"] for c in t["calls"][:2]], [TM.NAME, "brain"])
         self.assertEqual(t["calls"][1]["p"], 0.52)
         self.assertIs(out[1], calls[1])
+
+
+class Starters(unittest.TestCase):
+    def test_guess_from_report_and_depth_chart(self):
+        with tempfile.TemporaryDirectory() as t:
+            ctx = tiny_ctx(Path(t))
+            now = ctx[~ctx.played].kickoff.min() - pd.Timedelta(days=1)
+            wk = int(ctx[~ctx.played].week.iloc[0])
+            report = pd.DataFrame({"season": [2020], "week": [wk], "team": ["KC"], "gsis_id": ["qb-KC"],
+                                   "report_status": ["Out"]})
+            dc = pd.DataFrame({"team": ["BUF", "MIA"], "gsis_id": ["qb-BUF", "backup-MIA"], "name": ["A", "B"],
+                               "dt": [now, now]})
+            g = S.guess(ctx, now, report, dc).set_index("team")
+            self.assertEqual(int(g.loc["KC", "new"]), 1)     # last starter listed Out
+            self.assertEqual(int(g.loc["MIA", "new"]), 1)    # depth chart has someone else first
+            self.assertEqual(int(g.loc["BUF", "new"]), 0)    # same man as last game
+            self.assertIn("listed Out", g.loc["KC", "why"])
+            path = Path(t) / "starters.csv"
+            log = S.record(path, g.reset_index(), ctx, now)
+            self.assertEqual(len(log), 4)
+            later = ctx[~ctx.played].kickoff.min() + pd.Timedelta(hours=1)
+            log = S.record(path, g.reset_index().assign(new=0), ctx, later)  # after kickoff: frozen
+            self.assertEqual(int(log.set_index("team").loc["KC", "new"]), 1)
+            self.assertEqual(S.scorecard(log)["checked"], 0)  # not played yet
+
+    def test_trial_model_is_logged_without_a_say(self):
+        with tempfile.TemporaryDirectory() as t:
+            ctx = tiny_ctx(Path(t))
+            idx = ctx.index[~ctx.played]
+            x = TM.frame(ctx)
+            x.loc[x.usable, "qb_new_any"] = np.tile([0.0, 1.0], int(x.usable.sum()) // 2 + 1)[: int(x.usable.sum())]
+            big = pd.concat([x[x.usable]] * 30 + [x[~x.usable]])  # enough rows to fit
+            ctx2 = ctx.loc[big.index].reset_index(drop=True)
+            big = big.reset_index(drop=True)
+            idx2 = ctx2.index[~ctx2.played]
+            g = {ctx2.game_id[i]: {"home": {"team": ctx2.home[i], "new": 1, "why": "x"},
+                                   "away": {"team": ctx2.away[i], "new": 0, "why": "y"}} for i in idx2}
+            tr = TM.live_trial(ctx2, idx2, big, g)
+            self.assertTrue(tr)
+            self.assertTrue(all(v["why"].startswith("Starting QBs:") for v in tr.values()))
+            calls = [{"i": idx2[0], "question": "totals", "p": 0.5, "calls": [], "confident": False,
+                      "agree": "", "oppose": ""}]
+            out = P.apply_totals(calls, {ctx2.game_id[idx2[0]]: {"p": 0.55, "confident": True, "why": "w"}}, ctx2, tr)
+            names = [c["expert"] for c in out[0]["calls"]]
+            self.assertEqual(names, [TM.NAME, TM.TRIAL, "brain"])
+            self.assertEqual(out[0]["p"], 0.55)               # the trial has no say in the pick
+            self.assertEqual(out[0]["calls"][1]["weight"], 0.0)
 
 
 class EndToEnd(unittest.TestCase):

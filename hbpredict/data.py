@@ -27,6 +27,7 @@ COLS = [
     "spread_line", "total_line", "div_game", "roof", "surface", "temp", "wind",
     "away_qb_id", "home_qb_id", "away_coach", "home_coach", "referee", "stadium_id",
 ]
+OPTIONAL = ["away_qb_name", "home_qb_name"]  # kept when the file has them
 
 
 def kickoff_utc(gameday: str, gametime) -> pd.Timestamp:
@@ -41,7 +42,7 @@ def load(path_or_url: str = GAMES_URL) -> pd.DataFrame:
     missing = [c for c in COLS if c not in raw.columns]
     if missing:
         raise ValueError(f"games file is missing columns: {missing}")
-    g = raw[COLS].copy()
+    g = raw[COLS + [c for c in OPTIONAL if c in raw.columns]].copy()
     g["home"] = g.home_team.replace(FRANCHISE)
     g["away"] = g.away_team.replace(FRANCHISE)
     g["neutral"] = g.location.eq("Neutral")

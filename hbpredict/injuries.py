@@ -89,9 +89,10 @@ def load_cache(path: Path) -> pd.DataFrame:
     return pd.DataFrame(columns=COLS)
 
 
-def update(path: Path, season_now: int, log=print) -> pd.DataFrame:
+def update(path: Path, season_now: int, log=print, keep: dict | None = None) -> pd.DataFrame:
     """Work out any missing past season and refresh the current one. Keeps what it has if a
-    download fails, so a bad day at the source never stops a run."""
+    download fails, so a bad day at the source never stops a run. keep: gets the current
+    season's raw report (the starting-QB guess reads it)."""
     cache = load_cache(path)
     have = set(pd.to_numeric(cache.season, errors="coerce").dropna().astype(int))
     todo = [s for s in range(FIRST_SEASON, season_now + 1) if s not in have or s == season_now]
@@ -103,6 +104,8 @@ def update(path: Path, season_now: int, log=print) -> pd.DataFrame:
             log(f"injuries: no {s} report file, keeping what we have")
             continue
         inj["season"] = s
+        if keep is not None and s == season_now:
+            keep[s] = inj
         for y in (s - 2, s - 1, s):  # a player's share can come from up to two seasons back
             if y >= FIRST_SEASON and y not in snaps:
                 snaps[y] = _get_csv("snap_counts", y)

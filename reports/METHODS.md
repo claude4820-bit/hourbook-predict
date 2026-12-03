@@ -177,3 +177,8 @@ week, scored game for game. None holds in both windows, so nothing else changes:
 
 The spread ideas that looked good in older seasons all turned in 2023 on, which is the pattern a
 market that learns from its own past leaves behind.
+
+**What runs live from the second round.** The pre-game starting-QB guess now runs every time
+(`hbpredict/starters.py`, `log/starters.csv`), and an over/under model that uses it is logged
+next to the real call as a trial with no say. Once enough games are played, its record and the
+guess's hit rate show whether it should take over.

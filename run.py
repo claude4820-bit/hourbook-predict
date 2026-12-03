@@ -14,7 +14,8 @@
 6. The weather and injuries model, which calls over/under (method.json picks the
    way; "brain" goes back to the brain's blend). Replayed week by week from 2023
    into reports/totals_model.json.
-7. Calls for the games in ask.txt: log/picks.csv, log/experts.csv, the
+7. Who starts at quarterback (a pre-game guess, log/starters.csv), then calls
+   for the games in ask.txt: log/picks.csv, log/experts.csv, the
    journal, and public/nfl.json for Hourbook.
 """
 from __future__ import annotations
@@ -30,7 +31,7 @@ sys.path.insert(0, str(ROOT))
 
 import pandas as pd  # noqa: E402
 
-from hbpredict import (backtest, brain, data, experts, injuries, kalshi, picks, report,  # noqa: E402
+from hbpredict import (backtest, brain, data, experts, injuries, kalshi, picks, report, starters,  # noqa: E402
                        totals_model, variables as V, weather)
 
 
@@ -47,6 +48,7 @@ def main(argv=None) -> int:
     ap.add_argument("--no-weather", action="store_true")
     ap.add_argument("--no-markets", action="store_true", help="skip the Kalshi price snapshot")
     ap.add_argument("--no-injuries", action="store_true", help="use saved injury reports only")
+    ap.add_argument("--no-starters", action="store_true", help="skip the depth chart download")
     ap.add_argument("--force", action="store_true", help="rebuild the first study and the brain")
     ap.add_argument("--max-weather-calls", type=int, default=3000)
     ap.add_argument("--weather-minutes", type=float, default=12.0,
@@ -59,7 +61,8 @@ def main(argv=None) -> int:
                                                                                     minutes=a.weather_minutes)
     g = weather.attach(g, cache)
     ipath = ROOT / "data" / "injuries.csv"
-    itab = injuries.load_cache(ipath) if a.no_injuries else injuries.update(ipath, int(g.season.max()))
+    raw = {}
+    itab = injuries.load_cache(ipath) if a.no_injuries else injuries.update(ipath, int(g.season.max()), keep=raw)
     g = injuries.attach(g, itab)
     ctx = V.build_context(g)
     through = str(g[g.played].gameday.max())
@@ -132,9 +135,14 @@ def main(argv=None) -> int:
     print(f"totals: {how}; model replay since {totals_model.SCORE_FROM}: {rec['vs_market']:+.3f} vs the line "
           f"over {rec['n']} games, confident {rec['confident']['won']}/{rec['confident']['n']}")
 
-    # 7. Calls for the asked games.
+    # 7. Who starts at quarterback (a guess, for the trial over/under model), then the calls.
+    season = int(g.season.max())
+    sg = starters.guess(ctx, now, raw.get(season), None if a.no_starters else starters.depth_chart_qb1(season))
+    slog = starters.record(ROOT / "log" / "starters.csv", sg, ctx, now)
+    print(f"starters: {int(sg.new.sum()) if len(sg) else 0} new starters guessed in {len(sg)} team-games")
     picks.run(ctx, ROOT, selected, state.get("weights", {}), markets, kalshi_now, sb, now=now,
-              totals={"method": how, "x": tx, "record": rec})
+              totals={"method": how, "x": tx, "record": rec, "starters": starters.by_game(sg),
+                      "starters_card": starters.scorecard(slog)})
     return 0
 
 

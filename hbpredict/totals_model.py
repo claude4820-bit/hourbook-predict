@@ -14,6 +14,10 @@ flip) and nudges from:
 One logistic regression, strongly shrunk toward the line (ridge 1000), refit every week on
 every earlier game. The old way, the brain's blend of experts, stays available: set
 "totals" to "brain" in method.json.
+
+A trial version adds the starting quarterback (new starters in the game, and away minus
+home), trained on who actually started and called with the pre-game guess (starters.py).
+It is logged next to the real call with no say in it, so it builds a live record.
 """
 from __future__ import annotations
 
@@ -35,6 +39,9 @@ SCORE_FROM = 2023
 EDGE = 0.03
 FEATURES = ["temp_f", "cold", "wind_mph", "windy", "dome", "inj_sum_off", "inj_sum_def",
             "pts_total_120", "pts_total_300", "total_line"]
+TRIAL = "qb_trial"
+TRIAL_LABEL = "Weather, injuries and starting QB (trial)"
+QB_FEATURES = ["qb_new_any", "qb_change"]
 
 
 def method(root: Path) -> str:
@@ -76,6 +83,9 @@ def frame(ctx: pd.DataFrame) -> pd.DataFrame:
     x["pts_total_120"] = ratings.expected_total(ctx, 120, from_season=TRAIN_FROM)
     x["pts_total_300"] = ratings.expected_total(ctx, 300, from_season=TRAIN_FROM)
     x["total_line"] = ctx.total_line
+    if "home_qb_new" in ctx:
+        x["qb_new_any"] = ctx.home_qb_new + ctx.away_qb_new
+        x["qb_change"] = ctx.away_qb_new - ctx.home_qb_new
     pts = ctx.home_score + ctx.away_score
     x["y"] = np.where(pts > ctx.total_line, 1.0, np.where(pts < ctx.total_line, 0.0, np.nan))
     x["usable"] = ctx.played & ctx.total_line.notna() & x.y.notna() & ctx.season.ge(TRAIN_FROM)
@@ -83,12 +93,12 @@ def frame(ctx: pd.DataFrame) -> pd.DataFrame:
     return x
 
 
-def fit(x: pd.DataFrame, rows) -> Logit | None:
+def fit(x: pd.DataFrame, rows, extra: list[str] | None = None) -> Logit | None:
     tr = x[rows & x.usable]
     if len(tr) < 500:
         return None
     # A variable that is mostly missing in training (rain, injuries before 2012) stays out.
-    cols = [c for c in FEATURES if tr[c].notna().mean() > 0.5]
+    cols = [c for c in FEATURES + (extra or []) if c in tr and tr[c].notna().mean() > 0.5]
     return Logit(cols, ridge=RIDGE, intercept=True).fit(tr, tr.y.to_numpy())
 
 
@@ -182,4 +192,30 @@ def live(ctx: pd.DataFrame, idx, x: pd.DataFrame | None = None) -> dict:
         p = float(mdl.predict(row)[0])
         known = bool(ctx.inj_known[i]) if "inj_known" in ctx else False
         out[ctx.game_id[i]] = {"p": p, "confident": abs(p - 0.5) >= EDGE, "why": why(mdl, row, known)}
+    return out
+
+
+def live_trial(ctx: pd.DataFrame, idx, x: pd.DataFrame | None, guesses: dict) -> dict:
+    """The trial model's calls: {game_id: {"p", "why"}}. guesses: starters.by_game()."""
+    x = frame(ctx) if x is None else x
+    if not guesses or "qb_new_any" not in x:
+        return {}
+    mdl = fit(x, x.usable, QB_FEATURES)
+    if mdl is None or not set(QB_FEATURES) <= set(mdl.names):
+        return {}
+    out = {}
+    for i in idx:
+        gs = guesses.get(ctx.game_id[i])
+        if pd.isna(ctx.total_line[i]) or not gs or "home" not in gs or "away" not in gs:
+            continue
+        row = x.loc[[i]].copy()
+        h, a = float(gs["home"]["new"]), float(gs["away"]["new"])
+        row["qb_new_any"], row["qb_change"] = h + a, a - h
+        p = float(mdl.predict(row)[0])
+        push = dict(zip(mdl.names, mdl.drivers(row)[0]))
+        qb = push.get("qb_new_any", 0.0) + push.get("qb_change", 0.0)
+        who = "; ".join(f"{gs[s]['team']}: {gs[s]['why']}" for s in ("away", "home"))
+        if h or a:
+            who += f" \u2192 {'over' if qb > 0 else 'under'}"
+        out[ctx.game_id[i]] = {"p": p, "why": f"Starting QBs: {who}"}
     return out

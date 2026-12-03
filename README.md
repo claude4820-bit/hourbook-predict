@@ -17,6 +17,7 @@ spends money. It runs free on GitHub Actions and publishes one small file that H
 | `reports/REVIEW.md` | The weekly review: each expert's scoreboard against the market, its trust now and 8 weeks ago, and proposed new experts. |
 | `log/picks.csv` | The calls for asked games: first and last call, both from before kickoff, then the result, and how far the line moved toward the first call by kickoff (closing-line value, `clv`). |
 | `log/experts.csv` | Every expert's call for asked games, scored the same way. |
+| `log/starters.csv` | Who we guess starts at quarterback for each team in the next 8 days, frozen at kickoff and checked after the game. |
 | `log/markets.csv` | Kalshi and sportsbook prices for the next 8 days of games, saved as they move. |
 | `reports/BACKTEST.md` | The first study: one model per bet type, variables chosen on 2015-2022, tested week by week from 2023. |
 | `public/nfl.json` | The file Hourbook reads. |
@@ -42,6 +43,9 @@ spends money. It runs free on GitHub Actions and publishes one small file that H
    and nudges from wind, cold, injuries (`hbpredict/injuries.py`) and opponent-adjusted scoring ratings
    (`hbpredict/ratings.py`). The brain's own totals call is still logged as the expert "brain", so the
    old way keeps a record. To go back, set `"totals": "brain"` in `method.json`.
+   A trial version that also knows the likely starting quarterback (`hbpredict/starters.py`: last
+   game's starter on the injury report, or someone else first on the depth chart) is logged next to
+   it with no say, so it builds a live record before anyone trusts it.
 5. **Honest replay**: experts are replayed week by week from 2021 and the brain from 2023, each week
    using only games played before it, so the review shows what it would really have done.
 6. **Every run** (about hourly once the repo is public, every 2 hours before that): fetch new results,
@@ -63,6 +67,8 @@ switched to `"live"` after the review shows it beating the market. Ideas waiting
 - Injury reports and playing time: [nflverse-data](https://github.com/nflverse/nflverse-data) releases
   (`injuries`, `snap_counts`), from 2012. Past seasons are worked out once into `data/injuries.csv`;
   the current season is refreshed every run.
+- Depth charts: [nflverse-data](https://github.com/nflverse/nflverse-data) releases (`depth_charts`), read
+  from the newest daily snapshot each run (only the first rows of the file are downloaded).
 - The bake-off in `lab/` also used nflverse play-by-play (2006 on). It isn't needed for the live picks.
 
 ## Running it yourself
