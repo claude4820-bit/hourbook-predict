@@ -83,8 +83,10 @@ def main(argv=None) -> int:
     bpath = ROOT / "model" / "brain.json"
     state = read_json(bpath)
     sel_hash = hashlib.sha256(json.dumps(selected, sort_keys=True).encode()).hexdigest()[:10]
+    # Rebuild when results, experts, variables or the weather history change. While
+    # weather history is still filling in, rebuild at most once per 100 new games.
     want = {"data_through": through, "experts_version": experts.VERSION,
-            "variables_version": V.VERSION, "selected": sel_hash}
+            "variables_version": V.VERSION, "selected": sel_hash, "weather_archive": archive // 100}
     if a.force or any(state.get(k) != v for k, v in want.items()) or "weights" not in state:
         table = brain.replay(ctx, selected, markets)
         br, hist_w = brain.brain_replay(table)
