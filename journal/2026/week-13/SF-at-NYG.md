@@ -1,6 +1,6 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:18 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:31 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -53,15 +53,15 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather and injuries model (makes the call) | 1.00 | 46% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Weather 49 F, wind 10 mph → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 47% | Starting QBs: SF: the depth chart has Brock Purdy first; Mac Jones started last game; NYG: J.J. McCarthy expected to start → over |
 | Brain (the old way, for the record) | 0.00 | 50% | the blend of the experts below |
-| Recent form | 0.37 | 50% | Point margin this season -8.8 → over; Point margin, last 8 games -5.0 → under |
+| Recent form | 0.39 | 50% | Point margin this season -8.8 → over; Point margin, last 8 games -5.0 → under |
 | Scoring trends | 0.00 | 49% | Both teams' recent totals vs their lines +5.0 → under |
 | Head to head | 0.00 | 49% | Head-to-head margin, last 5 meetings -12 → under; Head-to-head wins, last 5 meetings -0.30 → over |
 | Rest and schedule | 0.00 | 51% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 51% | West coast team in an early East game +1.0 → under; Time zones traveled (away minus home) +3.0 → over |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.50 | 52% | New starting QB (away minus home) +1.0 → over; New starting QBs in the game +1.0 → under |
-| Everything model | 0.49 | 47% | Wind (mph) +10 → under |
+| Quarterbacks and coaches | 0.52 | 52% | New starting QB (away minus home) +1.0 → over; New starting QBs in the game +1.0 → under |
+| Everything model | 0.52 | 48% | Wind (mph) +10 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

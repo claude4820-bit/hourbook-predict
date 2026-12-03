@@ -363,47 +363,41 @@
   "totals": {
    "label": "Total points (over/under)",
    "selected": [
-    "wind",
-    "windy",
-    "dome",
-    "rainy"
+    "wind"
    ],
    "selected_labels": [
-    "Wind (mph)",
-    "Windy (15 mph or more)",
-    "Indoors (dome or closed roof)",
-    "Real rain (over 1 mm)"
+    "Wind (mph)"
    ],
    "models": {
     "ai": {
      "n": 1027,
-     "acc": 0.5394,
-     "brier": 0.2482,
-     "logloss": 0.6896,
+     "acc": 0.52,
+     "brier": 0.2492,
+     "logloss": 0.6916,
      "by_season": {
       "2023": {
        "n": 281,
        "acc": 0.5302,
-       "brier": 0.2439,
-       "logloss": 0.6808
+       "brier": 0.2469,
+       "logloss": 0.6869
       },
       "2024": {
        "n": 282,
-       "acc": 0.4787,
-       "brier": 0.2553,
-       "logloss": 0.7039
+       "acc": 0.4574,
+       "brier": 0.2529,
+       "logloss": 0.699
       },
       "2025": {
        "n": 285,
-       "acc": 0.5684,
-       "brier": 0.2475,
-       "logloss": 0.6882
+       "acc": 0.5228,
+       "brier": 0.2495,
+       "logloss": 0.6921
       },
       "2026": {
        "n": 179,
-       "acc": 0.6034,
-       "brier": 0.245,
-       "logloss": 0.6832
+       "acc": 0.5978,
+       "brier": 0.2467,
+       "logloss": 0.6866
       }
      }
     },
@@ -443,40 +437,40 @@
    "ai_bands": [
     {
      "band": "50-55%",
-     "n": 829,
-     "expected": 0.519,
-     "hit": 0.536
+     "n": 963,
+     "expected": 0.521,
+     "hit": 0.516
     },
     {
      "band": "55-60%",
-     "n": 149,
-     "expected": 0.567,
-     "hit": 0.537
+     "n": 63,
+     "expected": 0.562,
+     "hit": 0.571
     },
     {
      "band": "60-70%",
-     "n": 49,
-     "expected": 0.632,
-     "hit": 0.612
+     "n": 1,
+     "expected": 0.601,
+     "hit": 1.0
     }
    ],
    "ai_picks": {
     "n": 1027,
-    "won": 554,
-    "lost": 473,
-    "hit": 0.5394
+    "won": 534,
+    "lost": 493,
+    "hit": 0.52
    },
    "ai_picks_55": {
-    "n": 198,
-    "won": 110,
-    "lost": 88,
-    "hit": 0.5556
+    "n": 64,
+    "won": 37,
+    "lost": 27,
+    "hit": 0.5781
    },
    "ai_picks_60": {
-    "n": 49,
-    "won": 30,
-    "lost": 19,
-    "hit": 0.6122
+    "n": 1,
+    "won": 1,
+    "lost": 0,
+    "hit": 1.0
    }
   },
   "props": {
@@ -492,25 +486,25 @@
    "models": {
     "ai": {
      "n": 2044,
-     "acc": 0.5323,
+     "acc": 0.5333,
      "brier": 0.2495,
      "logloss": 0.6922,
      "by_season": {
       "2023": {
        "n": 560,
        "acc": 0.5429,
-       "brier": 0.2476,
-       "logloss": 0.6882
+       "brier": 0.2475,
+       "logloss": 0.6881
       },
       "2024": {
        "n": 566,
        "acc": 0.4894,
        "brier": 0.2519,
-       "logloss": 0.6969
+       "logloss": 0.697
       },
       "2025": {
        "n": 565,
-       "acc": 0.5345,
+       "acc": 0.5381,
        "brier": 0.2503,
        "logloss": 0.6937
       },
@@ -518,7 +512,7 @@
        "n": 353,
        "acc": 0.5807,
        "brier": 0.2477,
-       "logloss": 0.6886
+       "logloss": 0.6885
       }
      }
     },
@@ -558,34 +552,34 @@
    "ai_bands": [
     {
      "band": "50-55%",
-     "n": 1900,
+     "n": 1899,
      "expected": 0.519,
-     "hit": 0.537
+     "hit": 0.538
     },
     {
      "band": "55-60%",
-     "n": 142,
-     "expected": 0.564,
-     "hit": 0.458
+     "n": 143,
+     "expected": 0.565,
+     "hit": 0.462
     },
     {
      "band": "60-70%",
      "n": 2,
-     "expected": 0.608,
+     "expected": 0.61,
      "hit": 1.0
     }
    ],
    "ai_picks": {
     "n": 2044,
-    "won": 1088,
-    "lost": 956,
-    "hit": 0.5323
+    "won": 1090,
+    "lost": 954,
+    "hit": 0.5333
    },
    "ai_picks_55": {
-    "n": 144,
-    "won": 67,
+    "n": 145,
+    "won": 68,
     "lost": 77,
-    "hit": 0.4653
+    "hit": 0.469
    },
    "ai_picks_60": {
     "n": 2,
@@ -620,7 +614,7 @@
   "hourbook_-140": 0.5833
  },
  "meta": {
-  "generated": "2026-12-03T09:18:29Z",
+  "generated": "2026-12-03T09:31:34Z",
   "variables_version": "f843dc1d4d",
   "data_through": "2026-11-30",
   "train_from": 2010,
@@ -631,7 +625,7 @@
   "test_from": 2023,
   "test_through": "2026 week 12",
   "variables_total": 64,
-  "weather_archive": 1809
+  "weather_archive": 2007
  },
  "screens": {
   "moneyline": {
@@ -713,6 +707,14 @@
      "gain_x1000": 0.03
     },
     {
+     "variable": "cold",
+     "label": "Freezing (32 F or colder, outdoors)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.0
+    },
+    {
      "variable": "form_win5",
      "label": "Win rate, last 5 games",
      "seasons_helped": 5,
@@ -724,14 +726,6 @@
      "variable": "west_early",
      "label": "West coast team in an early East game",
      "seasons_helped": 3,
-     "seasons": 8,
-     "kept": false,
-     "gain_x1000": -0.03
-    },
-    {
-     "variable": "cold",
-     "label": "Freezing (32 F or colder, outdoors)",
-     "seasons_helped": 5,
      "seasons": 8,
      "kept": false,
      "gain_x1000": -0.03
@@ -767,14 +761,6 @@
      "seasons": 8,
      "kept": false,
      "gain_x1000": -0.1
-    },
-    {
-     "variable": "windy",
-     "label": "Windy (15 mph or more)",
-     "seasons_helped": 5,
-     "seasons": 8,
-     "kept": false,
-     "gain_x1000": -0.11
     },
     {
      "variable": "form_margin8",
@@ -841,6 +827,14 @@
      "gain_x1000": -0.24
     },
     {
+     "variable": "temp",
+     "label": "Temperature at kickoff (F)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.26
+    },
+    {
      "variable": "home_off_bye",
      "label": "Home team coming off a bye",
      "seasons_helped": 1,
@@ -849,12 +843,12 @@
      "gain_x1000": -0.27
     },
     {
-     "variable": "temp",
-     "label": "Temperature at kickoff (F)",
-     "seasons_helped": 4,
+     "variable": "windy",
+     "label": "Windy (15 mph or more)",
+     "seasons_helped": 5,
      "seasons": 8,
      "kept": false,
-     "gain_x1000": -0.3
+     "gain_x1000": -0.28
     },
     {
      "variable": "late_season",
@@ -915,10 +909,18 @@
     {
      "variable": "wind",
      "label": "Wind (mph)",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.51
+    },
+    {
+     "variable": "rain",
+     "label": "Rain during the game (mm)",
      "seasons_helped": 3,
      "seasons": 8,
      "kept": false,
-     "gain_x1000": -0.46
+     "gain_x1000": -0.63
     },
     {
      "variable": "home_field",
@@ -931,18 +933,10 @@
     {
      "variable": "rainy",
      "label": "Real rain (over 1 mm)",
-     "seasons_helped": 3,
+     "seasons_helped": 4,
      "seasons": 8,
      "kept": false,
-     "gain_x1000": -0.87
-    },
-    {
-     "variable": "rain",
-     "label": "Rain during the game (mm)",
-     "seasons_helped": 2,
-     "seasons": 8,
-     "kept": false,
-     "gain_x1000": -1.2
+     "gain_x1000": -0.79
     },
     {
      "variable": "grass",
@@ -1094,17 +1088,17 @@
      "gain_x1000": -0.17
     },
     {
+     "variable": "wind",
+     "label": "Wind (mph)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.17
+    },
+    {
      "variable": "grass",
      "label": "Natural grass",
      "seasons_helped": 4,
-     "seasons": 8,
-     "kept": false,
-     "gain_x1000": -0.18
-    },
-    {
-     "variable": "wind",
-     "label": "Wind (mph)",
-     "seasons_helped": 1,
      "seasons": 8,
      "kept": false,
      "gain_x1000": -0.18
@@ -1139,7 +1133,7 @@
      "seasons_helped": 3,
      "seasons": 8,
      "kept": false,
-     "gain_x1000": -0.29
+     "gain_x1000": -0.27
     },
     {
      "variable": "dome",
@@ -1211,7 +1205,7 @@
      "seasons_helped": 2,
      "seasons": 8,
      "kept": false,
-     "gain_x1000": -0.57
+     "gain_x1000": -0.56
     },
     {
      "variable": "home_off_bye",
@@ -1250,61 +1244,37 @@
   "totals": {
    "base": [],
    "selected": [
-    "wind",
-    "windy",
-    "dome",
-    "rainy"
+    "wind"
    ],
    "screen_logloss": {
     "base": 0.6934,
-    "final": 0.6891
+    "final": 0.6908
    },
    "steps": [
     {
      "variable": "wind",
      "label": "Wind (mph)",
-     "seasons_helped": 7,
-     "gain_x1000": 2.88,
-     "weight": -0.268
-    },
-    {
-     "variable": "windy",
-     "label": "Windy (15 mph or more)",
      "seasons_helped": 6,
-     "gain_x1000": 0.42,
-     "weight": 0.114
-    },
-    {
-     "variable": "dome",
-     "label": "Indoors (dome or closed roof)",
-     "seasons_helped": 4,
-     "gain_x1000": 0.65,
-     "weight": -0.111
-    },
-    {
-     "variable": "rainy",
-     "label": "Real rain (over 1 mm)",
-     "seasons_helped": 4,
-     "gain_x1000": 0.31,
-     "weight": -0.081
+     "gain_x1000": 2.64,
+     "weight": -0.127
     }
    ],
    "single": [
     {
      "variable": "wind",
      "label": "Wind (mph)",
-     "seasons_helped": 7,
+     "seasons_helped": 6,
      "seasons": 8,
      "kept": true,
-     "gain_x1000": 2.88
+     "gain_x1000": 2.64
     },
     {
      "variable": "rainy",
      "label": "Real rain (over 1 mm)",
      "seasons_helped": 4,
      "seasons": 8,
-     "kept": true,
-     "gain_x1000": 0.73
+     "kept": false,
+     "gain_x1000": 0.83
     },
     {
      "variable": "grass",
@@ -1315,20 +1285,28 @@
      "gain_x1000": 0.61
     },
     {
+     "variable": "rain",
+     "label": "Rain during the game (mm)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.42
+    },
+    {
      "variable": "dome",
      "label": "Indoors (dome or closed roof)",
      "seasons_helped": 4,
      "seasons": 8,
-     "kept": true,
+     "kept": false,
      "gain_x1000": 0.31
     },
     {
-     "variable": "rain",
-     "label": "Rain during the game (mm)",
-     "seasons_helped": 3,
+     "variable": "windy",
+     "label": "Windy (15 mph or more)",
+     "seasons_helped": 6,
      "seasons": 8,
      "kept": false,
-     "gain_x1000": 0.3
+     "gain_x1000": 0.23
     },
     {
      "variable": "temp",
@@ -1336,15 +1314,7 @@
      "seasons_helped": 5,
      "seasons": 8,
      "kept": false,
-     "gain_x1000": 0.18
-    },
-    {
-     "variable": "windy",
-     "label": "Windy (15 mph or more)",
-     "seasons_helped": 5,
-     "seasons": 8,
-     "kept": true,
-     "gain_x1000": 0.15
+     "gain_x1000": 0.17
     },
     {
      "variable": "qb_new_any",
@@ -1492,15 +1462,15 @@
    ],
    "screen_logloss": {
     "base": 0.693,
-    "final": 0.6909
+    "final": 0.6908
    },
    "steps": [
     {
      "variable": "side_wind",
      "label": "Wind (mph)",
      "seasons_helped": 6,
-     "gain_x1000": 1.64,
-     "weight": -0.1
+     "gain_x1000": 1.68,
+     "weight": -0.101
     },
     {
      "variable": "side_opp_qb_new",
@@ -1517,7 +1487,15 @@
      "seasons_helped": 6,
      "seasons": 8,
      "kept": true,
-     "gain_x1000": 1.64
+     "gain_x1000": 1.68
+    },
+    {
+     "variable": "side_rain",
+     "label": "Rain during the game (mm)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.73
     },
     {
      "variable": "side_dome",
@@ -1534,14 +1512,6 @@
      "seasons": 8,
      "kept": true,
      "gain_x1000": 0.46
-    },
-    {
-     "variable": "side_rain",
-     "label": "Rain during the game (mm)",
-     "seasons_helped": 4,
-     "seasons": 8,
-     "kept": false,
-     "gain_x1000": 0.25
     },
     {
      "variable": "side_is_home",

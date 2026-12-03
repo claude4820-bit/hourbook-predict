@@ -1,6 +1,6 @@
 # JAX at CHI, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:18 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:31 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 61% | Head-to-head margin, last 5 meetings +19 → CHI; Head-to-head covers, last 5 meetings +0.30 → JAX |
 | Rest and schedule | 0.00 | 59% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 58% | Natural grass +1.0 → JAX |
-| Weather | 0.00 | 59% | Wind (mph) +14 → JAX; Rain during the game (mm) +2.2 → CHI |
+| Weather | 0.00 | 60% | Rain during the game (mm) +2.2 → CHI; Real rain (over 1 mm) +1.0 → JAX |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 59% | QB starts so far (home minus away) -0.72 → JAX |
 | Everything model | 0.53 | 62% | Win rate, last 5 games +0.20 → CHI; Point margin this season -6.2 → CHI |
@@ -52,16 +52,16 @@ Confident: the weather and injuries model is at least 3% away from the line.
 |---|---:|---:|---|
 | Weather and injuries model (makes the call) | 1.00 | 45% | Weather 47 F, wind 14 mph → under; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 46% | Starting QBs: JAX: Trevor Lawrence expected to start; CHI: Caleb Williams expected to start |
-| Brain (the old way, for the record) | 0.00 | 42% | the blend of the experts below |
-| Recent form | 0.37 | 50% | Point margin, last 8 games -7.2 → under; Point margin this season -6.2 → over |
+| Brain (the old way, for the record) | 0.00 | 46% | the blend of the experts below |
+| Recent form | 0.39 | 50% | Point margin, last 8 games -7.2 → under; Point margin this season -6.2 → over |
 | Scoring trends | 0.00 | 50% | Both teams' recent totals vs their lines +4.4 → under; Both teams' recent game totals minus this line +6.2 → under |
 | Head to head | 0.00 | 52% | Head-to-head margin, last 5 meetings +19 → over; Head-to-head wins, last 5 meetings +0.30 → under |
 | Rest and schedule | 0.00 | 53% | Rest days (home minus away) +3.0 → over |
 | Venue and travel | 0.00 | 48% | Natural grass +1.0 → under |
-| Weather | 0.12 | 38% | Rain during the game (mm) +2.2 → under; Real rain (over 1 mm) +1.0 → under |
+| Weather | 0.18 | 37% | Rain during the game (mm) +2.2 → under; Wind (mph) +14 → under |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.49 | 36% | Wind (mph) +14 → under; Real rain (over 1 mm) +1.0 → under |
+| Quarterbacks and coaches | 0.52 | 51% | nothing stands out, stays near the market |
+| Everything model | 0.52 | 46% | Wind (mph) +14 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

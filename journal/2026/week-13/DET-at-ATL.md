@@ -1,6 +1,6 @@
 # DET at ATL, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:18 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:31 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -53,15 +53,15 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather and injuries model (makes the call) | 1.00 | 46% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Scoring ratings expect 52 recently and 53 over the longer run, against a line of 54.5 → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 46% | Starting QBs: DET: Jared Goff expected to start; ATL: Michael Penix Jr. expected to start |
 | Brain (the old way, for the record) | 0.00 | 48% | the blend of the experts below |
-| Recent form | 0.37 | 48% | Point margin, last 8 games -15 → under; Point margin this season -12 → over |
+| Recent form | 0.39 | 48% | Point margin, last 8 games -15 → under; Point margin this season -12 → over |
 | Scoring trends | 0.00 | 52% | Both teams' recent game totals minus this line -11 → over; Both teams' recent totals vs their lines -4.6 → over |
 | Head to head | 0.00 | 51% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head totals vs line, last 5 meetings -6.8 → over |
 | Rest and schedule | 0.00 | 49% | Rest days (home minus away) -3.0 → under |
 | Venue and travel | 0.00 | 51% | nothing stands out, stays near the market |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.50 | 50% | Coach's games with the team (home minus away) -2.1 → under |
-| Everything model | 0.49 | 47% | Wind (mph) +11 → under |
+| Quarterbacks and coaches | 0.52 | 50% | Coach's games with the team (home minus away) -2.1 → under |
+| Everything model | 0.52 | 48% | Wind (mph) +11 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

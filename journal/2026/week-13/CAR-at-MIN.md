@@ -1,6 +1,6 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:18 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:31 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -52,16 +52,16 @@ Low confidence: within 3% of the line.
 |---|---:|---:|---|
 | Weather and injuries model (makes the call) | 1.00 | 51% | Indoors → over; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 51% | Starting QBs: CAR: Bryce Young expected to start; MIN: Kirk Cousins expected to start |
-| Brain (the old way, for the record) | 0.00 | 51% | the blend of the experts below |
-| Recent form | 0.37 | 49% | Point margin this season +3.3 → under; Points allowed, last 5 games -4.4 → under |
+| Brain (the old way, for the record) | 0.00 | 52% | the blend of the experts below |
+| Recent form | 0.39 | 49% | Point margin this season +3.3 → under; Points allowed, last 5 games -4.4 → under |
 | Scoring trends | 0.00 | 50% | nothing stands out, stays near the market |
 | Head to head | 0.00 | 49% | Head-to-head wins, last 5 meetings +0.30 → under; Head-to-head margin, last 5 meetings +4.0 → over |
 | Rest and schedule | 0.00 | 52% | Rest days (home minus away) +1.0 → over |
 | Venue and travel | 0.00 | 53% | Indoors (dome or closed roof) +1.0 → over |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.49 | 52% | Indoors (dome or closed roof) +1.0 → under |
+| Quarterbacks and coaches | 0.52 | 51% | nothing stands out, stays near the market |
+| Everything model | 0.52 | 54% | nothing stands out, stays near the market |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
