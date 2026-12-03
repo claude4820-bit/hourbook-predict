@@ -371,33 +371,33 @@
    "models": {
     "ai": {
      "n": 1027,
-     "acc": 0.5083,
-     "brier": 0.2498,
-     "logloss": 0.6927,
+     "acc": 0.5141,
+     "brier": 0.2496,
+     "logloss": 0.6923,
      "by_season": {
       "2023": {
        "n": 281,
-       "acc": 0.5338,
-       "brier": 0.2482,
-       "logloss": 0.6896
+       "acc": 0.5302,
+       "brier": 0.2478,
+       "logloss": 0.6887
       },
       "2024": {
        "n": 282,
-       "acc": 0.4291,
-       "brier": 0.253,
-       "logloss": 0.6991
+       "acc": 0.4504,
+       "brier": 0.2528,
+       "logloss": 0.6987
       },
       "2025": {
        "n": 285,
        "acc": 0.5158,
        "brier": 0.2496,
-       "logloss": 0.6924
+       "logloss": 0.6923
       },
       "2026": {
        "n": 179,
-       "acc": 0.581,
-       "brier": 0.2474,
-       "logloss": 0.6879
+       "acc": 0.5866,
+       "brier": 0.2473,
+       "logloss": 0.6877
       }
      }
     },
@@ -437,40 +437,34 @@
    "ai_bands": [
     {
      "band": "50-55%",
-     "n": 995,
-     "expected": 0.517,
-     "hit": 0.51
+     "n": 982,
+     "expected": 0.519,
+     "hit": 0.514
     },
     {
      "band": "55-60%",
-     "n": 31,
-     "expected": 0.561,
-     "hit": 0.484
-    },
-    {
-     "band": "60-70%",
-     "n": 1,
-     "expected": 0.69,
-     "hit": 0.0
+     "n": 45,
+     "expected": 0.562,
+     "hit": 0.511
     }
    ],
    "ai_picks": {
     "n": 1027,
-    "won": 522,
-    "lost": 505,
-    "hit": 0.5083
+    "won": 528,
+    "lost": 499,
+    "hit": 0.5141
    },
    "ai_picks_55": {
-    "n": 32,
-    "won": 15,
-    "lost": 17,
-    "hit": 0.4688
+    "n": 45,
+    "won": 23,
+    "lost": 22,
+    "hit": 0.5111
    },
    "ai_picks_60": {
-    "n": 1,
+    "n": 0,
     "won": 0,
-    "lost": 1,
-    "hit": 0.0
+    "lost": 0,
+    "hit": null
    }
   },
   "props": {
@@ -486,25 +480,25 @@
    "models": {
     "ai": {
      "n": 2044,
-     "acc": 0.5225,
-     "brier": 0.2498,
-     "logloss": 0.6928,
+     "acc": 0.5308,
+     "brier": 0.2496,
+     "logloss": 0.6924,
      "by_season": {
       "2023": {
        "n": 560,
-       "acc": 0.5429,
-       "brier": 0.2482,
-       "logloss": 0.6895
+       "acc": 0.5518,
+       "brier": 0.2476,
+       "logloss": 0.6884
       },
       "2024": {
        "n": 566,
-       "acc": 0.4717,
-       "brier": 0.2521,
-       "logloss": 0.6974
+       "acc": 0.4912,
+       "brier": 0.252,
+       "logloss": 0.6972
       },
       "2025": {
        "n": 565,
-       "acc": 0.5257,
+       "acc": 0.5274,
        "brier": 0.2504,
        "logloss": 0.6939
       },
@@ -512,7 +506,7 @@
        "n": 353,
        "acc": 0.5666,
        "brier": 0.2479,
-       "logloss": 0.689
+       "logloss": 0.6888
       }
      }
     },
@@ -552,40 +546,40 @@
    "ai_bands": [
     {
      "band": "50-55%",
-     "n": 1916,
-     "expected": 0.517,
-     "hit": 0.527
+     "n": 1896,
+     "expected": 0.518,
+     "hit": 0.537
     },
     {
      "band": "55-60%",
-     "n": 125,
-     "expected": 0.563,
-     "hit": 0.448
+     "n": 147,
+     "expected": 0.564,
+     "hit": 0.449
     },
     {
      "band": "60-70%",
-     "n": 3,
-     "expected": 0.646,
-     "hit": 0.667
+     "n": 1,
+     "expected": 0.612,
+     "hit": 1.0
     }
    ],
    "ai_picks": {
     "n": 2044,
-    "won": 1068,
-    "lost": 976,
-    "hit": 0.5225
+    "won": 1085,
+    "lost": 959,
+    "hit": 0.5308
    },
    "ai_picks_55": {
-    "n": 128,
-    "won": 58,
-    "lost": 70,
-    "hit": 0.4531
+    "n": 148,
+    "won": 67,
+    "lost": 81,
+    "hit": 0.4527
    },
    "ai_picks_60": {
-    "n": 3,
-    "won": 2,
-    "lost": 1,
-    "hit": 0.6667
+    "n": 1,
+    "won": 1,
+    "lost": 0,
+    "hit": 1.0
    }
   }
  },
@@ -614,7 +608,7 @@
   "hourbook_-140": 0.5833
  },
  "meta": {
-  "generated": "2026-12-03T03:33:06Z",
+  "generated": "2026-12-03T05:02:52Z",
   "variables_version": "f843dc1d4d",
   "data_through": "2026-11-30",
   "train_from": 2010,
@@ -625,7 +619,7 @@
   "test_from": 2023,
   "test_through": "2026 week 12",
   "variables_total": 64,
-  "weather_archive": 374
+  "weather_archive": 586
  },
  "screens": {
   "moneyline": {
@@ -717,7 +711,7 @@
     {
      "variable": "rain",
      "label": "Rain during the game (mm)",
-     "seasons_helped": 0,
+     "seasons_helped": 1,
      "seasons": 8,
      "kept": false,
      "gain_x1000": 0.0
@@ -725,7 +719,7 @@
     {
      "variable": "rainy",
      "label": "Real rain (over 1 mm)",
-     "seasons_helped": 0,
+     "seasons_helped": 1,
      "seasons": 8,
      "kept": false,
      "gain_x1000": 0.0
@@ -1042,7 +1036,7 @@
     {
      "variable": "rainy",
      "label": "Real rain (over 1 mm)",
-     "seasons_helped": 1,
+     "seasons_helped": 2,
      "seasons": 8,
      "kept": false,
      "gain_x1000": 0.0

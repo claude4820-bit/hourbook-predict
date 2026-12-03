@@ -1,6 +1,6 @@
 # KC at LA, 2026 week 13
 
-Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Wed Dec 2, 10:33 PM ET, first Wed Dec 2, 9:12 PM ET.
+Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 12:02 AM ET, first Wed Dec 2, 9:12 PM ET.
 
 ## Who wins
 
@@ -11,7 +11,7 @@ Confident: the brain is at least 3% away from the market and Recent form, Everyt
 | Expert | Trust | Chance LA wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 47% | Elo margin minus the spread +5.7 → KC; Elo rating gap (with home edge) +1.1 → LA |
-| Recent form | 0.61 | 51% | Win rate, last 5 games +0.40 → LA; Point margin this season -2.8 → LA |
+| Recent form | 0.61 | 52% | Win rate, last 5 games +0.40 → LA; Point margin this season -2.8 → LA |
 | Beating the line | 0.00 | 47% | Covered the spread, last 8 games +0.19 → KC |
 | Head to head | 0.00 | 45% | Head-to-head margin, last 5 meetings -14 → KC; Head-to-head covers, last 5 meetings -0.20 → LA |
 | Rest and schedule | 0.00 | 51% | Night game +1.0 → LA |
@@ -45,7 +45,7 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 42.5 points, a coin flip by design.
-Brain: over 52%, pick **over 42.5**.
+Brain: over 52%, pick **over 42.5**. First call was 52%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance over | Why |
@@ -58,6 +58,6 @@ Low confidence: within 3% of the market.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.52 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.43 | 53% | nothing stands out, stays near the market |
+| Everything model | 0.52 | 53% | nothing stands out, stays near the market |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
