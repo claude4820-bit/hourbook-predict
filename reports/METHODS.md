@@ -278,3 +278,27 @@ this, and sizing it after the fact would flatter the replay.
 under calls won (55% of 969 at any edge) and the over calls didn't (50%); since 2023 it's the
 other way round (overs 58% of 140 at 2 points or more, unders 54% of 171). Both sides stay
 (lab/round17b_sides.py).
+
+## 11. Eighth round: pressure data
+
+Pro Football Reference's weekly pressure numbers (free through nflverse, 2018 on): how often each
+team's quarterback was pressured, how often its defense pressured the other one, and the
+bad-throw rate, each averaged over the team's previous 8 games. Added one at a time to the
+current setup for each question, refit every week (lab/round18_pressure.py), about 1,050 games
+in each window:
+
+| Added | 2019-2022 | 2023 on |
+|---|---:|---:|
+| Who wins: pressure edge | -0.03 | -0.01 |
+| Who wins: bad-throw edge | -0.02 | -0.02 |
+| Spread: pressure edge | +0.01 | -0.04 |
+| Spread: bad-throw edge | -0.03 | -0.03 |
+| Over/under: pressure in the game | -0.02 | +0.01 |
+| Over/under: bad throws in the game | -0.00 | +0.01 |
+
+Like play-by-play efficiency, the line already knows it. Nothing changes.
+
+Two other checks couldn't be run from the build machine: archived weather forecasts (to score
+the over/under model on what the forecast said a day or three ahead, as it runs live) and past
+opening lines. Both services refused the connection, so the live log keeps collecting them
+going forward instead (`log/markets.csv`, and each pick's first call in `log/picks.csv`).
