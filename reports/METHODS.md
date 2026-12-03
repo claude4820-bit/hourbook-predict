@@ -269,9 +269,10 @@ seasons) changes nothing in 2014-2022 (+0.00 to +0.01) and is a little worse sin
 to -0.06). Every season keeps the same weight (lab/round17_recency.py).
 
 **Is the chance of an over calibrated?** Close. Calls of 51-53% went over 50.2% of 993 and calls
-of 47-49% went over 44.7% of 535, so if anything the model is a little too cautious (its nudge
-would be about 1.2 times bigger if fitted after the fact). Not changed: the ridge settings tested
-in the fourth round cover this, and fitting the size after the fact would flatter the replay.
+of 47-49% went over 44.7% of 535: the under calls were more right than the model said and the
+over calls a little less, mostly from 2014-2022 (see below). Fitted after the fact, its nudge
+would be about 1.2 times bigger. Not changed: the ridge settings tested in the fourth round cover
+this, and sizing it after the fact would flatter the replay.
 
 **Over calls or under calls?** Neither side carries the edge for good. From 2014 to 2022 the
 under calls won (55% of 969 at any edge) and the over calls didn't (50%); since 2023 it's the
