@@ -1,8 +1,9 @@
 name: clock
 # Starts predict.yml about once an hour, then starts itself again. Each run waits most of
 # an hour, which is free in a public repo but would use up a private repo's free minutes,
-# so it only runs while the repo is public. Start it once by hand after making the repo public.
+# so it only runs while the repo is public. It starts by itself when the repo is made public.
 on:
+  public:
   workflow_dispatch:
 permissions:
   actions: write
