@@ -377,7 +377,10 @@ class EndToEnd(unittest.TestCase):
             self.assertTrue(all("moneyline" in g for g in pub["games"]))
             self.assertTrue((root / "log" / "picks.csv").exists())
             self.assertTrue(any(root.glob("journal/2020/week-*/*.md")))
-            self.assertIn("No asked game has been played yet.", (root / "reports" / "LIVE.md").read_text())
+            live = (root / "reports" / "LIVE.md").read_text()
+            self.assertIn("No asked game has been played yet.", live)
+            self.assertIn("## Calls waiting for a result", live)
+            self.assertEqual(sum(1 for x in live.splitlines() if x.startswith("| ") and " at " in x), len(pub["games"]))
 
 
 if __name__ == "__main__":

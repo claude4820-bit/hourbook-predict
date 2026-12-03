@@ -329,13 +329,48 @@ def scorecard(picks: pd.DataFrame, exps: pd.DataFrame) -> dict:
     return out
 
 
-def live_md(card: dict, now: pd.Timestamp) -> str:
-    """reports/LIVE.md: the record of calls made before kickoff and scored after."""
+def _short_et(t) -> str:
+    return pd.Timestamp(t).tz_convert(EASTERN).strftime("%a %b %-d, %-I:%M %p")
+
+
+def _call_cell(r) -> str:
+    """A call as it reads in the live table: the pick, its chance, and whether it's confident."""
+    if r is None or not str(r.pick) or pd.isna(r.p):
+        return ""
+    cell = f"{r.pick} ({max(float(r.p), 1 - float(r.p)):.0%})"
+    return f"**{cell}**" if r.flag == "confident" else cell
+
+
+def upcoming_md(picks: pd.DataFrame | None) -> list[str]:
+    """The calls still waiting for a result, one row per game, as they stand."""
+    if picks is None or not len(picks):
+        return []
+    open_ = picks[picks.y.isna()]
+    if not len(open_):
+        return []
+    L = ["## Calls waiting for a result", "",
+         "The latest call for each game, saved before kickoff and frozen at kickoff. Bold is confident. "
+         "Times are Eastern.", "",
+         "| Game | Kickoff | Who wins | Spread | Over/under | First call |", "|---|---|---|---|---|---|"]
+    for gid, g in open_.sort_values(["kickoff", "game_id"]).groupby("game_id", sort=False):
+        by = {r.question: r for r in g.itertuples(index=False)}
+        r0 = g.iloc[0]
+        first = min(pd.Timestamp(x) for x in g.first_made_at.dropna()) if g.first_made_at.notna().any() else None
+        L.append(f"| {r0.away} at {r0.home} | {_short_et(r0.kickoff)} | {_call_cell(by.get('moneyline'))} | "
+                 f"{_call_cell(by.get('spread'))} | {_call_cell(by.get('totals'))} | "
+                 f"{_short_et(first) if first is not None else ''} |")
+    return L + [""]
+
+
+def live_md(card: dict, now: pd.Timestamp, picks: pd.DataFrame | None = None) -> str:
+    """reports/LIVE.md: the calls waiting for a result, then the record of calls made before
+    kickoff and scored after."""
     L = ["# Live record", "",
          f"Built {iso(now)}. Only calls logged before kickoff count, scored once the game is played. "
          "*vs market* is the log loss saved per game against the market, times 100 (above 0 is better). "
          "*Closing line* is how the line moved between our first call and kickoff: a line that keeps "
          "moving toward our calls is the quickest sign of a real edge.", ""]
+    L += upcoming_md(picks)
     qs = card.get("questions", {})
     if not card.get("scored"):
         L += ["No asked game has been played yet.", ""]
@@ -612,7 +647,7 @@ def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: p
         card["starters"] = totals["starters_card"]
     B.save_json(root / "log" / "scorecard.json", card)
     (root / "reports").mkdir(parents=True, exist_ok=True)
-    (root / "reports" / "LIVE.md").write_text(live_md(card, now))
+    (root / "reports" / "LIVE.md").write_text(live_md(card, now, picks))
     write_journal(root, picks, exps, ctx, now)
     pub = public_json(picks, exps, card, sb, now, missing, bad, root,
                       totals_record=totals.get("record") if use_model else None)
