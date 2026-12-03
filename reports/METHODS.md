@@ -1,0 +1,123 @@
+# The overnight bake-off (Dec 3, 2026)
+
+Which method, and which free data, call football games better than the closing betting line?
+Every method was replayed honestly: each season (or each week) was called by a model fit only on
+games played before it, using only what was known before kickoff. The code is in `lab/`.
+
+**The answer, short:** the closing line is very hard to beat. Only over/under showed a small edge
+that held up against chance, from weather, injuries and scoring ratings. That model now calls
+over/under (`hbpredict/totals_model.py`). For who wins, nothing beat the current brain, and for
+the spread nothing beat the line, so both stay as they were.
+
+## How it's scored
+
+- **Gain vs the line**: how much lower the method's log loss is than the closing line's, per game,
+  times 100. Log loss judges the chances themselves, not just whether a pick won. +0.10 is a small
+  edge; the line itself scores 0. For the spread and totals the line is a coin flip (50%).
+- **Windows**: 2014-2022 was used to choose settings; 2023 to now (the same seasons the brain is
+  scored on) was judged once at the end. A result counts only if it holds in both.
+- **Seasons up**: in how many seasons the method beat the line. Steady beats lucky.
+- **±** is one standard error. A gain smaller than about twice its ± could be luck.
+
+## 1. Methods (who wins, 2014-2022 / 2023 on)
+
+| Method | Gain 2014-22 | Gain 2023 on |
+|---|---:|---:|
+| Line plus recent form and margin ratings, heavily shrunk | +0.04 ± 0.06 (6 of 9 seasons) | +0.13 ± 0.10 (3 of 4) |
+| Line plus recent form only | +0.03 | +0.12 |
+| Current brain (experts weighed by trust; own experts only before 2023) | -0.06 ± 0.03 (1 of 8) | +0.14 ± 0.12 (with the Everything model) |
+| Everything in one model | -0.53 | -0.54 |
+| Boosted trees, line as one input | -0.91 | -1.49 |
+| Ratings alone, ignoring the line | -1.9 to -3.0 | |
+
+Game for game since 2023, the best new method and the current brain are level (-0.01 ± 0.09), so
+the brain stays. Big models and trees lose to the line: they chase noise. Anything that ignores
+the line loses badly.
+
+**Spread:** every method that looked good in 2014-2022 lost to the line in 2023 on (at most 1 of 4
+seasons up). No edge.
+
+## 2. Over/under
+
+| Method | Gain 2014-22 | Gain 2023 on |
+|---|---:|---:|
+| Weather + injuries + scoring ratings (refit weekly, as it runs live) | +0.10 ± 0.08 (5-6 of 9) | +0.15 ± 0.13 (3 of 4) |
+| Weather + injuries | +0.06 | +0.19 |
+| Current brain's blend of experts | -0.03 ± 0.10 | +0.02 (live brain) |
+
+**Does it hold up against chance?** Resampling whole weeks 20,000 times:
+
+- Against the line, 2015 to now (3,179 games): **+0.14**, chance it's really no better: about 2%
+  (2014 to now, 3,443 games: +0.11, about 5%). The brain's blend over the same games: -0.01 (no edge).
+- Against the brain head to head, same games: +0.15, chance it's really no better: about 6%;
+  better in 7 of 12 seasons.
+- Confident calls (3 points or more from 50%), 2014 to now: **200 of 365 won (54.8%)**. Better
+  than a coin flip (chance of luck about 4%), but not yet clearly above the 52.4% a bettor needs at
+  standard -110 prices (chance of luck about 19%).
+- Since 2023, same games: the new model's confident calls won 75 of 137 (54.7%); the brain's, at
+  the same 3-point edge, 52 of 98 (53.1%).
+
+**Is the weather honest?** The replay's newer seasons use observed weather over the whole game,
+which the line couldn't know. Re-scored with only the kickoff temperature and wind from the
+gamebook (known as the line closes), the edge is the same or better: +0.10 (2014-22) and +0.16
+(2023 on). Rain was never used. Live, the model uses Open-Meteo's forecast.
+
+So it ships, as a small but real edge, with the brain's totals call kept on record beside it.
+
+## 3. Which data adds signal
+
+Each free source added to (or removed from) the best model, one at a time. Positive helps.
+
+**Who wins** (base: line + recent form + margin ratings)
+
+| Change | 2014-22 | 2023 on |
+|---|---:|---:|
+| Remove recent form | -0.02 | -0.09 |
+| Remove margin ratings | -0.01 | -0.01 |
+| Add record against the line | +0.04 ± 0.04 | +0.02 |
+| Add injuries | -0.03 | +0.03 |
+| Add travel | -0.03 | +0.07 |
+| Add rest and schedule | -0.07 | +0.03 |
+| Add play-by-play efficiency (EPA, success rate) | -0.01 to 0.00 | -0.03 to 0.00 |
+| Add weather | -0.08 | -0.04 |
+| Add venue, referee, quarterback, coach | -0.02 to -0.06 | -0.01 to -0.15 |
+
+Recent form is the one source that matters. Play-by-play efficiency, which many models lean on,
+added nothing beyond the line: the line already knows it.
+
+**Over/under** (base: weather + injuries + scoring ratings)
+
+| Change | 2014-22 | 2023 on |
+|---|---:|---:|
+| Remove weather | -0.09 | -0.07 |
+| Remove injuries | +0.01 | -0.13 |
+| Remove scoring ratings | -0.04 | +0.03 |
+| Add a new starting QB | **+0.07 ± 0.04 (7 of 9)** | **+0.12 ± 0.08** |
+| Add grass vs turf | +0.02 (7 of 9) | +0.02 |
+| Add pace, play-by-play, recent scoring, over/under record, rest, travel, referee, head to head | -0.07 to 0.00 | -0.07 to 0.00 |
+
+A new starting quarterback helps totals in both windows, but the free schedule file only names a
+starter after the game, so it can't be used live yet (see next steps). Grass is too small to trust.
+
+**Spread:** nothing helps in 2023 on.
+
+**Not tested:** opening lines and line movement over past seasons. No free source was reachable
+from the build machine. The study already saves line moves going forward (`log/markets.csv`).
+
+## 4. What changed
+
+- Over/under is called by the weather and injuries model. `method.json` switches it back to the
+  brain (`"totals": "brain"`).
+- The brain's totals call is still made and logged as the expert "brain", so the old way keeps a
+  live record next to the new one.
+- New free data in the live run: injury reports and playing time (`hbpredict/injuries.py`), and
+  opponent-adjusted scoring ratings (`hbpredict/ratings.py`).
+- Who wins and the spread are unchanged.
+
+## 5. Next
+
+- A pre-game source for the starting quarterback (the biggest untapped signal for totals).
+- Check that the win chances are calibrated (a 60% call wins about 60% of the time).
+- Track closing-line value for future picks: whether our early calls move the way the line later
+  does, which shows skill much faster than wins and losses.
+- Keep testing new ideas one at a time with the same replay.

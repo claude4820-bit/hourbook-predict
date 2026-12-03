@@ -1,7 +1,8 @@
 """Run everything: python run.py [--games FILE] [--no-weather] [--no-markets] [--force]
 
 1. Load the nflverse games file (downloads it unless --games is given).
-2. Fetch weather for games not in data/weather.csv yet.
+2. Fetch weather for games not in data/weather.csv yet, and this season's injury
+   reports (data/injuries.csv).
 3. The first study (reports/BACKTEST.md): one model per bet type, variables
    picked on 2015-2022 and tested week by week from 2023. Rebuilt only when
    the variables or the weather data change; its picks feed the "Everything
@@ -10,7 +11,10 @@
 5. The brain (reports/REVIEW.md): replay every expert week by week, set each
    expert's trust, and score it all against the market. Rebuilt when there
    are new results or the experts or variables change.
-6. Calls for the games in ask.txt: log/picks.csv, log/experts.csv, the
+6. The weather and injuries model, which calls over/under (method.json picks the
+   way; "brain" goes back to the brain's blend). Replayed week by week from 2023
+   into reports/totals_model.json.
+7. Calls for the games in ask.txt: log/picks.csv, log/experts.csv, the
    journal, and public/nfl.json for Hourbook.
 """
 from __future__ import annotations
@@ -26,7 +30,8 @@ sys.path.insert(0, str(ROOT))
 
 import pandas as pd  # noqa: E402
 
-from hbpredict import backtest, brain, data, experts, kalshi, picks, report, variables as V, weather  # noqa: E402
+from hbpredict import (backtest, brain, data, experts, injuries, kalshi, picks, report,  # noqa: E402
+                       totals_model, variables as V, weather)
 
 
 def read_json(path: Path) -> dict:
@@ -41,6 +46,7 @@ def main(argv=None) -> int:
     ap.add_argument("--games", default=data.GAMES_URL, help="path or URL of nflverse games.csv")
     ap.add_argument("--no-weather", action="store_true")
     ap.add_argument("--no-markets", action="store_true", help="skip the Kalshi price snapshot")
+    ap.add_argument("--no-injuries", action="store_true", help="use saved injury reports only")
     ap.add_argument("--force", action="store_true", help="rebuild the first study and the brain")
     ap.add_argument("--max-weather-calls", type=int, default=3000)
     ap.add_argument("--weather-minutes", type=float, default=12.0,
@@ -52,6 +58,9 @@ def main(argv=None) -> int:
     cache = weather.load_cache(wpath) if a.no_weather else weather.update(g, wpath, max_calls=a.max_weather_calls,
                                                                                     minutes=a.weather_minutes)
     g = weather.attach(g, cache)
+    ipath = ROOT / "data" / "injuries.csv"
+    itab = injuries.load_cache(ipath) if a.no_injuries else injuries.update(ipath, int(g.season.max()))
+    g = injuries.attach(g, itab)
     ctx = V.build_context(g)
     through = str(g[g.played].gameday.max())
     archive = int((cache.source == "archive").sum()) if len(cache) else 0
@@ -111,8 +120,21 @@ def main(argv=None) -> int:
         print(f"brain up to date through {through}")
     sb = read_json(ROOT / "reports" / "scoreboard.json") or None
 
-    # 6. Calls for the asked games.
-    picks.run(ctx, ROOT, selected, state.get("weights", {}), markets, kalshi_now, sb, now=now)
+    # 6. The weather and injuries model (over/under).
+    how = totals_model.method(ROOT)
+    tx = totals_model.frame(ctx)
+    tr = totals_model.replay(ctx, tx)
+    rp = ROOT / "reports" / "replay.csv.gz"
+    rec = totals_model.summary(tr, pd.read_csv(rp) if rp.exists() else None)
+    rec["method_in_use"] = how
+    brain.save_json(ROOT / "reports" / "totals_model.json", rec)
+    tr.assign(p=tr.p.round(4)).to_csv(ROOT / "reports" / "totals_replay.csv.gz", index=False)
+    print(f"totals: {how}; model replay since {totals_model.SCORE_FROM}: {rec['vs_market']:+.3f} vs the line "
+          f"over {rec['n']} games, confident {rec['confident']['won']}/{rec['confident']['n']}")
+
+    # 7. Calls for the asked games.
+    picks.run(ctx, ROOT, selected, state.get("weights", {}), markets, kalshi_now, sb, now=now,
+              totals={"method": how, "x": tx, "record": rec})
     return 0
 
 

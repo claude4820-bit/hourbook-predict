@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['ask.txt', 'run.py', 'hbpredict/**', 'requirements.txt', '.github/workflows/predict.yml']
+    paths: ['ask.txt', 'method.json', 'run.py', 'hbpredict/**', 'requirements.txt', '.github/workflows/predict.yml']
 permissions:
   contents: write
 concurrency:

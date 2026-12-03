@@ -1,0 +1,4 @@
+{
+  "totals": "weather_injuries",
+  "how_to_switch": "totals can be \"weather_injuries\" (the default since Dec 3, 2026: weather, injuries and scoring ratings) or \"brain\" (the old way: the brain's blend of experts). Moneyline and spread always use the brain."
+}

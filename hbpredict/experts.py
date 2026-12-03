@@ -100,7 +100,8 @@ BY_NAME = {e.name: e for e in EXPERTS}
 
 # Ideas that need a data source before they can become experts.
 WAITING_ON_DATA = [
-    ("Injuries", "Key players out or limited. Needs a free injury report source."),
+    ("Injuries", "Now in use for over/under through the weather and injuries model (totals_model.py). "
+                 "As an expert for who wins or the spread it added nothing in the bake-off (reports/METHODS.md)."),
     ("Pundits", "Picks from TV and web analysts, each trusted by its own track record. Needs a free source of their picks."),
 ]
 

@@ -15,7 +15,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from hbpredict import brain as B, data, experts as E, kalshi, picks as P, variables as V, weather  # noqa: E402
+from hbpredict import brain as B, data, experts as E, injuries as I, kalshi, picks as P, ratings as R  # noqa: E402
+from hbpredict import totals_model as TM, variables as V, weather  # noqa: E402
 
 
 def tiny_games(path: Path, n_weeks: int = 10, unplayed_last: bool = True) -> Path:
@@ -195,6 +196,83 @@ class PublicFile(unittest.TestCase):
             p = Path(d) / "x.json"
             B.save_json(p, {"a": float("nan"), "b": [np.float64(1.5), np.int64(2)], "c": np.bool_(True)})
             self.assertEqual(json.loads(p.read_text()), {"a": None, "b": [1.5, 2], "c": True})
+
+
+class ScoringRatings(unittest.TestCase):
+    def test_ratings_use_only_earlier_games(self):
+        with tempfile.TemporaryDirectory() as d:
+            ctx = tiny_ctx(Path(d))
+        R.MIN_GAMES, old = 4, R.MIN_GAMES
+        try:
+            a = R.expected_total(ctx, 120, from_season=2020)
+            later = ctx.week >= 6
+            ctx2 = ctx.copy()
+            ctx2.loc[later & ctx2.played, "home_score"] += 30
+            b = R.expected_total(ctx2, 120, from_season=2020)
+        finally:
+            R.MIN_GAMES = old
+        early = ctx.week <= 6
+        self.assertTrue(np.allclose(a[early].dropna(), b[early].dropna()))
+        self.assertGreater(b[ctx.week == 9].mean(), a[ctx.week == 9].mean())
+
+
+class Injuries(unittest.TestCase):
+    def test_share_out_uses_earlier_games_only(self):
+        snaps = pd.DataFrame({"season": 2020, "week": [1, 2, 3, 3], "team": "KC",
+                              "player": ["Ann Lee", "Ann Lee", "Ann Lee", "Bo Q"],
+                              "offense_pct": [0.8, 0.6, 1.0, 1.0], "defense_pct": 0.0,
+                              "position": ["WR", "WR", "WR", "QB"]})
+        inj = pd.DataFrame({"season": 2020, "week": [3, 4, 4], "team": "KC",
+                            "full_name": ["Ann Lee Jr.", "Ann Lee", "Bo Q"],
+                            "report_status": ["Doubtful", "Out", "Out"], "position": ["WR", "WR", "QB"]})
+        tw = I.team_weeks(inj, snaps).set_index(["season", "week", "team"])
+        self.assertAlmostEqual(tw.loc[(2020, 3, "KC"), "off_out"], 0.75 * 0.7)  # weeks 1-2 only
+        self.assertAlmostEqual(tw.loc[(2020, 4, "KC"), "off_out"], 0.8)
+        self.assertEqual(tw.loc[(2020, 4, "KC"), "qb_out"], 1.0)
+        g = pd.DataFrame({"season": [2020, 2020, 2011], "week": [4, 5, 4], "home": ["KC", "KC", "KC"],
+                          "away": ["LA", "LA", "LA"]})
+        a = I.attach(g, tw.reset_index())
+        self.assertAlmostEqual(a.inj_sum_off[0], 0.8 + 3.0)
+        self.assertEqual(a.inj_sum_off[1], 0.0)          # nobody listed counts as 0
+        self.assertTrue(np.isnan(a.inj_sum_off[2]))       # before injury data begins
+        self.assertEqual(list(a.inj_known), [True, False, False])
+
+
+class TotalsMethod(unittest.TestCase):
+    def test_switch_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            self.assertEqual(TM.method(root), TM.NAME)
+            (root / "method.json").write_text('{"totals": "brain"}')
+            self.assertEqual(TM.method(root), "brain")
+            (root / "method.json").write_text('{"totals": "magic"}')
+            self.assertEqual(TM.method(root), TM.NAME)
+
+    def test_model_learns_wind_and_says_why(self):
+        rng = np.random.default_rng(3)
+        n = 3000
+        x = pd.DataFrame({c: rng.normal(size=n) for c in TM.FEATURES})
+        x["wind_mph"] = rng.uniform(0, 25, n)
+        x["y"] = (rng.random(n) < 1 / (1 + np.exp(0.08 * (x.wind_mph - 12)))).astype(float)
+        x["usable"] = True
+        x["key"] = 202001
+        mdl = TM.fit(x, x.usable)
+        calm, gale = x.iloc[[0]].assign(wind_mph=0.0), x.iloc[[0]].assign(wind_mph=25.0)
+        self.assertGreater(mdl.predict(calm)[0], mdl.predict(gale)[0])
+        self.assertIn("wind 25 mph \u2192 under", TM.why(mdl, gale.assign(dome=0.0, temp_f=50.0)))
+
+    def test_model_makes_the_totals_call_and_brain_stays_on_record(self):
+        ctx = pd.DataFrame({"game_id": ["g1"]}, index=[7])
+        calls = [{"i": 7, "question": "totals", "market": 0.5, "p": 0.52, "confident": False, "agree": "", "oppose": "",
+                  "calls": [{"expert": "weather", "p": 0.53}]},
+                 {"i": 7, "question": "moneyline", "market": 0.6, "p": 0.62, "confident": False, "agree": "", "oppose": "",
+                  "calls": []}]
+        out = P.apply_totals(calls, {"g1": {"p": 0.41, "confident": True, "why": "Wind (mph) 22 \u2192 under"}}, ctx)
+        t = out[0]
+        self.assertEqual((t["p"], t["confident"], t["agree"]), (0.41, True, TM.NAME))
+        self.assertEqual([c["expert"] for c in t["calls"][:2]], [TM.NAME, "brain"])
+        self.assertEqual(t["calls"][1]["p"], 0.52)
+        self.assertIs(out[1], calls[1])
 
 
 class EndToEnd(unittest.TestCase):

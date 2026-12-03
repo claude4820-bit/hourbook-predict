@@ -12,6 +12,10 @@ in. first_made_at/first_p keep the first call and made_at the last one, so
 every logged pick is provably from before the game.
 - journal/<season>/week-<NN>/<AWAY>-at-<HOME>.md: every expert's call and
   reasoning for one game, and the result once it's played.
+
+Over/under is called by the weather and injuries model (totals_model.py) unless
+method.json says "brain". The brain's own totals call is still logged, as the
+expert "brain", so the old way keeps a live record too.
 """
 from __future__ import annotations
 
@@ -25,6 +29,7 @@ import pandas as pd
 from . import brain as B
 from . import experts as E
 from . import kalshi
+from . import totals_model as TM
 from . import variables as V
 
 ALIASES = {"LAR": "LA", "STL": "LA", "WSH": "WAS", "JAC": "JAX", "LVR": "LV", "OAK": "LV",
@@ -93,6 +98,25 @@ def pick_text(q: str, p: float, home: str, away: str, line) -> str:
     return f"{'over' if p >= 0.5 else 'under'} {line:g}"
 
 
+def apply_totals(calls: list[dict], model_calls: dict, ctx: pd.DataFrame) -> list[dict]:
+    """Over/under from the weather and injuries model. The brain's call stays on record as the
+    expert "brain" (no say in the pick), so the old way keeps being scored."""
+    out = []
+    for c in calls:
+        tm = model_calls.get(ctx.game_id[c["i"]]) if c["question"] == "totals" else None
+        if tm is None:
+            out.append(c)
+            continue
+        lo = lambda p: float(np.log(min(max(p, 1e-4), 1 - 1e-4) / (1 - min(max(p, 1e-4), 1 - 1e-4))))
+        old = {"expert": "brain", "label": "Brain (the old way)", "status": "trial", "p": c["p"],
+               "why": "the blend of the experts below", "nudge": round(lo(c["p"]), 4), "weight": 0.0}
+        new = {"expert": TM.NAME, "label": TM.LABEL, "status": "live", "p": tm["p"], "why": tm["why"],
+               "nudge": round(lo(tm["p"]), 4), "weight": 1.0}
+        out.append({**c, "p": tm["p"], "confident": bool(tm["confident"]), "agree": TM.NAME, "oppose": "",
+                    "calls": [new, old] + c["calls"], "method": TM.NAME})
+    return out
+
+
 def calls_to_rows(ctx: pd.DataFrame, calls: list[dict], kalshi_now: dict, tag: str) -> tuple[list[dict], list[dict]]:
     picks, exps = [], []
     for c in calls:
@@ -109,7 +133,7 @@ def calls_to_rows(ctx: pd.DataFrame, calls: list[dict], kalshi_now: dict, tag: s
             "market_p": round(c["market"], 4), "kalshi_p": kalshi_now.get(r.game_id) if q == "moneyline" else None,
             "p": round(c["p"], 4), "pick": pick_text(q, c["p"], r.home, r.away, line), "lean": lean,
             "flag": "confident" if c["confident"] else "low", "agree": c["agree"], "oppose": c["oppose"],
-            "version": tag,
+            "version": tag + (f"-{c['method']}" if c.get("method") else ""),
         })
         for x in c["calls"]:
             if x["p"] is None:
@@ -261,7 +285,15 @@ def _names(s) -> list[str]:
     return [E.BY_NAME[n].label for n in str(s).split(";") if n in E.BY_NAME]
 
 
+def _by_model(r) -> bool:
+    return r.question == "totals" and str(r.agree) == TM.NAME
+
+
 def confidence_note(r) -> str:
+    if _by_model(r):
+        if r.flag == "confident":
+            return f"Confident: the {TM.LABEL.lower()} is at least {TM.EDGE:.0%} away from the line."
+        return f"Low confidence: within {TM.EDGE:.0%} of the line."
     if r.flag == "confident":
         return (f"Confident: the brain is at least {B.EDGE:.0%} away from the market and "
                 f"{', '.join(_names(r.agree))} agree.")
@@ -303,7 +335,8 @@ def journal_md(game_picks: pd.DataFrame, game_exps: pd.DataFrame, ctx_row, now: 
             last = f"Brain: {r.home} covers {_pct(r.p)}, pick **{r.pick}**."
         else:
             L.append(f"Line: {float(r.line):g} points, a coin flip by design.")
-            last = f"Brain: over {_pct(r.p)}, pick **{r.pick}**."
+            who = TM.LABEL if _by_model(r) else "Brain"
+            last = f"{who}: over {_pct(r.p)}, pick **{r.pick}**."
         if pd.notna(r.first_p) and abs(float(r.first_p) - float(r.p)) >= 0.005:
             last += f" First call was {_pct(r.first_p)}."
         L += [last, confidence_note(r), ""]
@@ -317,6 +350,13 @@ def journal_md(game_picks: pd.DataFrame, game_exps: pd.DataFrame, ctx_row, now: 
         what = {"moneyline": f"{r.home} wins", "spread": f"{r.home} covers", "totals": "over"}[q]
         L += [f"| Expert | Trust | Chance {what} | Why |", "|---|---:|---:|---|"]
         ex = game_exps[game_exps.question == q].set_index("expert")
+        for name, label in ((TM.NAME, TM.LABEL + " (makes the call)"), ("brain", "Brain (the old way, for the record)")):
+            if name in ex.index:
+                z = ex.loc[name]
+                res = ""
+                if _scored(z.scored_at) and pd.notna(z.ll):
+                    res = ", beat the market" if float(z.ll) < float(z.ll_market) else ", worse than the market"
+                L.append(f"| {label} | {float(z.weight):.2f} | {_pct(z.p)}{res} | {z.why} |")
         for e in E.EXPERTS:
             if q not in e.questions:
                 continue
@@ -332,6 +372,10 @@ def journal_md(game_picks: pd.DataFrame, game_exps: pd.DataFrame, ctx_row, now: 
         L.append("")
     L += ["Trust is the weight the brain gives each expert, learned from how its past calls did against "
           "the market. The full scoreboard is in reports/REVIEW.md.", ""]
+    if (game_picks.question.eq("totals") & game_picks.agree.astype(str).eq(TM.NAME)).any():
+        L += [f"Over or under is called by the {TM.LABEL.lower()} (weather, injuries and scoring ratings), "
+              "which beat the brain's blend in the overnight bake-off (reports/METHODS.md). "
+              "The brain's call stays in the table for the record.", ""]
     return "\n".join(L)
 
 
@@ -352,7 +396,8 @@ def write_journal(root: Path, picks: pd.DataFrame, exps: pd.DataFrame, ctx: pd.D
 # ---------------------------------------------------------------------------
 
 def public_json(picks: pd.DataFrame, exps: pd.DataFrame, card: dict, sb: dict | None, now: pd.Timestamp,
-                missing: list[str], bad: list[str], root: Path | None = None) -> dict:
+                missing: list[str], bad: list[str], root: Path | None = None,
+                totals_record: dict | None = None) -> dict:
     """Asked games from the last 3 days onward."""
     ko = pd.to_datetime(picks.kickoff, utc=True) if len(picks) else pd.Series(dtype="datetime64[ns, UTC]")
     recent = picks[ko > now - pd.Timedelta(days=3)] if len(picks) else picks
@@ -400,6 +445,8 @@ def public_json(picks: pd.DataFrame, exps: pd.DataFrame, card: dict, sb: dict | 
                             "confident": {"n": ml["confident"]["n"], "won": ml["confident"]["won"]}},
               "spread": {"n": qs["spread"]["n"], "hit": qs["spread"].get("all_picks_hit")},
               "totals": {"n": qs["totals"]["n"], "hit": qs["totals"].get("all_picks_hit")}}
+        if totals_record:
+            bt["totals"] = {"n": totals_record["n"], "hit": totals_record.get("all_picks_hit"), "by": TM.NAME}
     return {
         "v": 2, "league": "nfl", "generated": iso(now),
         "games": sorted(games.values(), key=lambda g: g["kickoff"]),
@@ -408,12 +455,17 @@ def public_json(picks: pd.DataFrame, exps: pd.DataFrame, card: dict, sb: dict | 
 
 
 def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: pd.DataFrame | None,
-        kalshi_now: dict, sb: dict | None, now: pd.Timestamp | None = None, log=print) -> dict:
+        kalshi_now: dict, sb: dict | None, now: pd.Timestamp | None = None, log=print,
+        totals: dict | None = None) -> dict:
+    """totals: {"method", "x" (totals_model.frame), "record"} to call over/under with the model."""
     now = now or now_utc()
     asked, week, bad = read_ask(root / "ask.txt")
     idx, missing = asked_rows(ctx, asked, week, now)
     tag = f"e{E.VERSION}-v{V.VERSION}"
     calls = B.live_calls(ctx, idx, selected, markets, weights) if len(idx) else []
+    use_model = bool(totals) and totals.get("method") == TM.NAME
+    if use_model and calls:
+        calls = apply_totals(calls, TM.live(ctx, idx, totals.get("x")), ctx)
     new_p, new_e = calls_to_rows(ctx, calls, kalshi_now, tag)
     ids = set(ctx.loc[idx, "game_id"])
     pp, ep = root / "log" / "picks.csv", root / "log" / "experts.csv"
@@ -421,7 +473,7 @@ def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: p
     exps = upsert(load(ep, EXPERT_COLS), new_e, ["game_id", "question", "expert"], ids, now, EXPERT_COLS)
     picks, exps = score(picks, exps, ctx, now)
     qord = {q: i for i, q in enumerate(E.QUESTIONS)}
-    eord = {e.name: i for i, e in enumerate(E.EXPERTS)}
+    eord = {TM.NAME: -2, "brain": -1, **{e.name: i for i, e in enumerate(E.EXPERTS)}}
     picks = picks.assign(_q=picks.question.map(qord)).sort_values(["kickoff", "game_id", "_q"]).drop(columns="_q")
     exps = exps.assign(_q=exps.question.map(qord), _e=exps.expert.map(eord)).sort_values(
         ["kickoff", "game_id", "_q", "_e"]).drop(columns=["_q", "_e"])
@@ -431,7 +483,8 @@ def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: p
     card = scorecard(picks, exps)
     B.save_json(root / "log" / "scorecard.json", card)
     write_journal(root, picks, exps, ctx, now)
-    pub = public_json(picks, exps, card, sb, now, missing, bad, root)
+    pub = public_json(picks, exps, card, sb, now, missing, bad, root,
+                      totals_record=totals.get("record") if use_model else None)
     B.save_json(root / "public" / "nfl.json", pub)
     log(f"picks: {len(idx)} asked games, {len(missing)} not found, {len(picks)} pick rows, "
         f"{len(exps)} expert rows, {card['scored']} scored")
