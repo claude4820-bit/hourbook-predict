@@ -332,3 +332,23 @@ Simulated seasons of 28 confident bets:
 
 Even if the edge is real, about one season in three ends down, and a whole season can't tell a
 real edge from none. That takes several seasons, or the closing-line record, which shows faster.
+
+## 13. Ninth round: can the injury report say more?
+
+Injuries are the over/under model's second-strongest input, so three finer readings of the same
+free report were tried, each against the shipped reading (Out counts 1, Doubtful 0.75), refit
+every week (lab/round20_injuries.py). The shipped reading was rebuilt from the raw files first
+and matched exactly.
+
+| Change | 2014-2022 | 2023 on |
+|---|---:|---:|
+| Over/under: Questionable counts 0.25 | -0.00 | -0.01 |
+| Over/under: Questionable counts 0.5 if he missed practice, 0.15 if not | -0.00 | -0.01 |
+| Over/under: missing playing time split into line, skill players, front seven, secondary | -0.02 (0 of 9) | **+0.07 (p 0.01, 4 of 4)** |
+| Who wins: injury edge, shipped reading | -0.01 | +0.04 |
+| Who wins: injury edge, Questionable by practice | -0.01 | +0.07 (p 0.12) |
+
+Questionable players add nothing. Splitting by position helps since 2023 and hurt in every
+season before, the same split as rain in the sixth round: recent seasons react more to who is
+missing, which may be real or may be four seasons of luck. Nothing changes; the live log will
+show which over the coming seasons.
