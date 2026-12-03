@@ -2,7 +2,7 @@
  "n": 1027,
  "vs_market": 0.205,
  "se": 0.137,
- "all_picks_hit": 0.5287,
+ "all_picks_hit": 0.5297,
  "confident": {
   "n": 124,
   "won": 73
@@ -17,8 +17,8 @@
  },
  "vs_brain": {
   "n": 1027,
-  "gain": 0.14,
-  "se": 0.169
+  "gain": 0.057,
+  "se": 0.174
  },
  "method_in_use": "weather_injuries"
 }

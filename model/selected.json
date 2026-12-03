@@ -13,6 +13,8 @@
   ],
   "totals": [
    "wind",
+   "windy",
+   "dome",
    "rainy"
   ],
   "props": [
