@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-03T07:31:53Z",
+ "generated": "2026-12-03T07:52:52Z",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -9,7 +9,7 @@
    "kickoff": "2026-12-04T01:15:00Z",
    "home": "LA",
    "away": "KC",
-   "made_at": "2026-12-03T07:31:53Z",
+   "made_at": "2026-12-03T07:52:52Z",
    "frozen": false,
    "journal": "journal/2026/week-13/KC-at-LA.md",
    "moves": {
@@ -23,35 +23,35 @@
    "experts": [
     {
      "label": "Recent form",
-     "p": 0.5151,
+     "p": 0.516,
      "trust": 0.6127,
      "why": "Win rate, last 5 games +0.40 \u2192 LA; Point margin this season -2.8 \u2192 LA"
     },
     {
      "label": "Everything model",
-     "p": 0.5192,
+     "p": 0.5202,
      "trust": 0.5275,
      "why": "Win rate, last 5 games +0.40 \u2192 LA; Point margin this season -2.8 \u2192 LA"
     },
     {
      "label": "Rest and schedule",
-     "p": 0.5085,
+     "p": 0.5094,
      "trust": 0.0,
      "why": "Night game +1.0 \u2192 LA"
     },
     {
      "label": "Head to head",
-     "p": 0.4479,
+     "p": 0.4489,
      "trust": 0.0,
      "why": "Head-to-head margin, last 5 meetings -14 \u2192 KC; Head-to-head covers, last 5 meetings -0.20 \u2192 LA"
     }
    ],
    "moneyline": {
-    "p": 0.5229,
+    "p": 0.5238,
     "pick": "LA",
     "flag": "confident",
     "line": -1.5,
-    "market": 0.4748,
+    "market": 0.4758,
     "kalshi": 0.465,
     "lean": "LA"
    },
@@ -62,7 +62,7 @@
     "line": -1.5
    },
    "totals": {
-    "p": 0.5254,
+    "p": 0.5247,
     "pick": "over 42.5",
     "flag": "low",
     "line": 42.5
@@ -77,21 +77,21 @@
   "from": 2023,
   "moneyline": {
    "n": 1032,
-   "brain_acc": 0.686,
+   "brain_acc": 0.6851,
    "market_acc": 0.6793,
-   "vs_market": 0.149,
+   "vs_market": 0.148,
    "confident": {
-    "n": 63,
-    "won": 38
+    "n": 68,
+    "won": 39
    }
   },
   "spread": {
    "n": 1008,
-   "hit": 0.5
+   "hit": 0.497
   },
   "totals": {
    "n": 1027,
-   "hit": 0.5258,
+   "hit": 0.5307,
    "by": "weather_injuries"
   }
  },

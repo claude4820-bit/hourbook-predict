@@ -1,10 +1,10 @@
 # KC at LA, 2026 week 13
 
-Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 2:31 AM ET, first Wed Dec 2, 9:12 PM ET.
+Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 2:52 AM ET, first Wed Dec 2, 9:12 PM ET.
 
 ## Who wins
 
-Market: LA 47%, Kalshi LA 46%.
+Market: LA 48%, Kalshi LA 46%.
 Brain: LA 52%, pick **LA**, and it likes LA more than the market does.
 Confident: the brain is at least 3% away from the market and Recent form, Everything model agree.
 
@@ -45,22 +45,22 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 42.5 points, a coin flip by design.
-Weather and injuries model: over 53%, pick **over 42.5**. First call was 52%.
+Weather and injuries model: over 52%, pick **over 42.5**. First call was 52%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 53% | Indoors → over; Scoring ratings expect 40 recently and 42 over the longer run, against a line of 42.5 → over |
-| Brain (the old way, for the record) | 0.00 | 53% | the blend of the experts below |
-| Recent form | 0.39 | 51% | Win rate, last 5 games +0.40 → over; Point margin this season -2.8 → over |
+| Weather and injuries model (makes the call) | 1.00 | 52% | Indoors → over; Scoring ratings expect 40 recently and 42 over the longer run, against a line of 42.5 → over |
+| Brain (the old way, for the record) | 0.00 | 52% | the blend of the experts below |
+| Recent form | 0.38 | 51% | Win rate, last 5 games +0.40 → over; Point margin this season -2.8 → over |
 | Scoring trends | 0.00 | 52% | Both teams' points allowed, last 5 -16 → over; Both teams' recent totals vs their lines -3.8 → over |
 | Head to head | 0.00 | 49% | Head-to-head margin, last 5 meetings -14 → under; Head-to-head wins, last 5 meetings -0.30 → over |
 | Rest and schedule | 0.00 | 49% | Night game +1.0 → under; Rest days (home minus away) +1.0 → over |
 | Venue and travel | 0.00 | 54% | Time zones traveled (away minus home) +2.0 → over; Indoors (dome or closed roof) +1.0 → over |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.52 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.54 | 53% | nothing stands out, stays near the market |
+| Quarterbacks and coaches | 0.51 | 51% | nothing stands out, stays near the market |
+| Everything model | 0.35 | 54% | nothing stands out, stays near the market |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
