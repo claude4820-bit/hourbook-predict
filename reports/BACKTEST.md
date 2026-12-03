@@ -1,6 +1,6 @@
 # Backtest: Hourbook football model
 
-Data through 2026-11-30. Variables version `f843dc1d4d` (64 variables in hbpredict/variables.py). Generated 2026-12-03T07:52:52Z.
+Data through 2026-11-30. Variables version `f843dc1d4d` (64 variables in hbpredict/variables.py). Generated 2026-12-03T08:09:33Z.
 
 How it was tested: variables were chosen on the 2015-2022 seasons only. Then, from 2023 week 1 to 2026 week 12, the model was refit every week on games played before that week and predicted that week's games. Nothing from the test weeks was used to build it.
 
@@ -35,8 +35,8 @@ These are close to coin flips by design. Breaking even needs 52.4% at the usual 
 | Bet | Kept variables | All picks | Picks at 55%+ | Picks at 60%+ |
 |---|---|---|---|---|
 | Spread (cover) | Point margin this season, Head-to-head margin, last 5 meetings | 504-504 (50.0%) | 17-18 (48.6%) | – |
-| Total points (over/under) | Wind (mph), Real rain (over 1 mm) | 553-474 (53.8%) | 54-44 (55.1%) | 43-28 (60.6%) |
-| Team total points (prop) | Wind (mph), Opponent has a new starting QB | 1086-958 (53.1%) | 76-81 (48.4%) | 2-0 (100.0%) |
+| Total points (over/under) | Wind (mph), Real rain (over 1 mm) | 552-475 (53.8%) | 53-44 (54.6%) | 39-27 (59.1%) |
+| Team total points (prop) | Wind (mph), Opponent has a new starting QB | 1085-959 (53.1%) | 73-79 (48.0%) | 2-0 (100.0%) |
 
 ## Parlays (each week, the AI's most confident moneyline picks)
 
@@ -52,7 +52,7 @@ Gain is log loss saved per 1,000 games on the 2015-2022 seasons; above 0.3 count
 | Point margin this season | +0.70 | 6 | yes |
 | Head-to-head margin, last 5 meetings | +0.18 | 4 |  |
 | Spread (points home is favored by) | +0.13 | 6 |  |
-| Freezing (32 F or colder, outdoors) | +0.08 | 5 |  |
+| Freezing (32 F or colder, outdoors) | +0.12 | 5 |  |
 | Night game | +0.07 | 5 |  |
 | Indoors (dome or closed roof) | +0.04 | 4 |  |
 | Head-to-head wins, last 5 meetings | +0.03 | 3 |  |
@@ -79,15 +79,15 @@ Gain is log loss saved per 1,000 games on the 2015-2022 seasons; above 0.3 count
 | Each team's record with this referee | -0.38 | 3 |  |
 | QB starts so far (home minus away) | -0.38 | 4 |  |
 | Division rivals | -0.42 | 3 |  |
-| Wind (mph) | -0.47 | 3 |  |
-| Windy (15 mph or more) | -0.47 | 3 |  |
+| Wind (mph) | -0.48 | 4 |  |
+| Windy (15 mph or more) | -0.58 | 2 |  |
 | Home field (not a neutral site) | -0.75 | 4 |  |
 | Natural grass | -1.24 | 2 |  |
-| Real rain (over 1 mm) | -1.81 | 0 |  |
-| Rain during the game (mm) | -2.58 | 0 |  |
+| Real rain (over 1 mm) | -1.37 | 0 |  |
+| Rain during the game (mm) | -3.76 | 0 |  |
 
 Top 5 for spread (cover): Point margin this season +0.98; Beat the spread by, last 5 games +0.35; Elo margin minus the spread +0.24; Point margin, last 3 games +0.24; Head-to-head margin, last 5 meetings +0.17
 
-Top 5 for total points (over/under): Wind (mph) +2.50; Real rain (over 1 mm) +0.90; Natural grass +0.61; Indoors (dome or closed roof) +0.31; Windy (15 mph or more) +0.22
+Top 5 for total points (over/under): Wind (mph) +2.60; Real rain (over 1 mm) +1.04; Natural grass +0.61; Windy (15 mph or more) +0.34; Indoors (dome or closed roof) +0.31
 
-Top 5 for team total points (prop): Wind (mph) +1.76; Indoors +0.57; Opponent has a new starting QB +0.46; Playing at home +0.18; Team has a new starting QB +0.13
+Top 5 for team total points (prop): Wind (mph) +1.79; Indoors +0.57; Opponent has a new starting QB +0.46; Playing at home +0.18; Team has a new starting QB +0.13

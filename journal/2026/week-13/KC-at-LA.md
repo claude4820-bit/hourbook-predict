@@ -1,6 +1,6 @@
 # KC at LA, 2026 week 13
 
-Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 2:52 AM ET, first Wed Dec 2, 9:12 PM ET.
+Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 3:09 AM ET, first Wed Dec 2, 9:12 PM ET.
 
 ## Who wins
 
@@ -51,6 +51,7 @@ Low confidence: within 3% of the line.
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
 | Weather and injuries model (makes the call) | 1.00 | 52% | Indoors → over; Scoring ratings expect 40 recently and 42 over the longer run, against a line of 42.5 → over |
+| Weather, injuries and starting QB (trial) | 0.00 | 53% | Starting QBs: KC: Patrick Mahomes expected to start; LA: Matthew Stafford expected to start |
 | Brain (the old way, for the record) | 0.00 | 52% | the blend of the experts below |
 | Recent form | 0.38 | 51% | Win rate, last 5 games +0.40 → over; Point margin this season -2.8 → over |
 | Scoring trends | 0.00 | 52% | Both teams' points allowed, last 5 -16 → over; Both teams' recent totals vs their lines -3.8 → over |
