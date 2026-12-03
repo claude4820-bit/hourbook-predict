@@ -174,6 +174,8 @@ class ClosingLine(unittest.TestCase):
             self.assertIn("Closing line:", P.clv_note(r))
             card = P.scorecard(picks, P.load(Path(t) / "none2.csv", P.EXPERT_COLS))
             self.assertEqual(card["questions"]["totals"]["closing_line"]["n"], 1)
+            md = P.live_md(card, ko + pd.Timedelta(days=1))
+            self.assertIn("Closing line: moved toward our first call", md)
 
 
 class Trust(unittest.TestCase):
@@ -375,6 +377,7 @@ class EndToEnd(unittest.TestCase):
             self.assertTrue(all("moneyline" in g for g in pub["games"]))
             self.assertTrue((root / "log" / "picks.csv").exists())
             self.assertTrue(any(root.glob("journal/2020/week-*/*.md")))
+            self.assertIn("No asked game has been played yet.", (root / "reports" / "LIVE.md").read_text())
 
 
 if __name__ == "__main__":

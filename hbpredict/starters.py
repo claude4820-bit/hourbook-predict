@@ -157,5 +157,5 @@ def scorecard(log: pd.DataFrame) -> dict:
         return {"checked": 0}
     a = pd.to_numeric(d.actual_new).astype(int)
     n = pd.to_numeric(d.new).astype(int)
-    return {"checked": int(len(d)), "changes": int(a.sum()), "caught": int(((a == 1) & (n == 1)).sum()),
-            "flagged": int(n.sum()), "flags_right": int(((a == 1) & (n == 1)).sum())}
+    return {"checked": int(len(d)), "changes": int(a.sum()), "flagged": int(n.sum()),
+            "right": int(((a == 1) & (n == 1)).sum())}

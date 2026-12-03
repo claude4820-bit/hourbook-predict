@@ -329,6 +329,45 @@ def scorecard(picks: pd.DataFrame, exps: pd.DataFrame) -> dict:
     return out
 
 
+def live_md(card: dict, now: pd.Timestamp) -> str:
+    """reports/LIVE.md: the record of calls made before kickoff and scored after."""
+    L = ["# Live record", "",
+         f"Built {iso(now)}. Only calls logged before kickoff count, scored once the game is played. "
+         "*vs market* is the log loss saved per game against the market, times 100 (above 0 is better). "
+         "*Closing line* is how the line moved between our first call and kickoff: a line that keeps "
+         "moving toward our calls is the quickest sign of a real edge.", ""]
+    qs = card.get("questions", {})
+    if not card.get("scored"):
+        L += ["No asked game has been played yet.", ""]
+    for q in E.QUESTIONS:
+        r = qs.get(q)
+        if not r:
+            continue
+        L += [f"## {E.QUESTION_LABEL[q]}", "",
+              f"{r['n']} games, {r['hits']} picks right ({r['hits'] / max(r['n'], 1):.0%}), "
+              f"vs market {r['vs_market']:+.2f}. Confident picks: {r['confident']['hits']} of {r['confident']['n']}."]
+        c = r.get("closing_line")
+        if c:
+            unit = "points" if c["unit"] == "points" else "points of win chance"
+            L.append(f"Closing line: moved toward our first call {c['toward']} times, against it {c['against']}, "
+                     f"average {c['avg']:+.2f} {unit} over {c['n']} games.")
+        ex = r.get("experts", {})
+        if q == "totals" and ex:
+            rows = [(TM.LABEL + " (makes the call)", ex.get(TM.NAME)), (TM.TRIAL_LABEL, ex.get(TM.TRIAL)),
+                    ("Brain (the old way)", ex.get("brain"))]
+            rows = [(a, b) for a, b in rows if b]
+            if rows:
+                L += ["", "| Way | Games | vs market |", "|---|---:|---:|"]
+                L += [f"| {a} | {b['n']} | {b['vs_market']:+.2f} |" for a, b in rows]
+        L.append("")
+    s = card.get("starters") or {}
+    if s.get("checked"):
+        L += ["## Starting-QB guess", "",
+              f"{s['checked']} team-games checked: {s['changes']} new starters, {s['flagged']} flagged, "
+              f"{s['right']} of the flags right.", ""]
+    return "\n".join(L)
+
+
 # ---------------------------------------------------------------------------
 # Journal
 # ---------------------------------------------------------------------------
@@ -572,6 +611,8 @@ def run(ctx: pd.DataFrame, root: Path, selected: dict, weights: dict, markets: p
     if totals and totals.get("starters_card"):
         card["starters"] = totals["starters_card"]
     B.save_json(root / "log" / "scorecard.json", card)
+    (root / "reports").mkdir(parents=True, exist_ok=True)
+    (root / "reports" / "LIVE.md").write_text(live_md(card, now))
     write_journal(root, picks, exps, ctx, now)
     pub = public_json(picks, exps, card, sb, now, missing, bad, root,
                       totals_record=totals.get("record") if use_model else None)
