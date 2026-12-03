@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-03T08:28:22Z",
+ "generated": "2026-12-03T09:00:06Z",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -9,7 +9,7 @@
    "kickoff": "2026-12-04T01:15:00Z",
    "home": "LA",
    "away": "KC",
-   "made_at": "2026-12-03T08:28:22Z",
+   "made_at": "2026-12-03T09:00:06Z",
    "frozen": false,
    "journal": "journal/2026/week-13/KC-at-LA.md",
    "moves": {
@@ -23,35 +23,35 @@
    "experts": [
     {
      "label": "Recent form",
-     "p": 0.516,
+     "p": 0.5151,
      "trust": 0.6127,
      "why": "Win rate, last 5 games +0.40 \u2192 LA; Point margin this season -2.8 \u2192 LA"
     },
     {
      "label": "Everything model",
-     "p": 0.5202,
+     "p": 0.5192,
      "trust": 0.5275,
      "why": "Win rate, last 5 games +0.40 \u2192 LA; Point margin this season -2.8 \u2192 LA"
     },
     {
      "label": "Rest and schedule",
-     "p": 0.5094,
+     "p": 0.5085,
      "trust": 0.0,
      "why": "Night game +1.0 \u2192 LA"
     },
     {
      "label": "Head to head",
-     "p": 0.4489,
+     "p": 0.4479,
      "trust": 0.0,
      "why": "Head-to-head margin, last 5 meetings -14 \u2192 KC; Head-to-head covers, last 5 meetings -0.20 \u2192 LA"
     }
    ],
    "moneyline": {
-    "p": 0.5238,
+    "p": 0.5229,
     "pick": "LA",
     "flag": "confident",
     "line": -1.5,
-    "market": 0.4758,
+    "market": 0.4748,
     "kalshi": 0.465,
     "lean": "LA"
    },
@@ -62,7 +62,7 @@
     "line": -1.5
    },
    "totals": {
-    "p": 0.5245,
+    "p": 0.5246,
     "pick": "over 42.5",
     "flag": "low",
     "line": 42.5
@@ -82,7 +82,7 @@
    "n": 1032,
    "brain_acc": 0.686,
    "market_acc": 0.6793,
-   "vs_market": 0.139,
+   "vs_market": 0.149,
    "confident": {
     "n": 63,
     "won": 38
@@ -90,11 +90,11 @@
   },
   "spread": {
    "n": 1008,
-   "hit": 0.5069
+   "hit": 0.5
   },
   "totals": {
    "n": 1027,
-   "hit": 0.5307,
+   "hit": 0.5287,
    "by": "weather_injuries"
   }
  },

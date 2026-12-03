@@ -1,10 +1,10 @@
 # KC at LA, 2026 week 13
 
-Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 3:28 AM ET, first Wed Dec 2, 9:12 PM ET.
+Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:00 AM ET, first Wed Dec 2, 9:12 PM ET.
 
 ## Who wins
 
-Market: LA 48%, Kalshi LA 46%.
+Market: LA 47%, Kalshi LA 46%.
 Brain: LA 52%, pick **LA**, and it likes LA more than the market does.
 Confident: the brain is at least 3% away from the market and Recent form, Everything model agree.
 
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.51 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.35 | 54% | nothing stands out, stays near the market |
+| Everything model | 0.34 | 54% | nothing stands out, stays near the market |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

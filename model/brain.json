@@ -3,8 +3,8 @@
  "experts_version": "050514bb02",
  "variables_version": "f843dc1d4d",
  "selected": "6ac37db118",
- "weather_archive": 13,
- "built": "2026-12-03T08:28:28Z",
+ "weather_archive": 16,
+ "built": "2026-12-03T09:00:12Z",
  "weights": {
   "moneyline": {
    "ratings": 0.0,
@@ -38,16 +38,16 @@
   },
   "totals": {
    "ratings": 0.0,
-   "form": 0.3807,
+   "form": 0.3797,
    "vs_line": 0.0,
    "scoring": 0.0,
    "h2h": 0.0,
    "schedule": 0.0,
    "venue": 0.0,
-   "weather": 0.1597,
+   "weather": 0.1662,
    "referee": 0.0,
-   "qb": 0.5133,
-   "all_in": 0.3502,
+   "qb": 0.5127,
+   "all_in": 0.3398,
    "kalshi": 0.0,
    "line_move": 0.0
   }
