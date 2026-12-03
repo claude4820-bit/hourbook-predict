@@ -1,6 +1,6 @@
 # HOU at PIT, 2026 week 13
 
-Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Thu Dec 3, 5:11 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Thu Dec 3, 6:09 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 44% | Head-to-head covers, last 5 meetings +0.10 → HOU |
 | Rest and schedule | 0.00 | 48% | Night game +1.0 → PIT |
 | Venue and travel | 0.00 | 44% | Natural grass +1.0 → HOU |
-| Weather | 0.00 | 45% | Rain during the game (mm) +2.7 → PIT; Wind (mph) +13 → HOU |
+| Weather | 0.00 | 44% | Wind (mph) +13 → HOU; Real rain (over 1 mm) +1.0 → HOU |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 44% | Coach's games with the team (home minus away) -1.7 → HOU; QB starts so far (home minus away) -0.81 → HOU |
 | Everything model | 0.53 | 45% | nothing stands out, stays near the market |
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 50% | Head-to-head covers, last 5 meetings +0.10 → HOU |
 | Rest and schedule | 0.00 | 56% | Night game +1.0 → PIT; Late in the season (week 13+) +1.0 → PIT |
 | Venue and travel | 0.00 | 49% | Natural grass +1.0 → HOU |
-| Weather | 0.00 | 47% | Real rain (over 1 mm) +1.0 → HOU; Rain during the game (mm) +2.7 → PIT |
+| Weather | 0.00 | 46% | Real rain (over 1 mm) +1.0 → HOU; Rain during the game (mm) +2.7 → PIT |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 49% | Coach's games with the team (home minus away) -1.7 → HOU |
 | Everything model | 0.00 | 50% | nothing stands out, stays near the market |
@@ -52,16 +52,16 @@ Low confidence: within 3% of the line.
 |---|---:|---:|---|
 | Weather and injuries model (makes the call) | 1.00 | 47% | Weather 56 F, wind 13 mph → under; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 48% | Starting QBs: HOU: C.J. Stroud expected to start; PIT: Mason Rudolph expected to start |
-| Brain (the old way, for the record) | 0.00 | 43% | the blend of the experts below |
-| Recent form | 0.38 | 49% | Point margin, last 8 games -2.4 → under; Points allowed, last 5 games -4.8 → under |
+| Brain (the old way, for the record) | 0.00 | 45% | the blend of the experts below |
+| Recent form | 0.39 | 49% | Point margin, last 8 games -2.4 → under; Points allowed, last 5 games -4.8 → under |
 | Scoring trends | 0.00 | 50% | Both teams' recent game totals minus this line +5.0 → under |
 | Head to head | 0.00 | 49% | Head-to-head wins, last 5 meetings +0.10 → under; Head-to-head covers, last 5 meetings +0.10 → over |
 | Rest and schedule | 0.00 | 50% | Night game +1.0 → under; Rest days (home minus away) +2.0 → over |
 | Venue and travel | 0.00 | 48% | Natural grass +1.0 → under |
-| Weather | 0.14 | 34% | Rain during the game (mm) +2.7 → under; Wind (mph) +13 → under |
+| Weather | 0.16 | 34% | Rain during the game (mm) +2.7 → under; Real rain (over 1 mm) +1.0 → over |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.51 | 50% | Coach's games with the team (home minus away) -1.7 → under |
-| Everything model | 0.39 | 39% | Real rain (over 1 mm) +1.0 → under; Wind (mph) +13 → under |
+| Everything model | 0.50 | 46% | Wind (mph) +13 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

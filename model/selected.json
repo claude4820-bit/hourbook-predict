@@ -12,13 +12,11 @@
    "h2h_margin"
   ],
   "totals": [
-   "wind",
-   "rainy"
+   "wind"
   ],
   "props": [
    "side_wind",
-   "side_opp_qb_new",
-   "side_rain"
+   "side_opp_qb_new"
   ]
  }
 }

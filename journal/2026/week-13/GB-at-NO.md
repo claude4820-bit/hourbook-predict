@@ -1,6 +1,6 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 5:11 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 6:09 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -19,7 +19,7 @@ Low confidence: within 3% of the market.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 27% | New starting QB (away minus home) -1.0 → GB; QB starts so far (home minus away) -1.6 → GB |
-| Everything model | 0.53 | 29% | Win rate, last 5 games -0.20 → GB; Point margin this season -4.0 → NO |
+| Everything model | 0.53 | 28% | Win rate, last 5 games -0.20 → GB; Point margin this season -4.0 → NO |
 | Kalshi price | 0.00 | 28% | Kalshi has the home team at 28% |
 | Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
@@ -52,8 +52,8 @@ Low confidence: within 3% of the line.
 |---|---:|---:|---|
 | Weather and injuries model (makes the call) | 1.00 | 51% | Indoors → over; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 51% | Starting QBs: GB: Jordan Love expected to start; NO: Tyler Shough expected to start |
-| Brain (the old way, for the record) | 0.00 | 46% | the blend of the experts below |
-| Recent form | 0.38 | 47% | Point margin, last 8 games -9.6 → under; Point margin this season -4.0 → over |
+| Brain (the old way, for the record) | 0.00 | 47% | the blend of the experts below |
+| Recent form | 0.39 | 47% | Point margin, last 8 games -9.6 → under; Point margin this season -4.0 → over |
 | Scoring trends | 0.00 | 51% | Both teams' recent totals vs their lines -6.0 → over; Both teams' overs, last 8 games -0.25 → over |
 | Head to head | 0.00 | 51% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head covers, last 5 meetings -0.10 → under |
 | Rest and schedule | 0.00 | 49% | Rest days (home minus away) -4.0 → under |
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.51 | 42% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.39 | 54% | nothing stands out, stays near the market |
+| Everything model | 0.50 | 54% | nothing stands out, stays near the market |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
