@@ -3,4 +3,18 @@
 # A line that says "week" would add every game in the next 7 days.
 # Notes after # are ignored.
 
-KC @ LA   # Thursday night, Dec 3
+# Week 13: every game this weekend.
+KC @ LA     # Thursday night, Dec 3
+DET @ ATL   # Sunday, Dec 6
+JAX @ CHI
+CIN @ CLE
+GB @ NO
+SF @ NYG
+LAC @ TB
+WAS @ TEN
+PHI @ ARI
+MIA @ DEN
+CAR @ MIN
+BUF @ NE
+HOU @ PIT   # Sunday night
+DAL @ SEA   # Monday night, Dec 7
