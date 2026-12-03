@@ -43,11 +43,14 @@ def main(argv=None) -> int:
     ap.add_argument("--no-markets", action="store_true", help="skip the Kalshi price snapshot")
     ap.add_argument("--force", action="store_true", help="rebuild the first study and the brain")
     ap.add_argument("--max-weather-calls", type=int, default=3000)
+    ap.add_argument("--weather-minutes", type=float, default=12.0,
+                    help="stop fetching weather after this long; the rest comes next run")
     a = ap.parse_args(argv)
 
     g = data.load(a.games)
     wpath = ROOT / "data" / "weather.csv"
-    cache = weather.load_cache(wpath) if a.no_weather else weather.update(g, wpath, max_calls=a.max_weather_calls)
+    cache = weather.load_cache(wpath) if a.no_weather else weather.update(g, wpath, max_calls=a.max_weather_calls,
+                                                                                    minutes=a.weather_minutes)
     g = weather.attach(g, cache)
     ctx = V.build_context(g)
     through = str(g[g.played].gameday.max())

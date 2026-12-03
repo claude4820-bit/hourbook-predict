@@ -49,7 +49,7 @@ switched to `"live"` after the review shows it beating the market. Ideas waiting
 ## Data, all free
 
 - Games, scores, lines, quarterbacks, referees: [nflverse](https://github.com/nflverse/nfldata).
-- Weather: [Open-Meteo](https://open-meteo.com/) (free for non-commercial use).
+- Weather: [Open-Meteo](https://open-meteo.com/) (free for non-commercial use). Each run fetches for up to 12 minutes, newest games first, so years of history fill in over the first few runs.
 - Kalshi prices: Kalshi's public market data (read only, no account).
 
 ## Running it yourself

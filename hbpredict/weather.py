@@ -88,9 +88,13 @@ def load_cache(path: Path) -> pd.DataFrame:
 
 
 def update(g: pd.DataFrame, path: Path, max_calls: int = 3000, pause: float = 0.12,
-           now: pd.Timestamp | None = None, log=print) -> pd.DataFrame:
-    """Fetch weather for outdoor games missing from the cache (and refresh forecasts)."""
+           now: pd.Timestamp | None = None, log=print, minutes: float = 12.0) -> pd.DataFrame:
+    """Fetch weather for outdoor games missing from the cache (and refresh forecasts).
+
+    Stops after `minutes` so a run always has time to save. Years of history fill in
+    over the first few runs, newest games first."""
     now = now or pd.Timestamp.now(tz="UTC")
+    t0 = time.monotonic()
     cache = load_cache(path)
     have = dict(zip(cache.game_id, cache.source))
     horizon = now + pd.Timedelta(days=15)
@@ -108,7 +112,7 @@ def update(g: pd.DataFrame, path: Path, max_calls: int = 3000, pause: float = 0.
     todo = todo.sort_values("kickoff", ascending=False)
     rows, calls, misses = [], 0, 0
     for r in todo.itertuples(index=False):
-        if calls >= max_calls:
+        if calls >= max_calls or time.monotonic() - t0 > minutes * 60:
             break
         place = STADIUMS.get(r.stadium_id)
         if not place:
