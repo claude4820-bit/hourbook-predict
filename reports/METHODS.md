@@ -350,5 +350,5 @@ and matched exactly.
 
 Questionable players add nothing. Splitting by position helps since 2023 and hurt in every
 season before, the same split as rain in the sixth round: recent seasons react more to who is
-missing, which may be real or may be four seasons of luck. Nothing changes; the live log will
-show which over the coming seasons.
+missing, which may be real or may be four seasons of luck. Nothing changes; another season of
+games will tell which.
