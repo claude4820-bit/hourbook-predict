@@ -160,3 +160,20 @@ nobody knew before kickoff. The model now uses kickoff readings for past games.
 how far the line moved toward the first call (`clv` in `log/picks.csv`, totals in
 `log/scorecard.json`, one line in each game's journal). If the line keeps moving toward our
 calls, that is evidence of an edge long before wins and losses can show one.
+
+**More ideas, one at a time.** Each added to the current setup for its question, refit every
+week, scored game for game. None holds in both windows, so nothing else changes:
+
+| Idea | 2014-2022 | 2023 on |
+|---|---:|---:|
+| Spread: win chance against the spread (do the two markets disagree?) | +0.05 (p 0.21) | -0.07 |
+| Spread: home underdogs | +0.06 (p 0.15) | -0.08 |
+| Spread: key numbers 3 and 7, half-point lines | +0.03 | -0.06 |
+| Spread: big favourites (10 or more) | +0.04 | +0.00 |
+| Spread: new starting QB | +0.03 | -0.04 |
+| Over/under: big spreads (blowouts slow down) | +0.00 | -0.02 |
+| Over/under: first four weeks | +0.01 | -0.03 |
+| Over/under: home underdogs | -0.00 | -0.00 |
+
+The spread ideas that looked good in older seasons all turned in 2023 on, which is the pattern a
+market that learns from its own past leaves behind.
