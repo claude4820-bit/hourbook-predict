@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-03T02:12:14Z",
+ "generated": "2026-12-03T03:07:37Z",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -9,38 +9,41 @@
    "kickoff": "2026-12-04T01:15:00Z",
    "home": "LA",
    "away": "KC",
-   "made_at": "2026-12-03T02:12:14Z",
+   "made_at": "2026-12-03T03:07:37Z",
    "frozen": false,
    "journal": "journal/2026/week-13/KC-at-LA.md",
    "moves": {
     "line_first": 0.4736,
     "line_now": 0.4736,
-    "since": "2026-12-03T01:59:49Z"
+    "since": "2026-12-03T01:59:49Z",
+    "kalshi_first": 0.465,
+    "kalshi_now": 0.465,
+    "kalshi_since": "2026-12-03T03:07:37Z"
    },
    "experts": [
     {
      "label": "Recent form",
      "p": 0.5138,
      "trust": 0.6127,
-     "why": "Win rate, last 5 games +0.40, favors LA; Point margin this season -2.8, favors LA"
+     "why": "Win rate, last 5 games +0.40 \u2192 LA; Point margin this season -2.8 \u2192 LA"
     },
     {
      "label": "Everything model",
      "p": 0.518,
      "trust": 0.5275,
-     "why": "Win rate, last 5 games +0.40, favors LA; Point margin this season -2.8, favors LA"
+     "why": "Win rate, last 5 games +0.40 \u2192 LA; Point margin this season -2.8 \u2192 LA"
     },
     {
      "label": "Rest and schedule",
      "p": 0.5072,
      "trust": 0.0,
-     "why": "Night game +1.0, favors LA; Division rivals +0.00, favors LA"
+     "why": "Night game +1.0 \u2192 LA"
     },
     {
      "label": "Head to head",
      "p": 0.4467,
      "trust": 0.0,
-     "why": "Head-to-head margin, last 5 meetings -14, favors KC; Head-to-head covers, last 5 meetings -0.20, favors LA"
+     "why": "Head-to-head margin, last 5 meetings -14 \u2192 KC; Head-to-head covers, last 5 meetings -0.20 \u2192 LA"
     }
    ],
    "moneyline": {
@@ -49,6 +52,7 @@
     "flag": "confident",
     "line": -1.5,
     "market": 0.4736,
+    "kalshi": 0.465,
     "lean": "LA"
    },
    "spread": {
@@ -58,7 +62,7 @@
     "line": -1.5
    },
    "totals": {
-    "p": 0.5178,
+    "p": 0.5184,
     "pick": "over 42.5",
     "flag": "low",
     "line": 42.5
