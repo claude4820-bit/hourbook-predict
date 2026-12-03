@@ -300,5 +300,6 @@ Like play-by-play efficiency, the line already knows it. Nothing changes.
 
 Two other checks couldn't be run from the build machine: archived weather forecasts (to score
 the over/under model on what the forecast said a day or three ahead, as it runs live) and past
-opening lines. Both services refused the connection, so the live log keeps collecting them
-going forward instead (`log/markets.csv`, and each pick's first call in `log/picks.csv`).
+opening lines. Both services refused the connection. Going forward the live runs keep both: line moves in
+`log/markets.csv` and each pick's first call in `log/picks.csv`, and each run's forecast stays
+in the history of `data/weather.csv`.
