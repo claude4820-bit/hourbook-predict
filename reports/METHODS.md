@@ -182,3 +182,29 @@ market that learns from its own past leaves behind.
 (`hbpredict/starters.py`, `log/starters.csv`), and an over/under model that uses it is logged
 next to the real call as a trial with no say. Once enough games are played, its record and the
 guess's hit rate show whether it should take over.
+
+## 7. Fourth round: is the over/under default fragile?
+
+The live code replayed week by week from 2015 (3,179 games), with the setting changed one at a
+time. Gains are log-loss points per 100 games against the closing total; p is the chance of
+a gain this size if the model had no edge (bootstrap by week).
+
+| Setting | 2015 on | p | 2015-2022 | 2023 on |
+|---|---:|---:|---:|---:|
+| As shipped (shrink 1000, trained from 2008) | +0.17 | 0.007 | +0.16 | +0.20 |
+| Less shrinking (300) | +0.21 | 0.02 | +0.15 | +0.32 |
+| More shrinking (3000) | +0.11 | 0.004 | +0.11 | +0.10 |
+| Trained from 2012 | +0.16 | 0.01 | +0.17 | +0.14 |
+| Without weather | +0.05 | 0.10 | +0.03 | +0.09 |
+| Without injuries | +0.13 | 0.02 | +0.17 | +0.05 |
+| Without scoring ratings | +0.16 | 0.006 | +0.13 | +0.21 |
+
+It holds under every setting. Weather carries most of it; injuries add the rest in recent
+seasons.
+
+**At real odds.** Betting every call at the usual -110 (break-even 52.4%) would have won 53.1%
+of 3,179 bets, about +1% a bet, which is within the noise. The calls 2 points or more from 50%
+won 55.7% of 795 (+6% a bet, p 0.03); the confident calls, 3 points or more, won 56.1% of 344
+(+7% a bet, p 0.09; 8 of 12 seasons up, from -18% in 2017 to +43% in 2018). The confident line
+stays at 3 points: moving it to 2 after seeing these numbers would be fitting to the past.
+Real prices vary from -105 to -115, and a season can easily lose.
