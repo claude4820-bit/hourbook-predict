@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-12-03T02:12:22Z",
+  "built": "2026-12-03T03:33:12Z",
   "score_from": 2023,
   "warmup_from": 2021,
   "prior_games": 1000,
@@ -12,11 +12,11 @@
  "questions": {
   "moneyline": {
    "n": 1032,
-   "brain_logloss": 0.6065,
+   "brain_logloss": 0.6067,
    "market_logloss": 0.608,
    "brain_vs_market": {
     "n": 1032,
-    "gain": 0.146,
+    "gain": 0.135,
     "se": 0.113
    },
    "brain_acc": 0.686,
@@ -29,7 +29,7 @@
     },
     "2024": {
      "n": 285,
-     "vs_market": -0.004,
+     "vs_market": -0.047,
      "acc": 0.7123
     },
     "2025": {
@@ -133,11 +133,11 @@
      "label": "Weather",
      "status": "live",
      "source": "history",
-     "n": 187,
-     "gain": -0.158,
-     "se": 0.288,
-     "last8_gain": null,
-     "last8_n": 0,
+     "n": 244,
+     "gain": -1.198,
+     "se": 0.79,
+     "last8_gain": -3.303,
+     "last8_n": 25,
      "weight": 0.0,
      "weight_8wk_ago": 0.0,
      "verdict": "doesn't help yet"
@@ -332,11 +332,11 @@
      "label": "Weather",
      "status": "live",
      "source": "history",
-     "n": 186,
-     "gain": -0.315,
-     "se": 0.206,
-     "last8_gain": null,
-     "last8_n": 0,
+     "n": 241,
+     "gain": -1.099,
+     "se": 0.995,
+     "last8_gain": -4.407,
+     "last8_n": 24,
      "weight": 0.0,
      "weight_8wk_ago": 0.0,
      "verdict": "doesn't help yet"
@@ -384,14 +384,14 @@
   },
   "totals": {
    "n": 1027,
-   "brain_logloss": 0.6932,
+   "brain_logloss": 0.693,
    "market_logloss": 0.6931,
    "brain_vs_market": {
     "n": 1027,
-    "gain": -0.004,
-    "se": 0.102
+    "gain": 0.012,
+    "se": 0.101
    },
-   "brain_acc": 0.5063,
+   "brain_acc": 0.5073,
    "by_season": {
     "2023": {
      "n": 281,
@@ -405,23 +405,23 @@
     },
     "2025": {
      "n": 285,
-     "vs_market": -0.123,
-     "acc": 0.4807
+     "vs_market": -0.124,
+     "acc": 0.4772
     },
     "2026": {
      "n": 179,
-     "vs_market": 0.137,
-     "acc": 0.5251
+     "vs_market": 0.231,
+     "acc": 0.5363
     }
    },
    "confident": {
-    "n": 78,
+    "n": 77,
     "won": 43,
     "expected_by_market": 0.5,
-    "expected_by_brain": 0.5388,
-    "roi_at_110": 0.0524
+    "expected_by_brain": 0.5387,
+    "roi_at_110": 0.0661
    },
-   "all_picks_hit": 0.5063,
+   "all_picks_hit": 0.5073,
    "experts": {
     "form": {
      "label": "Recent form",
@@ -432,8 +432,8 @@
      "se": 0.116,
      "last8_gain": 0.033,
      "last8_n": 115,
-     "weight": 0.4015,
-     "weight_8wk_ago": 0.3705,
+     "weight": 0.3993,
+     "weight_8wk_ago": 0.372,
      "verdict": "maybe helps"
     },
     "scoring": {
@@ -492,11 +492,11 @@
      "label": "Weather",
      "status": "live",
      "source": "history",
-     "n": 184,
-     "gain": -0.181,
-     "se": 0.675,
-     "last8_gain": null,
-     "last8_n": 0,
+     "n": 242,
+     "gain": -0.805,
+     "se": 0.755,
+     "last8_gain": 1.158,
+     "last8_n": 26,
      "weight": 0.0,
      "weight_8wk_ago": 0.0,
      "verdict": "doesn't help yet"
@@ -523,8 +523,8 @@
      "se": 0.168,
      "last8_gain": 0.12,
      "last8_n": 115,
-     "weight": 0.5164,
-     "weight_8wk_ago": 0.4721,
+     "weight": 0.5152,
+     "weight_8wk_ago": 0.4741,
      "verdict": "maybe helps"
     },
     "all_in": {
@@ -532,12 +532,12 @@
      "status": "live",
      "source": "history",
      "n": 1027,
-     "gain": 0.039,
-     "se": 0.144,
-     "last8_gain": 0.275,
+     "gain": 0.081,
+     "se": 0.146,
+     "last8_gain": 0.848,
      "last8_n": 115,
-     "weight": 0.3381,
-     "weight_8wk_ago": 0.2628,
+     "weight": 0.4328,
+     "weight_8wk_ago": 0.0,
      "verdict": "maybe helps"
     }
    }

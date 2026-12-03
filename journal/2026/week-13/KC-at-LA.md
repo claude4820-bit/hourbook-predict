@@ -1,6 +1,6 @@
 # KC at LA, 2026 week 13
 
-Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Wed Dec 2, 10:07 PM ET, first Wed Dec 2, 9:12 PM ET.
+Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Wed Dec 2, 10:33 PM ET, first Wed Dec 2, 9:12 PM ET.
 
 ## Who wins
 
@@ -58,6 +58,6 @@ Low confidence: within 3% of the market.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.52 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.34 | 53% | nothing stands out, stays near the market |
+| Everything model | 0.43 | 53% | nothing stands out, stays near the market |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.

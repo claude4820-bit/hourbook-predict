@@ -1,4 +1,4 @@
 game_id,espn,season,week,kickoff,home,away,question,line,market_p,kalshi_p,p,pick,lean,flag,agree,oppose,first_made_at,first_p,made_at,version,y,hit,ll_brain,ll_market,scored_at
-2026_13_KC_LA,401873096,2026,13,2026-12-04T01:15:00Z,LA,KC,moneyline,-1.5,0.4736,0.465,0.5217,LA,LA,confident,form;all_in,,2026-12-03T02:12:14Z,0.5217,2026-12-03T03:07:37Z,ea669876fa2-vf843dc1d4d,,,,,
-2026_13_KC_LA,401873096,2026,13,2026-12-04T01:15:00Z,LA,KC,spread,-1.5,0.5,,0.4996,KC -1.5,,low,form,,2026-12-03T02:12:14Z,0.4996,2026-12-03T03:07:37Z,ea669876fa2-vf843dc1d4d,,,,,
-2026_13_KC_LA,401873096,2026,13,2026-12-04T01:15:00Z,LA,KC,totals,42.5,0.5,,0.5184,over 42.5,,low,form;qb;all_in,,2026-12-03T02:12:14Z,0.5178,2026-12-03T03:07:37Z,ea669876fa2-vf843dc1d4d,,,,,
+2026_13_KC_LA,401873096,2026,13,2026-12-04T01:15:00Z,LA,KC,moneyline,-1.5,0.4736,0.465,0.5217,LA,LA,confident,form;all_in,,2026-12-03T02:12:14Z,0.5217,2026-12-03T03:33:06Z,ea669876fa2-vf843dc1d4d,,,,,
+2026_13_KC_LA,401873096,2026,13,2026-12-04T01:15:00Z,LA,KC,spread,-1.5,0.5,,0.4996,KC -1.5,,low,form,,2026-12-03T02:12:14Z,0.4996,2026-12-03T03:33:06Z,ea669876fa2-vf843dc1d4d,,,,,
+2026_13_KC_LA,401873096,2026,13,2026-12-04T01:15:00Z,LA,KC,totals,42.5,0.5,,0.5208,over 42.5,,low,form;qb;all_in,,2026-12-03T02:12:14Z,0.5178,2026-12-03T03:33:06Z,ea669876fa2-vf843dc1d4d,,,,,
