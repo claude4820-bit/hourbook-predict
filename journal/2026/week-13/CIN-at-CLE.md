@@ -1,26 +1,26 @@
 # CIN at CLE, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 4:31 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 5:11 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: CLE 26%, Kalshi CLE 25%.
-Brain: CLE 25%, pick **CIN**, and it likes CIN more than the market does.
+Market: CLE 25%, Kalshi CLE 24%.
+Brain: CLE 24%, pick **CIN**, and it likes CIN more than the market does. First call was 25%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance CLE wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 24% | Elo rating gap (with home edge) -1.1 → CIN; Elo margin minus the spread +2.7 → CIN |
-| Recent form | 0.61 | 25% | Point margin this season -12 → CLE; Win rate, last 5 games -0.40 → CIN |
-| Beating the line | 0.00 | 26% | Beat the spread by, last 5 games -6.0 → CIN |
-| Head to head | 0.00 | 25% | Head-to-head margin, last 5 meetings -8.2 → CIN; Head-to-head totals vs line, last 5 meetings -7.9 → CLE |
-| Rest and schedule | 0.00 | 25% | Division rivals +1.0 → CIN |
-| Venue and travel | 0.00 | 26% | Natural grass +1.0 → CIN |
-| Weather | 0.00 | 30% | Rain during the game (mm) +2.3 → CLE; Wind (mph) +9.1 → CLE |
+| Power ratings | 0.00 | 23% | Elo rating gap (with home edge) -1.1 → CIN; Elo margin minus the spread +2.7 → CIN |
+| Recent form | 0.61 | 24% | Point margin this season -12 → CLE; Win rate, last 5 games -0.40 → CIN |
+| Beating the line | 0.00 | 24% | Beat the spread by, last 5 games -6.0 → CIN |
+| Head to head | 0.00 | 24% | Head-to-head margin, last 5 meetings -8.2 → CIN; Head-to-head totals vs line, last 5 meetings -7.9 → CLE |
+| Rest and schedule | 0.00 | 24% | Division rivals +1.0 → CIN |
+| Venue and travel | 0.00 | 25% | Natural grass +1.0 → CIN |
+| Weather | 0.00 | 22% | Wind (mph) +24 → CIN; Windy (15 mph or more) +1.0 → CLE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 23% | QB starts so far (home minus away) -2.4 → CIN; New starting QB (away minus home) -1.0 → CIN |
-| Everything model | 0.53 | 25% | Win rate, last 5 games -0.40 → CIN; Point margin this season -12 → CLE |
-| Kalshi price | 0.00 | 25% | Kalshi has the home team at 25% |
+| Quarterbacks and coaches | 0.00 | 22% | QB starts so far (home minus away) -2.4 → CIN; New starting QB (away minus home) -1.0 → CIN |
+| Everything model | 0.53 | 24% | Win rate, last 5 games -0.40 → CIN; Point margin this season -12 → CLE |
+| Kalshi price | 0.00 | 24% | Kalshi has the home team at 24% |
 | Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
 ## Against the spread
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 50% | Head-to-head totals vs line, last 5 meetings -7.9 → CLE; Head-to-head margin, last 5 meetings -8.2 → CIN |
 | Rest and schedule | 0.00 | 50% | Late in the season (week 13+) +1.0 → CLE; Division rivals +1.0 → CIN |
 | Venue and travel | 0.00 | 50% | Natural grass +1.0 → CIN |
-| Weather | 0.00 | 50% | Real rain (over 1 mm) +1.0 → CIN; Rain during the game (mm) +2.3 → CLE |
+| Weather | 0.00 | 45% | Wind (mph) +24 → CIN; Real rain (over 1 mm) +1.0 → CIN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 51% | New starting QB (away minus home) -1.0 → CLE; Coach's games with the team (home minus away) -2.4 → CIN |
 | Everything model | 0.00 | 51% | Point margin this season -12 → CLE; Head-to-head margin, last 5 meetings -8.2 → CIN |
@@ -45,23 +45,23 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 42.5 points, a coin flip by design.
-Weather and injuries model: over 48%, pick **under 42.5**.
-Low confidence: within 3% of the line.
+Weather and injuries model: over 41%, pick **under 42.5**. First call was 48%.
+Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 48% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Weather 52 F, wind 9 mph → under |
-| Weather, injuries and starting QB (trial) | 0.00 | 44% | Starting QBs: CIN: Joe Burrow expected to start; CLE: the depth chart has Shedeur Sanders first; Deshaun Watson started last game → under |
-| Brain (the old way, for the record) | 0.00 | 43% | the blend of the experts below |
-| Recent form | 0.39 | 48% | Point margin, last 8 games -12 → under; Point margin this season -12 → over |
+| Weather and injuries model (makes the call) | 1.00 | 41% | Weather 52 F, wind 24 mph → under; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
+| Weather, injuries and starting QB (trial) | 0.00 | 38% | Starting QBs: CIN: Joe Burrow expected to start; CLE: the depth chart has Shedeur Sanders first; Deshaun Watson started last game → under |
+| Brain (the old way, for the record) | 0.00 | 37% | the blend of the experts below |
+| Recent form | 0.38 | 48% | Point margin, last 8 games -12 → under; Point margin this season -12 → over |
 | Scoring trends | 0.00 | 50% | nothing stands out, stays near the market |
 | Head to head | 0.00 | 51% | Head-to-head wins, last 5 meetings -0.30 → over; Head-to-head margin, last 5 meetings -8.2 → under |
 | Rest and schedule | 0.00 | 49% | Division rivals +1.0 → under |
 | Venue and travel | 0.00 | 47% | Natural grass +1.0 → under |
-| Weather | 0.18 | 42% | Rain during the game (mm) +2.3 → under; Wind (mph) +9.1 → over |
+| Weather | 0.14 | 32% | Wind (mph) +24 → under; Rain during the game (mm) +2.7 → under |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.52 | 42% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.52 | 49% | Wind (mph) +9.1 → under |
+| Quarterbacks and coaches | 0.51 | 42% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
+| Everything model | 0.39 | 35% | Wind (mph) +24 → under; Real rain (over 1 mm) +1.0 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

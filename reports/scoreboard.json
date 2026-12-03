@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-12-03T09:31:38Z",
+  "built": "2026-12-03T22:12:02Z",
   "score_from": 2023,
   "warmup_from": 2021,
   "prior_games": 1000,
@@ -16,7 +16,7 @@
    "market_logloss": 0.608,
    "brain_vs_market": {
     "n": 1032,
-    "gain": 0.149,
+    "gain": 0.148,
     "se": 0.113
    },
    "brain_acc": 0.686,
@@ -24,12 +24,12 @@
    "by_season": {
     "2023": {
      "n": 285,
-     "vs_market": -0.095,
+     "vs_market": -0.091,
      "acc": 0.6842
     },
     "2024": {
      "n": 285,
-     "vs_market": 0.003,
+     "vs_market": -0.004,
      "acc": 0.7123
     },
     "2025": {
@@ -134,9 +134,9 @@
      "status": "live",
      "source": "history",
      "n": 298,
-     "gain": -0.799,
-     "se": 0.454,
-     "last8_gain": -0.779,
+     "gain": -0.615,
+     "se": 0.41,
+     "last8_gain": -1.746,
      "last8_n": 25,
      "weight": 0.0,
      "weight_8wk_ago": 0.0,
@@ -215,7 +215,7 @@
    "market_logloss": 0.6931,
    "brain_vs_market": {
     "n": 1008,
-    "gain": -0.024,
+    "gain": -0.027,
     "se": 0.091
    },
    "brain_acc": 0.5,
@@ -232,7 +232,7 @@
     },
     "2025": {
      "n": 284,
-     "vs_market": 0.134,
+     "vs_market": 0.121,
      "acc": 0.5352
     },
     "2026": {
@@ -333,9 +333,9 @@
      "status": "live",
      "source": "history",
      "n": 293,
-     "gain": -0.705,
-     "se": 0.447,
-     "last8_gain": -1.326,
+     "gain": -0.445,
+     "se": 0.4,
+     "last8_gain": -2.026,
      "last8_n": 24,
      "weight": 0.0,
      "weight_8wk_ago": 0.0,
@@ -384,44 +384,44 @@
   },
   "totals": {
    "n": 1027,
-   "brain_logloss": 0.6926,
+   "brain_logloss": 0.6924,
    "market_logloss": 0.6931,
    "brain_vs_market": {
     "n": 1027,
-    "gain": 0.054,
-    "se": 0.115
+    "gain": 0.07,
+    "se": 0.129
    },
-   "brain_acc": 0.5297,
+   "brain_acc": 0.5326,
    "by_season": {
     "2023": {
      "n": 281,
-     "vs_market": 0.036,
-     "acc": 0.5302
+     "vs_market": 0.16,
+     "acc": 0.5445
     },
     "2024": {
      "n": 282,
-     "vs_market": -0.01,
-     "acc": 0.5142
+     "vs_market": -0.031,
+     "acc": 0.5213
     },
     "2025": {
      "n": 285,
-     "vs_market": -0.108,
+     "vs_market": -0.084,
      "acc": 0.4982
     },
     "2026": {
      "n": 179,
-     "vs_market": 0.439,
-     "acc": 0.6034
+     "vs_market": 0.334,
+     "acc": 0.5866
     }
    },
    "confident": {
-    "n": 92,
-    "won": 53,
+    "n": 111,
+    "won": 65,
     "expected_by_market": 0.5,
-    "expected_by_brain": 0.541,
-    "roi_at_110": 0.0998
+    "expected_by_brain": 0.544,
+    "roi_at_110": 0.1179
    },
-   "all_picks_hit": 0.5297,
+   "all_picks_hit": 0.5326,
    "experts": {
     "form": {
      "label": "Recent form",
@@ -432,8 +432,8 @@
      "se": 0.116,
      "last8_gain": 0.033,
      "last8_n": 115,
-     "weight": 0.3877,
-     "weight_8wk_ago": 0.3612,
+     "weight": 0.3786,
+     "weight_8wk_ago": 0.3528,
      "verdict": "maybe helps"
     },
     "scoring": {
@@ -493,12 +493,12 @@
      "status": "live",
      "source": "history",
      "n": 295,
-     "gain": 0.259,
-     "se": 0.611,
-     "last8_gain": 2.838,
+     "gain": 0.336,
+     "se": 0.665,
+     "last8_gain": 2.775,
      "last8_n": 26,
-     "weight": 0.1845,
-     "weight_8wk_ago": 0.1419,
+     "weight": 0.1354,
+     "weight_8wk_ago": 0.0,
      "verdict": "maybe helps"
     },
     "referee": {
@@ -523,8 +523,8 @@
      "se": 0.168,
      "last8_gain": 0.12,
      "last8_n": 115,
-     "weight": 0.5151,
-     "weight_8wk_ago": 0.4734,
+     "weight": 0.5119,
+     "weight_8wk_ago": 0.4715,
      "verdict": "maybe helps"
     },
     "all_in": {
@@ -532,12 +532,12 @@
      "status": "live",
      "source": "history",
      "n": 1027,
-     "gain": 0.186,
-     "se": 0.176,
-     "last8_gain": 1.036,
+     "gain": 0.216,
+     "se": 0.247,
+     "last8_gain": 0.606,
      "last8_n": 115,
-     "weight": 0.521,
-     "weight_8wk_ago": 0.3397,
+     "weight": 0.3885,
+     "weight_8wk_ago": 0.3698,
      "verdict": "maybe helps"
     }
    }
