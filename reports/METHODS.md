@@ -208,3 +208,24 @@ won 55.7% of 795 (+6% a bet, p 0.03); the confident calls, 3 points or more, won
 (+7% a bet, p 0.09; 8 of 12 seasons up, from -18% in 2017 to +43% in 2018). The confident line
 stays at 3 points: moving it to 2 after seeing these numbers would be fitting to the past.
 Real prices vary from -105 to -115, and a season can easily lose.
+
+## 8. Fifth round: does the line overreact?
+
+Team ratings built only from earlier games' closing lines (what the market itself said about
+each offense and defense, recent games counting more) give the line you would expect this
+week. The gap between this week's line and that one, plus three classic weather ideas, each
+added one at a time to the current setup:
+
+| Idea | 2014-2022 | 2023 on |
+|---|---:|---:|
+| Spread: this week's line against line-implied ratings | **+0.15 (p 0.02, 7 of 9)** | -0.16 (1 of 4) |
+| Who wins: the same gap | -0.00 | -0.03 |
+| Over/under: the same gap for totals | -0.03 | -0.01 |
+| Over/under: wind hurts passing teams more | -0.01 | +0.01 |
+| Over/under: a team that plays under a roof, outdoors in the cold | -0.01 | -0.01 |
+| Over/under: cold hurts high totals more | -0.01 | -0.00 |
+| Spread: a roof team in the cold | +0.02 | -0.03 |
+
+The spread did overreact to recent results through 2022 (a line that jumped toward a team
+covered less often), and that edge has turned around since 2023, like the other spread ideas.
+Nothing changes.
