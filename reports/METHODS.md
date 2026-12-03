@@ -229,3 +229,21 @@ added one at a time to the current setup:
 The spread did overreact to recent results through 2022 (a line that jumped toward a team
 covered less often), and that edge has turned around since 2023, like the other spread ideas.
 Nothing changes.
+
+## 9. Sixth round: rain or snow at kickoff
+
+The gamebook's kickoff weather line (in nflverse play-by-play) says whether it was raining or
+snowing. Since 2008, 220 outdoor games kicked off in rain and went over 39% of the time, against
+lines about 1.6 points lower than usual; 46 kicked off in snow and went over 61%. Added to the
+current over/under setup, refit every week (lab/round15_precip.py):
+
+| Added | 2014-2022 | 2023 on |
+|---|---:|---:|
+| Rain or snow at kickoff | +0.00 (5 of 9) | **+0.16 (p 0.02, 4 of 4)** |
+| Rain or snow mentioned at all, even as a chance | -0.02 | +0.09 |
+| Snow only | -0.02 | +0.00 |
+
+Rain helps since 2023 and did nothing in 2014-2022, so by the rule used all night (it has to
+hold in both windows) it doesn't ship. The line already moves for rain in the forecast, and the
+snow overs are too few to trust. The live setup would read rain from the forecast, which is
+less sure than the gamebook, so the real gain would be smaller still. Nothing changes.
