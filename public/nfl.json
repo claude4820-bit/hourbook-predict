@@ -1,0 +1,95 @@
+{
+ "v": 2,
+ "league": "nfl",
+ "generated": "2026-12-03T02:12:14Z",
+ "games": [
+  {
+   "id": "2026_13_KC_LA",
+   "espn": "401873096",
+   "kickoff": "2026-12-04T01:15:00Z",
+   "home": "LA",
+   "away": "KC",
+   "made_at": "2026-12-03T02:12:14Z",
+   "frozen": false,
+   "journal": "journal/2026/week-13/KC-at-LA.md",
+   "moves": {
+    "line_first": 0.4736,
+    "line_now": 0.4736,
+    "since": "2026-12-03T01:59:49Z"
+   },
+   "experts": [
+    {
+     "label": "Recent form",
+     "p": 0.5138,
+     "trust": 0.6127,
+     "why": "Win rate, last 5 games +0.40, favors LA; Point margin this season -2.8, favors LA"
+    },
+    {
+     "label": "Everything model",
+     "p": 0.518,
+     "trust": 0.5275,
+     "why": "Win rate, last 5 games +0.40, favors LA; Point margin this season -2.8, favors LA"
+    },
+    {
+     "label": "Rest and schedule",
+     "p": 0.5072,
+     "trust": 0.0,
+     "why": "Night game +1.0, favors LA; Division rivals +0.00, favors LA"
+    },
+    {
+     "label": "Head to head",
+     "p": 0.4467,
+     "trust": 0.0,
+     "why": "Head-to-head margin, last 5 meetings -14, favors KC; Head-to-head covers, last 5 meetings -0.20, favors LA"
+    }
+   ],
+   "moneyline": {
+    "p": 0.5217,
+    "pick": "LA",
+    "flag": "confident",
+    "line": -1.5,
+    "market": 0.4736,
+    "lean": "LA"
+   },
+   "spread": {
+    "p": 0.4996,
+    "pick": "KC -1.5",
+    "flag": "low",
+    "line": -1.5
+   },
+   "totals": {
+    "p": 0.5178,
+    "pick": "over 42.5",
+    "flag": "low",
+    "line": 42.5
+   }
+  }
+ ],
+ "record": {
+  "scored": 0,
+  "questions": {}
+ },
+ "backtest": {
+  "from": 2023,
+  "moneyline": {
+   "n": 1032,
+   "brain_acc": 0.686,
+   "market_acc": 0.6793,
+   "vs_market": 0.146,
+   "confident": {
+    "n": 63,
+    "won": 38
+   }
+  },
+  "spread": {
+   "n": 1008,
+   "hit": 0.5
+  },
+  "totals": {
+   "n": 1027,
+   "hit": 0.5063
+  }
+ },
+ "not_found": [],
+ "unreadable": []
+}

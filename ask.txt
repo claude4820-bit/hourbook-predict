@@ -1,0 +1,6 @@
+# Games to predict. One per line, AWAY @ HOME, with team codes (KC @ LA).
+# Only games listed here get predictions; everything else is left alone.
+# A line that says "week" would add every game in the next 7 days.
+# Notes after # are ignored.
+
+KC @ LA   # Thursday night, Dec 3

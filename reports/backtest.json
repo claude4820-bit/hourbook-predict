@@ -1,0 +1,1591 @@
+{
+ "bets": {
+  "moneyline": {
+   "label": "Moneyline (who wins)",
+   "selected": [
+    "line",
+    "season_margin",
+    "form_win5"
+   ],
+   "selected_labels": [
+    "Betting line (home win chance, de-vigged)",
+    "Point margin this season",
+    "Win rate, last 5 games"
+   ],
+   "models": {
+    "ai": {
+     "n": 1032,
+     "acc": 0.6822,
+     "brier": 0.2092,
+     "logloss": 0.6055,
+     "by_season": {
+      "2023": {
+       "n": 285,
+       "acc": 0.6807,
+       "brier": 0.2188,
+       "logloss": 0.6276
+      },
+      "2024": {
+       "n": 285,
+       "acc": 0.7018,
+       "brier": 0.2002,
+       "logloss": 0.5874
+      },
+      "2025": {
+       "n": 284,
+       "acc": 0.6549,
+       "brier": 0.2093,
+       "logloss": 0.6026
+      },
+      "2026": {
+       "n": 178,
+       "acc": 0.6966,
+       "brier": 0.208,
+       "logloss": 0.604
+      }
+     }
+    },
+    "ai_without_line": {
+     "n": 1032,
+     "acc": 0.6415,
+     "brier": 0.2208,
+     "logloss": 0.6312,
+     "by_season": {
+      "2023": {
+       "n": 285,
+       "acc": 0.6281,
+       "brier": 0.2336,
+       "logloss": 0.6604
+      },
+      "2024": {
+       "n": 285,
+       "acc": 0.6667,
+       "brier": 0.2111,
+       "logloss": 0.6113
+      },
+      "2025": {
+       "n": 284,
+       "acc": 0.6444,
+       "brier": 0.2199,
+       "logloss": 0.6292
+      },
+      "2026": {
+       "n": 178,
+       "acc": 0.618,
+       "brier": 0.2169,
+       "logloss": 0.6198
+      }
+     }
+    },
+    "elo": {
+     "n": 1032,
+     "acc": 0.6463,
+     "brier": 0.2213,
+     "logloss": 0.6326,
+     "by_season": {
+      "2023": {
+       "n": 285,
+       "acc": 0.6281,
+       "brier": 0.2335,
+       "logloss": 0.6602
+      },
+      "2024": {
+       "n": 285,
+       "acc": 0.6772,
+       "brier": 0.2109,
+       "logloss": 0.6108
+      },
+      "2025": {
+       "n": 284,
+       "acc": 0.6408,
+       "brier": 0.2227,
+       "logloss": 0.6356
+      },
+      "2026": {
+       "n": 178,
+       "acc": 0.6348,
+       "brier": 0.2161,
+       "logloss": 0.6182
+      }
+     }
+    },
+    "home_field": {
+     "n": 1032,
+     "acc": 0.5388,
+     "brier": 0.2493,
+     "logloss": 0.6918,
+     "by_season": {
+      "2023": {
+       "n": 285,
+       "acc": 0.5649,
+       "brier": 0.2461,
+       "logloss": 0.6854
+      },
+      "2024": {
+       "n": 285,
+       "acc": 0.5228,
+       "brier": 0.2515,
+       "logloss": 0.6963
+      },
+      "2025": {
+       "n": 284,
+       "acc": 0.5352,
+       "brier": 0.2495,
+       "logloss": 0.6921
+      },
+      "2026": {
+       "n": 178,
+       "acc": 0.5281,
+       "brier": 0.2505,
+       "logloss": 0.6942
+      }
+     }
+    },
+    "line": {
+     "n": 1032,
+     "acc": 0.6802,
+     "brier": 0.2101,
+     "logloss": 0.6077,
+     "by_season": {
+      "2023": {
+       "n": 285,
+       "acc": 0.6772,
+       "brier": 0.2191,
+       "logloss": 0.6281
+      },
+      "2024": {
+       "n": 285,
+       "acc": 0.7018,
+       "brier": 0.2004,
+       "logloss": 0.5877
+      },
+      "2025": {
+       "n": 284,
+       "acc": 0.662,
+       "brier": 0.2111,
+       "logloss": 0.6073
+      },
+      "2026": {
+       "n": 178,
+       "acc": 0.6798,
+       "brier": 0.2097,
+       "logloss": 0.6075
+      }
+     }
+    },
+    "line_raw": {
+     "n": 1032,
+     "acc": 0.6822,
+     "brier": 0.2102,
+     "logloss": 0.608,
+     "by_season": {
+      "2023": {
+       "n": 285,
+       "acc": 0.6772,
+       "brier": 0.2186,
+       "logloss": 0.627
+      },
+      "2024": {
+       "n": 285,
+       "acc": 0.7053,
+       "brier": 0.201,
+       "logloss": 0.5892
+      },
+      "2025": {
+       "n": 284,
+       "acc": 0.662,
+       "brier": 0.2109,
+       "logloss": 0.607
+      },
+      "2026": {
+       "n": 178,
+       "acc": 0.6854,
+       "brier": 0.2104,
+       "logloss": 0.6094
+      }
+     }
+    }
+   },
+   "ai_bands": [
+    {
+     "band": "50-55%",
+     "n": 145,
+     "expected": 0.527,
+     "hit": 0.593
+    },
+    {
+     "band": "55-60%",
+     "n": 173,
+     "expected": 0.577,
+     "hit": 0.572
+    },
+    {
+     "band": "60-70%",
+     "n": 338,
+     "expected": 0.644,
+     "hit": 0.686
+    },
+    {
+     "band": "70-100%",
+     "n": 376,
+     "expected": 0.783,
+     "hit": 0.763
+    }
+   ],
+   "ai_picks": {
+    "n": 1032,
+    "won": 704,
+    "lost": 328,
+    "hit": 0.6822
+   },
+   "ai_picks_55": {
+    "n": 887,
+    "won": 618,
+    "lost": 269,
+    "hit": 0.6967
+   },
+   "ai_picks_60": {
+    "n": 714,
+    "won": 519,
+    "lost": 195,
+    "hit": 0.7269
+   }
+  },
+  "spread": {
+   "label": "Spread (cover)",
+   "selected": [
+    "season_margin",
+    "h2h_margin"
+   ],
+   "selected_labels": [
+    "Point margin this season",
+    "Head-to-head margin, last 5 meetings"
+   ],
+   "models": {
+    "ai": {
+     "n": 1008,
+     "acc": 0.5,
+     "brier": 0.2511,
+     "logloss": 0.6954,
+     "by_season": {
+      "2023": {
+       "n": 271,
+       "acc": 0.5203,
+       "brier": 0.2515,
+       "logloss": 0.6961
+      },
+      "2024": {
+       "n": 281,
+       "acc": 0.4698,
+       "brier": 0.2528,
+       "logloss": 0.6987
+      },
+      "2025": {
+       "n": 284,
+       "acc": 0.5035,
+       "brier": 0.2506,
+       "logloss": 0.6943
+      },
+      "2026": {
+       "n": 172,
+       "acc": 0.5116,
+       "brier": 0.2488,
+       "logloss": 0.6908
+      }
+     }
+    },
+    "coin": {
+     "n": 1008,
+     "acc": 0.503,
+     "brier": 0.25,
+     "logloss": 0.6931,
+     "by_season": {
+      "2023": {
+       "n": 271,
+       "acc": 0.5018,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2024": {
+       "n": 281,
+       "acc": 0.4804,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2025": {
+       "n": 284,
+       "acc": 0.493,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2026": {
+       "n": 172,
+       "acc": 0.5581,
+       "brier": 0.25,
+       "logloss": 0.6931
+      }
+     }
+    }
+   },
+   "ai_bands": [
+    {
+     "band": "50-55%",
+     "n": 973,
+     "expected": 0.517,
+     "hit": 0.501
+    },
+    {
+     "band": "55-60%",
+     "n": 35,
+     "expected": 0.564,
+     "hit": 0.486
+    }
+   ],
+   "ai_picks": {
+    "n": 1008,
+    "won": 504,
+    "lost": 504,
+    "hit": 0.5
+   },
+   "ai_picks_55": {
+    "n": 35,
+    "won": 17,
+    "lost": 18,
+    "hit": 0.4857
+   },
+   "ai_picks_60": {
+    "n": 0,
+    "won": 0,
+    "lost": 0,
+    "hit": null
+   }
+  },
+  "totals": {
+   "label": "Total points (over/under)",
+   "selected": [
+    "wind"
+   ],
+   "selected_labels": [
+    "Wind (mph)"
+   ],
+   "models": {
+    "ai": {
+     "n": 1027,
+     "acc": 0.5005,
+     "brier": 0.25,
+     "logloss": 0.6931,
+     "by_season": {
+      "2023": {
+       "n": 281,
+       "acc": 0.5338,
+       "brier": 0.2482,
+       "logloss": 0.6896
+      },
+      "2024": {
+       "n": 282,
+       "acc": 0.4326,
+       "brier": 0.2524,
+       "logloss": 0.698
+      },
+      "2025": {
+       "n": 285,
+       "acc": 0.5263,
+       "brier": 0.2497,
+       "logloss": 0.6925
+      },
+      "2026": {
+       "n": 179,
+       "acc": 0.514,
+       "brier": 0.2493,
+       "logloss": 0.6917
+      }
+     }
+    },
+    "coin": {
+     "n": 1027,
+     "acc": 0.4888,
+     "brier": 0.25,
+     "logloss": 0.6931,
+     "by_season": {
+      "2023": {
+       "n": 281,
+       "acc": 0.5374,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2024": {
+       "n": 282,
+       "acc": 0.461,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2025": {
+       "n": 285,
+       "acc": 0.4807,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2026": {
+       "n": 179,
+       "acc": 0.4693,
+       "brier": 0.25,
+       "logloss": 0.6931
+      }
+     }
+    }
+   },
+   "ai_bands": [
+    {
+     "band": "50-55%",
+     "n": 989,
+     "expected": 0.516,
+     "hit": 0.499
+    },
+    {
+     "band": "55-60%",
+     "n": 37,
+     "expected": 0.56,
+     "hit": 0.541
+    },
+    {
+     "band": "60-70%",
+     "n": 1,
+     "expected": 0.69,
+     "hit": 0.0
+    }
+   ],
+   "ai_picks": {
+    "n": 1027,
+    "won": 514,
+    "lost": 513,
+    "hit": 0.5005
+   },
+   "ai_picks_55": {
+    "n": 38,
+    "won": 20,
+    "lost": 18,
+    "hit": 0.5263
+   },
+   "ai_picks_60": {
+    "n": 1,
+    "won": 0,
+    "lost": 1,
+    "hit": 0.0
+   }
+  },
+  "props": {
+   "label": "Team total points (prop)",
+   "selected": [
+    "side_wind",
+    "side_opp_qb_new"
+   ],
+   "selected_labels": [
+    "Wind (mph)",
+    "Opponent has a new starting QB"
+   ],
+   "models": {
+    "ai": {
+     "n": 2044,
+     "acc": 0.5215,
+     "brier": 0.25,
+     "logloss": 0.6931,
+     "by_season": {
+      "2023": {
+       "n": 560,
+       "acc": 0.5429,
+       "brier": 0.2482,
+       "logloss": 0.6895
+      },
+      "2024": {
+       "n": 566,
+       "acc": 0.4664,
+       "brier": 0.2519,
+       "logloss": 0.697
+      },
+      "2025": {
+       "n": 565,
+       "acc": 0.5487,
+       "brier": 0.2503,
+       "logloss": 0.6938
+      },
+      "2026": {
+       "n": 353,
+       "acc": 0.5326,
+       "brier": 0.2491,
+       "logloss": 0.6914
+      }
+     }
+    },
+    "coin": {
+     "n": 2044,
+     "acc": 0.4878,
+     "brier": 0.25,
+     "logloss": 0.6931,
+     "by_season": {
+      "2023": {
+       "n": 560,
+       "acc": 0.5214,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2024": {
+       "n": 566,
+       "acc": 0.4788,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2025": {
+       "n": 565,
+       "acc": 0.4708,
+       "brier": 0.25,
+       "logloss": 0.6931
+      },
+      "2026": {
+       "n": 353,
+       "acc": 0.4759,
+       "brier": 0.25,
+       "logloss": 0.6931
+      }
+     }
+    }
+   },
+   "ai_bands": [
+    {
+     "band": "50-55%",
+     "n": 1927,
+     "expected": 0.517,
+     "hit": 0.525
+    },
+    {
+     "band": "55-60%",
+     "n": 113,
+     "expected": 0.564,
+     "hit": 0.46
+    },
+    {
+     "band": "60-70%",
+     "n": 4,
+     "expected": 0.635,
+     "hit": 0.5
+    }
+   ],
+   "ai_picks": {
+    "n": 2044,
+    "won": 1066,
+    "lost": 978,
+    "hit": 0.5215
+   },
+   "ai_picks_55": {
+    "n": 117,
+    "won": 54,
+    "lost": 63,
+    "hit": 0.4615
+   },
+   "ai_picks_60": {
+    "n": 4,
+    "won": 2,
+    "lost": 2,
+    "hit": 0.5
+   }
+  }
+ },
+ "ai_vs_line": {
+  "logloss_saved_per_game": 0.0025,
+  "range_90": [
+   -0.0001,
+   0.0049
+  ],
+  "share_of_resamples_better": 0.945
+ },
+ "parlay_2": {
+  "weeks": 75,
+  "hit": 50,
+  "expected_model": 50.4,
+  "expected_market": 48.9
+ },
+ "parlay_3": {
+  "weeks": 72,
+  "hit": 40,
+  "expected_model": 38.1,
+  "expected_market": 36.3
+ },
+ "breakeven": {
+  "at_-110": 0.5238,
+  "hourbook_-140": 0.5833
+ },
+ "meta": {
+  "generated": "2026-12-03T02:12:14Z",
+  "variables_version": "f843dc1d4d",
+  "data_through": "2026-11-30",
+  "train_from": 2010,
+  "screen_seasons": [
+   2015,
+   2022
+  ],
+  "test_from": 2023,
+  "test_through": "2026 week 12",
+  "variables_total": 64,
+  "weather_archive": 0
+ },
+ "screens": {
+  "moneyline": {
+   "base": [
+    "line"
+   ],
+   "selected": [
+    "line",
+    "season_margin",
+    "form_win5"
+   ],
+   "screen_logloss": {
+    "base": 0.6138,
+    "final": 0.6127
+   },
+   "steps": [
+    {
+     "variable": "season_margin",
+     "label": "Point margin this season",
+     "seasons_helped": 6,
+     "gain_x1000": 0.7,
+     "weight": -0.138
+    },
+    {
+     "variable": "form_win5",
+     "label": "Win rate, last 5 games",
+     "seasons_helped": 5,
+     "gain_x1000": 0.43,
+     "weight": 0.087
+    }
+   ],
+   "single": [
+    {
+     "variable": "season_margin",
+     "label": "Point margin this season",
+     "seasons_helped": 6,
+     "seasons": 8,
+     "kept": true,
+     "gain_x1000": 0.7
+    },
+    {
+     "variable": "h2h_margin",
+     "label": "Head-to-head margin, last 5 meetings",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.18
+    },
+    {
+     "variable": "spread_size",
+     "label": "Spread (points home is favored by)",
+     "seasons_helped": 6,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.13
+    },
+    {
+     "variable": "primetime",
+     "label": "Night game",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.07
+    },
+    {
+     "variable": "dome",
+     "label": "Indoors (dome or closed roof)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.04
+    },
+    {
+     "variable": "cold",
+     "label": "Freezing (32 F or colder, outdoors)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.04
+    },
+    {
+     "variable": "h2h_wins",
+     "label": "Head-to-head wins, last 5 meetings",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.03
+    },
+    {
+     "variable": "rain",
+     "label": "Rain during the game (mm)",
+     "seasons_helped": 0,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.0
+    },
+    {
+     "variable": "rainy",
+     "label": "Real rain (over 1 mm)",
+     "seasons_helped": 0,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.0
+    },
+    {
+     "variable": "form_win5",
+     "label": "Win rate, last 5 games",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": true,
+     "gain_x1000": -0.01
+    },
+    {
+     "variable": "west_early",
+     "label": "West coast team in an early East game",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.03
+    },
+    {
+     "variable": "playoff",
+     "label": "Playoff game",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.06
+    },
+    {
+     "variable": "coach_tenure",
+     "label": "Coach's games with the team (home minus away)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.07
+    },
+    {
+     "variable": "elo",
+     "label": "Elo rating gap (with home edge)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.09
+    },
+    {
+     "variable": "short_week",
+     "label": "Short week (Thursday game)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.1
+    },
+    {
+     "variable": "form_margin8",
+     "label": "Point margin, last 8 games",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.12
+    },
+    {
+     "variable": "form_margin3",
+     "label": "Point margin, last 3 games",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.13
+    },
+    {
+     "variable": "streak",
+     "label": "Win or loss streak",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.14
+    },
+    {
+     "variable": "rest",
+     "label": "Rest days (home minus away)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.16
+    },
+    {
+     "variable": "defense5",
+     "label": "Points allowed, last 5 games",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.18
+    },
+    {
+     "variable": "altitude",
+     "label": "Visiting Denver or Mexico City",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.19
+    },
+    {
+     "variable": "away_off_bye",
+     "label": "Away team coming off a bye",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.23
+    },
+    {
+     "variable": "ref_home",
+     "label": "Referee's record with home teams",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.24
+    },
+    {
+     "variable": "home_off_bye",
+     "label": "Home team coming off a bye",
+     "seasons_helped": 1,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.27
+    },
+    {
+     "variable": "temp",
+     "label": "Temperature at kickoff (F)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.27
+    },
+    {
+     "variable": "late_season",
+     "label": "Late in the season (week 13+)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.35
+    },
+    {
+     "variable": "qb_change",
+     "label": "New starting QB (away minus home)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.35
+    },
+    {
+     "variable": "offense5",
+     "label": "Points scored, last 5 games",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.36
+    },
+    {
+     "variable": "travel",
+     "label": "Time zones traveled (away minus home)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.36
+    },
+    {
+     "variable": "ref_team",
+     "label": "Each team's record with this referee",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.38
+    },
+    {
+     "variable": "qb_experience",
+     "label": "QB starts so far (home minus away)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.38
+    },
+    {
+     "variable": "wind",
+     "label": "Wind (mph)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.4
+    },
+    {
+     "variable": "division",
+     "label": "Division rivals",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.42
+    },
+    {
+     "variable": "windy",
+     "label": "Windy (15 mph or more)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.44
+    },
+    {
+     "variable": "home_field",
+     "label": "Home field (not a neutral site)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.75
+    },
+    {
+     "variable": "grass",
+     "label": "Natural grass",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -1.24
+    }
+   ]
+  },
+  "spread": {
+   "base": [],
+   "selected": [
+    "season_margin",
+    "h2h_margin"
+   ],
+   "screen_logloss": {
+    "base": 0.6928,
+    "final": 0.6913
+   },
+   "steps": [
+    {
+     "variable": "season_margin",
+     "label": "Point margin this season",
+     "seasons_helped": 7,
+     "gain_x1000": 0.98,
+     "weight": -0.093
+    },
+    {
+     "variable": "h2h_margin",
+     "label": "Head-to-head margin, last 5 meetings",
+     "seasons_helped": 4,
+     "gain_x1000": 0.53,
+     "weight": 0.068
+    }
+   ],
+   "single": [
+    {
+     "variable": "season_margin",
+     "label": "Point margin this season",
+     "seasons_helped": 7,
+     "seasons": 8,
+     "kept": true,
+     "gain_x1000": 0.98
+    },
+    {
+     "variable": "beat_line5",
+     "label": "Beat the spread by, last 5 games",
+     "seasons_helped": 7,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.35
+    },
+    {
+     "variable": "elo_vs_line",
+     "label": "Elo margin minus the spread",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.24
+    },
+    {
+     "variable": "form_margin3",
+     "label": "Point margin, last 3 games",
+     "seasons_helped": 7,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.24
+    },
+    {
+     "variable": "h2h_margin",
+     "label": "Head-to-head margin, last 5 meetings",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": true,
+     "gain_x1000": 0.17
+    },
+    {
+     "variable": "travel",
+     "label": "Time zones traveled (away minus home)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.17
+    },
+    {
+     "variable": "ats_form8",
+     "label": "Covered the spread, last 8 games",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.14
+    },
+    {
+     "variable": "spread_size",
+     "label": "Spread (points home is favored by)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.01
+    },
+    {
+     "variable": "rainy",
+     "label": "Real rain (over 1 mm)",
+     "seasons_helped": 1,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.0
+    },
+    {
+     "variable": "late_season",
+     "label": "Late in the season (week 13+)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.01
+    },
+    {
+     "variable": "form_margin8",
+     "label": "Point margin, last 8 games",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.04
+    },
+    {
+     "variable": "altitude",
+     "label": "Visiting Denver or Mexico City",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.12
+    },
+    {
+     "variable": "ref_team",
+     "label": "Each team's record with this referee",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.12
+    },
+    {
+     "variable": "west_early",
+     "label": "West coast team in an early East game",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.16
+    },
+    {
+     "variable": "short_week",
+     "label": "Short week (Thursday game)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.17
+    },
+    {
+     "variable": "wind",
+     "label": "Wind (mph)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.17
+    },
+    {
+     "variable": "grass",
+     "label": "Natural grass",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.18
+    },
+    {
+     "variable": "qb_change",
+     "label": "New starting QB (away minus home)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.19
+    },
+    {
+     "variable": "coach_tenure",
+     "label": "Coach's games with the team (home minus away)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.24
+    },
+    {
+     "variable": "cold",
+     "label": "Freezing (32 F or colder, outdoors)",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.25
+    },
+    {
+     "variable": "away_off_bye",
+     "label": "Away team coming off a bye",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.27
+    },
+    {
+     "variable": "windy",
+     "label": "Windy (15 mph or more)",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.31
+    },
+    {
+     "variable": "dome",
+     "label": "Indoors (dome or closed roof)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.32
+    },
+    {
+     "variable": "h2h_cover",
+     "label": "Head-to-head covers, last 5 meetings",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.39
+    },
+    {
+     "variable": "rest",
+     "label": "Rest days (home minus away)",
+     "seasons_helped": 1,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.43
+    },
+    {
+     "variable": "qb_experience",
+     "label": "QB starts so far (home minus away)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.45
+    },
+    {
+     "variable": "playoff",
+     "label": "Playoff game",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.5
+    },
+    {
+     "variable": "division",
+     "label": "Division rivals",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.51
+    },
+    {
+     "variable": "ref_home",
+     "label": "Referee's record with home teams",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.52
+    },
+    {
+     "variable": "home_off_bye",
+     "label": "Home team coming off a bye",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.69
+    },
+    {
+     "variable": "home_field",
+     "label": "Home field (not a neutral site)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.74
+    },
+    {
+     "variable": "streak",
+     "label": "Win or loss streak",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -1.01
+    },
+    {
+     "variable": "primetime",
+     "label": "Night game",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -1.19
+    }
+   ]
+  },
+  "totals": {
+   "base": [],
+   "selected": [
+    "wind"
+   ],
+   "screen_logloss": {
+    "base": 0.6934,
+    "final": 0.6914
+   },
+   "steps": [
+    {
+     "variable": "wind",
+     "label": "Wind (mph)",
+     "seasons_helped": 8,
+     "gain_x1000": 2.03,
+     "weight": -0.114
+    }
+   ],
+   "single": [
+    {
+     "variable": "wind",
+     "label": "Wind (mph)",
+     "seasons_helped": 8,
+     "seasons": 8,
+     "kept": true,
+     "gain_x1000": 2.03
+    },
+    {
+     "variable": "grass",
+     "label": "Natural grass",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.61
+    },
+    {
+     "variable": "temp",
+     "label": "Temperature at kickoff (F)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.33
+    },
+    {
+     "variable": "dome",
+     "label": "Indoors (dome or closed roof)",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.31
+    },
+    {
+     "variable": "windy",
+     "label": "Windy (15 mph or more)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.13
+    },
+    {
+     "variable": "qb_new_any",
+     "label": "New starting QBs in the game",
+     "seasons_helped": 6,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.13
+    },
+    {
+     "variable": "scoring_vs_total",
+     "label": "Both teams' recent game totals minus this line",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.03
+    },
+    {
+     "variable": "rain",
+     "label": "Rain during the game (mm)",
+     "seasons_helped": 1,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.0
+    },
+    {
+     "variable": "rainy",
+     "label": "Real rain (over 1 mm)",
+     "seasons_helped": 1,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.0
+    },
+    {
+     "variable": "defense_sum5",
+     "label": "Both teams' points allowed, last 5",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.03
+    },
+    {
+     "variable": "total_beat5",
+     "label": "Both teams' recent totals vs their lines",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.06
+    },
+    {
+     "variable": "over_rate8",
+     "label": "Both teams' overs, last 8 games",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.07
+    },
+    {
+     "variable": "total_line",
+     "label": "Total points line",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.1
+    },
+    {
+     "variable": "playoff",
+     "label": "Playoff game",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.14
+    },
+    {
+     "variable": "ref_total",
+     "label": "Referee's games vs the total",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.17
+    },
+    {
+     "variable": "spread_abs",
+     "label": "How lopsided the spread is",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.19
+    },
+    {
+     "variable": "offense_sum5",
+     "label": "Both teams' points scored, last 5",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.19
+    },
+    {
+     "variable": "short_week",
+     "label": "Short week (Thursday game)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.24
+    },
+    {
+     "variable": "late_season",
+     "label": "Late in the season (week 13+)",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.32
+    },
+    {
+     "variable": "h2h_total",
+     "label": "Head-to-head totals vs line, last 5 meetings",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.35
+    },
+    {
+     "variable": "cold",
+     "label": "Freezing (32 F or colder, outdoors)",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.55
+    },
+    {
+     "variable": "primetime",
+     "label": "Night game",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.57
+    },
+    {
+     "variable": "division",
+     "label": "Division rivals",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -1.53
+    },
+    {
+     "variable": "altitude",
+     "label": "Visiting Denver or Mexico City",
+     "seasons_helped": 0,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -1.72
+    }
+   ]
+  },
+  "props": {
+   "base": [],
+   "selected": [
+    "side_wind",
+    "side_opp_qb_new"
+   ],
+   "screen_logloss": {
+    "base": 0.693,
+    "final": 0.691
+   },
+   "steps": [
+    {
+     "variable": "side_wind",
+     "label": "Wind (mph)",
+     "seasons_helped": 7,
+     "gain_x1000": 1.57,
+     "weight": -0.099
+    },
+    {
+     "variable": "side_opp_qb_new",
+     "label": "Opponent has a new starting QB",
+     "seasons_helped": 6,
+     "gain_x1000": 0.44,
+     "weight": -0.057
+    }
+   ],
+   "single": [
+    {
+     "variable": "side_wind",
+     "label": "Wind (mph)",
+     "seasons_helped": 7,
+     "seasons": 8,
+     "kept": true,
+     "gain_x1000": 1.57
+    },
+    {
+     "variable": "side_dome",
+     "label": "Indoors",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.57
+    },
+    {
+     "variable": "side_opp_qb_new",
+     "label": "Opponent has a new starting QB",
+     "seasons_helped": 6,
+     "seasons": 8,
+     "kept": true,
+     "gain_x1000": 0.46
+    },
+    {
+     "variable": "side_is_home",
+     "label": "Playing at home",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.18
+    },
+    {
+     "variable": "side_qb_new",
+     "label": "Team has a new starting QB",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.13
+    },
+    {
+     "variable": "side_cold",
+     "label": "Freezing (32 F or colder, outdoors)",
+     "seasons_helped": 5,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.08
+    },
+    {
+     "variable": "side_rain",
+     "label": "Rain during the game (mm)",
+     "seasons_helped": 2,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": 0.0
+    },
+    {
+     "variable": "side_rest",
+     "label": "Rest days vs opponent",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.02
+    },
+    {
+     "variable": "side_h2h_pts",
+     "label": "Team's points in last 5 meetings vs implied",
+     "seasons_helped": 6,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.02
+    },
+    {
+     "variable": "side_implied",
+     "label": "Team's implied points from the lines",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.14
+    },
+    {
+     "variable": "side_off5",
+     "label": "Team's last-5 points vs its lines",
+     "seasons_helped": 4,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.16
+    },
+    {
+     "variable": "side_elo",
+     "label": "Elo gap from this team's side",
+     "seasons_helped": 3,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.17
+    },
+    {
+     "variable": "side_opp_def5",
+     "label": "Opponent's last-5 points allowed vs its lines",
+     "seasons_helped": 1,
+     "seasons": 8,
+     "kept": false,
+     "gain_x1000": -0.23
+    }
+   ]
+  }
+ }
+}

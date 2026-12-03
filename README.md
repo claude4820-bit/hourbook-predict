@@ -1,2 +1,61 @@
 # hourbook-predict
-Football win-chance model, backtests and weekly picks for Hourbook
+
+Football win chances for [Hourbook](https://github.com/claude4820-bit/hourbook), built as a study: every
+idea is an **expert** that makes its own call on every game, every call is saved before kickoff, and
+a **brain** trusts the experts that keep beating the betting market. Nothing here bets, trades or
+spends money. It runs free on GitHub Actions and publishes one small file that Hourbook reads.
+
+## What to look at
+
+| File | What it is |
+|---|---|
+| `ask.txt` | The games to call, one per line (`KC @ LA`), or `week` for the next 7 days. |
+| `journal/<season>/week-NN/AWAY-at-HOME.md` | One page per asked game: every expert's call and reason, the brain's pick, and the result. |
+| `reports/REVIEW.md` | The weekly review: each expert's scoreboard against the market, its trust now and 8 weeks ago, and proposed new experts. |
+| `log/picks.csv` | The brain's calls for asked games: first and last call, both from before kickoff, then the result. |
+| `log/experts.csv` | Every expert's call for asked games, scored the same way. |
+| `log/markets.csv` | Kalshi and sportsbook prices for the next 8 days of games, saved as they move. |
+| `reports/BACKTEST.md` | The first study: one model per bet type, variables chosen on 2015-2022, tested week by week from 2023. |
+| `public/nfl.json` | The file Hourbook reads. |
+
+## How it works
+
+1. **Variables** (`hbpredict/variables.py`): 64 measurable things about a game, from data that was
+   known before kickoff: ratings, recent form, head to head, rest, travel, weather, referee,
+   quarterbacks and coaches, betting lines.
+2. **Experts** (`hbpredict/experts.py`): each idea is one expert built from a few variables. It starts
+   from the market's chance and says how far its idea moves it. It stays quiet when its idea doesn't
+   apply (the weather expert on a calm day), and isn't scored then. Two experts (Kalshi price and
+   line movement) use data collected from now on, so they start with no record.
+3. **Brain** (`hbpredict/brain.py`): adds up the experts' nudges, each times its trust. Trust is learned
+   from how much each expert's past calls beat the market, measured by log loss (how good the chances
+   were, not just whether the pick won). Only experts with a winning record get any trust, and an
+   expert needs about 1,000 games of evidence to earn even half of what its record suggests, so a lucky
+   week can't swing it. A pick is **confident** only when the brain is at least 3 points off the market
+   and two trusted experts agree with none pushing the other way.
+4. **Honest replay**: experts are replayed week by week from 2021 and the brain from 2023, each week
+   using only games played before it, so the review shows what it would really have done.
+5. **Every run** (about hourly once the repo is public, every 2 hours before that): fetch new results,
+   weather and prices, rebuild the replay and review when there are new results, update calls for
+   asked games until kickoff, then freeze and score them.
+
+## Adding an idea
+
+Add an `Expert(...)` to `hbpredict/experts.py` with `status="trial"`. If it needs a new variable, add it
+to `hbpredict/variables.py` first. A trial expert makes calls and gets scored but has no say until it's
+switched to `"live"` after the review shows it beating the market. Ideas waiting on a data source
+(injuries, pundits) are listed at the bottom of the review.
+
+## Data, all free
+
+- Games, scores, lines, quarterbacks, referees: [nflverse](https://github.com/nflverse/nfldata).
+- Weather: [Open-Meteo](https://open-meteo.com/) (free for non-commercial use).
+- Kalshi prices: Kalshi's public market data (read only, no account).
+
+## Running it yourself
+
+```
+pip install -r requirements.txt
+python -m unittest discover -s tests
+python run.py            # --no-weather and --no-markets skip the network calls
+```

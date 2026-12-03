@@ -1,0 +1,25 @@
+name: clock
+# Starts predict.yml about once an hour, then starts itself again. Each run waits most of
+# an hour, which is free in a public repo but would use up a private repo's free minutes,
+# so it only runs while the repo is public. Start it once by hand after making the repo public.
+on:
+  workflow_dispatch:
+permissions:
+  actions: write
+concurrency:
+  group: clock
+  cancel-in-progress: true
+jobs:
+  tick:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: Start a prediction run, wait an hour, start the next tick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh api -X POST "repos/$REPO/actions/workflows/predict.yml/dispatches" -f ref=main
+          sleep 3480
+          gh api -X POST "repos/$REPO/actions/workflows/clock.yml/dispatches" -f ref=main

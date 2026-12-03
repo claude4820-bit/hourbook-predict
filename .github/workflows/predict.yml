@@ -1,0 +1,44 @@
+name: predict
+# Weather, prices, the brain, and calls for the games in ask.txt.
+on:
+  schedule:
+    # Every 2 hours, off the busy top of the hour. GitHub can start these late or skip them;
+    # clock.yml adds an hourly run once the repo is public (public repos run for free).
+    - cron: '41 */2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ask.txt', 'run.py', 'hbpredict/**', 'requirements.txt', '.github/workflows/predict.yml']
+permissions:
+  contents: write
+concurrency:
+  group: predict
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m unittest discover -s tests
+      - name: Run
+        run: python run.py
+      - name: Save results
+        run: |
+          git config user.name "hourbook-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data log model public reports journal
+          if git diff --cached --quiet; then echo "Nothing new to save."; exit 0; fi
+          git commit -q -m "Update football picks $(date -u +%FT%TZ)"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "Could not save results"; exit 1

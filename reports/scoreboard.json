@@ -1,0 +1,557 @@
+{
+ "meta": {
+  "built": "2026-12-03T02:12:22Z",
+  "score_from": 2023,
+  "warmup_from": 2021,
+  "prior_games": 1000,
+  "trusted": 0.15,
+  "edge": 0.03,
+  "experts_version": "a669876fa2",
+  "variables_version": "f843dc1d4d"
+ },
+ "questions": {
+  "moneyline": {
+   "n": 1032,
+   "brain_logloss": 0.6065,
+   "market_logloss": 0.608,
+   "brain_vs_market": {
+    "n": 1032,
+    "gain": 0.146,
+    "se": 0.113
+   },
+   "brain_acc": 0.686,
+   "market_acc": 0.6793,
+   "by_season": {
+    "2023": {
+     "n": 285,
+     "vs_market": -0.098,
+     "acc": 0.6842
+    },
+    "2024": {
+     "n": 285,
+     "vs_market": -0.004,
+     "acc": 0.7123
+    },
+    "2025": {
+     "n": 284,
+     "vs_market": 0.401,
+     "acc": 0.662
+    },
+    "2026": {
+     "n": 178,
+     "vs_market": 0.373,
+     "acc": 0.6854
+    }
+   },
+   "confident": {
+    "n": 63,
+    "won": 38,
+    "expected_by_market": 0.5412,
+    "expected_by_brain": 0.5872,
+    "roi": 0.1635
+   },
+   "experts": {
+    "ratings": {
+     "label": "Power ratings",
+     "status": "live",
+     "source": "history",
+     "n": 1032,
+     "gain": 0.038,
+     "se": 0.076,
+     "last8_gain": 0.317,
+     "last8_n": 114,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "maybe helps"
+    },
+    "form": {
+     "label": "Recent form",
+     "status": "live",
+     "source": "history",
+     "n": 1032,
+     "gain": 0.146,
+     "se": 0.148,
+     "last8_gain": -0.015,
+     "last8_n": 114,
+     "weight": 0.6127,
+     "weight_8wk_ago": 0.6146,
+     "verdict": "maybe helps"
+    },
+    "vs_line": {
+     "label": "Beating the line",
+     "status": "live",
+     "source": "history",
+     "n": 1032,
+     "gain": -0.019,
+     "se": 0.054,
+     "last8_gain": -0.211,
+     "last8_n": 114,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "h2h": {
+     "label": "Head to head",
+     "status": "live",
+     "source": "history",
+     "n": 1032,
+     "gain": -0.08,
+     "se": 0.108,
+     "last8_gain": -0.094,
+     "last8_n": 114,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "schedule": {
+     "label": "Rest and schedule",
+     "status": "live",
+     "source": "history",
+     "n": 1032,
+     "gain": -0.056,
+     "se": 0.098,
+     "last8_gain": 0.039,
+     "last8_n": 114,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "venue": {
+     "label": "Venue and travel",
+     "status": "live",
+     "source": "history",
+     "n": 1032,
+     "gain": -0.013,
+     "se": 0.16,
+     "last8_gain": 0.445,
+     "last8_n": 114,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "weather": {
+     "label": "Weather",
+     "status": "live",
+     "source": "history",
+     "n": 187,
+     "gain": -0.158,
+     "se": 0.288,
+     "last8_gain": null,
+     "last8_n": 0,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "referee": {
+     "label": "Referee",
+     "status": "live",
+     "source": "history",
+     "n": 919,
+     "gain": -0.019,
+     "se": 0.047,
+     "last8_gain": 0.163,
+     "last8_n": 1,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "qb": {
+     "label": "Quarterbacks and coaches",
+     "status": "live",
+     "source": "history",
+     "n": 1032,
+     "gain": -0.087,
+     "se": 0.097,
+     "last8_gain": 0.135,
+     "last8_n": 114,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "all_in": {
+     "label": "Everything model",
+     "status": "live",
+     "source": "history",
+     "n": 1032,
+     "gain": 0.245,
+     "se": 0.136,
+     "last8_gain": -0.021,
+     "last8_n": 114,
+     "weight": 0.5275,
+     "weight_8wk_ago": 0.5629,
+     "verdict": "maybe helps"
+    },
+    "kalshi": {
+     "label": "Kalshi price",
+     "status": "live",
+     "source": "forward",
+     "n": 0,
+     "gain": null,
+     "se": null,
+     "last8_gain": null,
+     "last8_n": 0,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "too few games"
+    },
+    "line_move": {
+     "label": "Line movement",
+     "status": "live",
+     "source": "forward",
+     "n": 0,
+     "gain": null,
+     "se": null,
+     "last8_gain": null,
+     "last8_n": 0,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "too few games"
+    }
+   }
+  },
+  "spread": {
+   "n": 1008,
+   "brain_logloss": 0.6934,
+   "market_logloss": 0.6931,
+   "brain_vs_market": {
+    "n": 1008,
+    "gain": -0.024,
+    "se": 0.091
+   },
+   "brain_acc": 0.5,
+   "by_season": {
+    "2023": {
+     "n": 271,
+     "vs_market": -0.207,
+     "acc": 0.4871
+    },
+    "2024": {
+     "n": 281,
+     "vs_market": -0.148,
+     "acc": 0.4591
+    },
+    "2025": {
+     "n": 284,
+     "vs_market": 0.134,
+     "acc": 0.5352
+    },
+    "2026": {
+     "n": 172,
+     "vs_market": 0.208,
+     "acc": 0.5291
+    }
+   },
+   "confident": {
+    "n": 7,
+    "won": 4,
+    "expected_by_market": 0.5,
+    "expected_by_brain": 0.5559,
+    "roi_at_110": 0.0909
+   },
+   "all_picks_hit": 0.5,
+   "experts": {
+    "ratings": {
+     "label": "Power ratings",
+     "status": "live",
+     "source": "history",
+     "n": 1008,
+     "gain": -0.102,
+     "se": 0.062,
+     "last8_gain": -0.293,
+     "last8_n": 113,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "form": {
+     "label": "Recent form",
+     "status": "live",
+     "source": "history",
+     "n": 1008,
+     "gain": 0.053,
+     "se": 0.136,
+     "last8_gain": -0.113,
+     "last8_n": 113,
+     "weight": 0.7389,
+     "weight_8wk_ago": 0.7605,
+     "verdict": "maybe helps"
+    },
+    "vs_line": {
+     "label": "Beating the line",
+     "status": "live",
+     "source": "history",
+     "n": 1008,
+     "gain": -0.015,
+     "se": 0.146,
+     "last8_gain": 0.075,
+     "last8_n": 113,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "h2h": {
+     "label": "Head to head",
+     "status": "live",
+     "source": "history",
+     "n": 1008,
+     "gain": -0.127,
+     "se": 0.092,
+     "last8_gain": -0.275,
+     "last8_n": 113,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "schedule": {
+     "label": "Rest and schedule",
+     "status": "live",
+     "source": "history",
+     "n": 1008,
+     "gain": 0.006,
+     "se": 0.118,
+     "last8_gain": 0.118,
+     "last8_n": 113,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "maybe helps"
+    },
+    "venue": {
+     "label": "Venue and travel",
+     "status": "live",
+     "source": "history",
+     "n": 1008,
+     "gain": -0.239,
+     "se": 0.135,
+     "last8_gain": -0.198,
+     "last8_n": 113,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "weather": {
+     "label": "Weather",
+     "status": "live",
+     "source": "history",
+     "n": 186,
+     "gain": -0.315,
+     "se": 0.206,
+     "last8_gain": null,
+     "last8_n": 0,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "referee": {
+     "label": "Referee",
+     "status": "live",
+     "source": "history",
+     "n": 896,
+     "gain": -0.101,
+     "se": 0.084,
+     "last8_gain": -0.111,
+     "last8_n": 1,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "qb": {
+     "label": "Quarterbacks and coaches",
+     "status": "live",
+     "source": "history",
+     "n": 1008,
+     "gain": -0.002,
+     "se": 0.065,
+     "last8_gain": 0.212,
+     "last8_n": 113,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "all_in": {
+     "label": "Everything model",
+     "status": "live",
+     "source": "history",
+     "n": 1008,
+     "gain": -0.195,
+     "se": 0.127,
+     "last8_gain": -0.108,
+     "last8_n": 113,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    }
+   }
+  },
+  "totals": {
+   "n": 1027,
+   "brain_logloss": 0.6932,
+   "market_logloss": 0.6931,
+   "brain_vs_market": {
+    "n": 1027,
+    "gain": -0.004,
+    "se": 0.102
+   },
+   "brain_acc": 0.5063,
+   "by_season": {
+    "2023": {
+     "n": 281,
+     "vs_market": -0.076,
+     "acc": 0.516
+    },
+    "2024": {
+     "n": 282,
+     "vs_market": 0.099,
+     "acc": 0.5106
+    },
+    "2025": {
+     "n": 285,
+     "vs_market": -0.123,
+     "acc": 0.4807
+    },
+    "2026": {
+     "n": 179,
+     "vs_market": 0.137,
+     "acc": 0.5251
+    }
+   },
+   "confident": {
+    "n": 78,
+    "won": 43,
+    "expected_by_market": 0.5,
+    "expected_by_brain": 0.5388,
+    "roi_at_110": 0.0524
+   },
+   "all_picks_hit": 0.5063,
+   "experts": {
+    "form": {
+     "label": "Recent form",
+     "status": "live",
+     "source": "history",
+     "n": 1027,
+     "gain": 0.039,
+     "se": 0.116,
+     "last8_gain": 0.033,
+     "last8_n": 115,
+     "weight": 0.4015,
+     "weight_8wk_ago": 0.3705,
+     "verdict": "maybe helps"
+    },
+    "scoring": {
+     "label": "Scoring trends",
+     "status": "live",
+     "source": "history",
+     "n": 1027,
+     "gain": -0.035,
+     "se": 0.077,
+     "last8_gain": -0.19,
+     "last8_n": 115,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "h2h": {
+     "label": "Head to head",
+     "status": "live",
+     "source": "history",
+     "n": 1027,
+     "gain": -0.029,
+     "se": 0.078,
+     "last8_gain": 0.029,
+     "last8_n": 115,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "schedule": {
+     "label": "Rest and schedule",
+     "status": "live",
+     "source": "history",
+     "n": 1027,
+     "gain": -0.105,
+     "se": 0.146,
+     "last8_gain": -0.514,
+     "last8_n": 115,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "venue": {
+     "label": "Venue and travel",
+     "status": "live",
+     "source": "history",
+     "n": 1027,
+     "gain": -0.1,
+     "se": 0.167,
+     "last8_gain": 0.582,
+     "last8_n": 115,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "weather": {
+     "label": "Weather",
+     "status": "live",
+     "source": "history",
+     "n": 184,
+     "gain": -0.181,
+     "se": 0.675,
+     "last8_gain": null,
+     "last8_n": 0,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "referee": {
+     "label": "Referee",
+     "status": "live",
+     "source": "history",
+     "n": 913,
+     "gain": -0.06,
+     "se": 0.076,
+     "last8_gain": 0.613,
+     "last8_n": 1,
+     "weight": 0.0,
+     "weight_8wk_ago": 0.0,
+     "verdict": "doesn't help yet"
+    },
+    "qb": {
+     "label": "Quarterbacks and coaches",
+     "status": "live",
+     "source": "history",
+     "n": 1027,
+     "gain": 0.101,
+     "se": 0.168,
+     "last8_gain": 0.12,
+     "last8_n": 115,
+     "weight": 0.5164,
+     "weight_8wk_ago": 0.4721,
+     "verdict": "maybe helps"
+    },
+    "all_in": {
+     "label": "Everything model",
+     "status": "live",
+     "source": "history",
+     "n": 1027,
+     "gain": 0.039,
+     "se": 0.144,
+     "last8_gain": 0.275,
+     "last8_n": 115,
+     "weight": 0.3381,
+     "weight_8wk_ago": 0.2628,
+     "verdict": "maybe helps"
+    }
+   }
+  }
+ },
+ "proposals": [
+  {
+   "question": "totals",
+   "variable": "spread_abs",
+   "label": "How lopsided the spread is",
+   "n": 1027,
+   "gain": -0.105,
+   "se": 0.031,
+   "verdict": "doesn't help yet"
+  }
+ ]
+}

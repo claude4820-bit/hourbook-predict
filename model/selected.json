@@ -1,0 +1,22 @@
+{
+ "variables_version": "f843dc1d4d",
+ "data_through": "2026-11-30",
+ "selected": {
+  "moneyline": [
+   "line",
+   "season_margin",
+   "form_win5"
+  ],
+  "spread": [
+   "season_margin",
+   "h2h_margin"
+  ],
+  "totals": [
+   "wind"
+  ],
+  "props": [
+   "side_wind",
+   "side_opp_qb_new"
+  ]
+ }
+}
