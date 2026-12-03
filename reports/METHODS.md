@@ -303,3 +303,32 @@ the over/under model on what the forecast said a day or three ahead, as it runs 
 opening lines. Both services refused the connection. Going forward the live runs keep both: line moves in
 `log/markets.csv` and each pick's first call in `log/picks.csv`, and each run's forecast stays
 in the history of `data/weather.csv`.
+
+## 12. What a bad stretch looks like (bankroll check)
+
+The over/under default's calls since 2014, replayed in kickoff order at the usual -110 price
+(lab/round19_bankroll.py). A unit is one flat stake.
+
+| Bets | Record | Units | Per bet | Worst drawdown | Longest losing run | Seasons in the red |
+|---|---:|---:|---:|---:|---:|---:|
+| Confident (3+ points), 1 unit each | 200 of 365 (54.8%) | +16.8 | +4.6% | 15.2 units | 6 | 4 of 13 |
+| 2+ points, 1 unit each | 469 of 861 (54.5%) | +34.4 | +4.0% | 27.1 units | 8 | 5 of 13 |
+
+Confident calls by season, in units: 2014 +0.9, 2015 +0.8, 2016 -2.0, 2017 -2.5, 2018 +6.9,
+2019 +0.8, 2020 -4.5, 2021 +3.9, 2022 +6.3, 2023 +4.2, 2024 -8.6, 2025 +2.8, 2026 so far +7.8
+(13 of 17). The worst drawdown ran from the 2023 peak to late October 2025.
+
+Staking a fraction of the Kelly amount from the model's own chance, set at the start of each
+week: a quarter of Kelly averaged 1% of the bankroll a bet and grew 100 to 116, with a worst
+drawdown of 17%; half Kelly grew it to 127 with a worst drawdown of 32%.
+
+Simulated seasons of 28 confident bets:
+
+| True win rate | Season ends in the red | Typical worst drawdown in a season | 1 season in 10 | Losing run of 5 or more |
+|---|---:|---:|---:|---:|
+| 56% | 32% | 4.2 units | 7.8 units | 22% of seasons |
+| 55% | 36% | 4.4 units | 8.3 units | 24% of seasons |
+| 52.4% (break-even) | 48% | 5.1 units | 9.0 units | 29% of seasons |
+
+Even if the edge is real, about one season in three ends down, and a whole season can't tell a
+real edge from none. That takes several seasons, or the closing-line record, which shows faster.
