@@ -1,6 +1,6 @@
 # WAS at TEN, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 3:38 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 4:37 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -13,7 +13,7 @@ Confident: the brain is at least 3% away from the market and Recent form, Everyt
 | Power ratings | 0.00 | 34% | Elo rating gap (with home edge) -1.4 → WAS; Elo margin minus the spread -2.2 → TEN |
 | Recent form | 0.60 | 30% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
 | Beating the line | 0.00 | 36% | Covered the spread, last 8 games -0.25 → TEN; Beat the spread by, last 5 games -8.7 → WAS |
-| Head to head | 0.00 | 36% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
+| Head to head | 0.00 | 35% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
 | Rest and schedule | 0.00 | 36% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 35% | Natural grass +1.0 → WAS |
 | Weather | 0.00 | 40% | Rain during the game (mm) +3.0 → TEN; Wind (mph) +20 → WAS |
