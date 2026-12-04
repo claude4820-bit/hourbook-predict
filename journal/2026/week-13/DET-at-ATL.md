@@ -1,6 +1,6 @@
 # DET at ATL, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 9:28 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 10:26 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
