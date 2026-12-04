@@ -1,6 +1,6 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:48 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 11:46 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,7 +11,7 @@ Low confidence: within 3% of the market.
 | Expert | Trust | Chance MIN wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 74% | Elo rating gap (with home edge) +1.7 → MIN |
-| Recent form | 0.61 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
+| Recent form | 0.60 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
 | Beating the line | 0.00 | 73% | Covered the spread, last 8 games -0.12 → MIN; Beat the spread by, last 5 games -4.9 → CAR |
 | Head to head | 0.00 | 74% | Head-to-head margin, last 5 meetings +4.0 → MIN; Head-to-head covers, last 5 meetings +0.10 → CAR |
 | Rest and schedule | 0.00 | 73% | nothing stands out, stays near the market |
@@ -19,7 +19,7 @@ Low confidence: within 3% of the market.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) +1.2 → MIN |
-| Everything model | 0.53 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
+| Everything model | 0.51 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
 | Kalshi price | 0.00 | 74% | Kalshi has the home team at 74% |
 | Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
@@ -53,10 +53,10 @@ Low confidence: within 3% of the line.
 | Weather and injuries model (makes the call) | 1.00 | 51% | Indoors → over; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 51% | Starting QBs: CAR: Bryce Young expected to start; MIN: Kirk Cousins expected to start |
 | Brain (the old way, for the record) | 0.00 | 51% | the blend of the experts below |
-| Recent form | 0.38 | 49% | Point margin this season +3.3 → under; Points allowed, last 5 games -4.4 → under |
+| Recent form | 0.37 | 49% | Point margin this season +3.3 → under; Points allowed, last 5 games -4.4 → under |
 | Scoring trends | 0.00 | 50% | nothing stands out, stays near the market |
 | Head to head | 0.00 | 49% | Head-to-head wins, last 5 meetings +0.30 → under; Head-to-head margin, last 5 meetings +4.0 → over |
-| Rest and schedule | 0.00 | 52% | Rest days (home minus away) +1.0 → over |
+| Rest and schedule | 0.00 | 52% | Rest days (home minus away) +1.0 → over; Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 53% | Indoors (dome or closed roof) +1.0 → over |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |

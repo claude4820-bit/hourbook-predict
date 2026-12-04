@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:48 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 11:46 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,7 +11,7 @@ Low confidence: within 3% of the market.
 | Expert | Trust | Chance SEA wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 73% | Elo rating gap (with home edge) +2.3 → SEA; Elo margin minus the spread +2.9 → DAL |
-| Recent form | 0.61 | 73% | Win rate, last 5 games +0.20 → SEA; Points allowed, last 5 games -20 → SEA |
+| Recent form | 0.60 | 73% | Win rate, last 5 games +0.20 → SEA; Points allowed, last 5 games -20 → SEA |
 | Beating the line | 0.00 | 71% | Covered the spread, last 8 games +0.19 → DAL |
 | Head to head | 0.00 | 69% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head margin, last 5 meetings +3.8 → SEA |
 | Rest and schedule | 0.00 | 74% | Night game +1.0 → SEA |
@@ -19,9 +19,9 @@ Low confidence: within 3% of the market.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 71% | QB starts so far (home minus away) -0.45 → DAL |
-| Everything model | 0.53 | 72% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
+| Everything model | 0.51 | 72% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
 | Kalshi price | 0.00 | 72% | Kalshi has the home team at 72% |
-| Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
+| Line movement | 0.00 | 71% | Line moved from 72% to 71% for the home team |
 
 ## Against the spread
 
@@ -53,7 +53,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather and injuries model (makes the call) | 1.00 | 47% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Scoring ratings expect 53 recently and 54 over the longer run, against a line of 51.5 → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 47% | Starting QBs: DAL: Dak Prescott expected to start; SEA: Sam Darnold expected to start |
 | Brain (the old way, for the record) | 0.00 | 52% | the blend of the experts below |
-| Recent form | 0.38 | 47% | Points allowed, last 5 games -20 → under; Points scored, last 5 games -19 → under |
+| Recent form | 0.37 | 47% | Points allowed, last 5 games -20 → under; Points scored, last 5 games -19 → under |
 | Scoring trends | 0.00 | 50% | Both teams' recent totals vs their lines +4.5 → under |
 | Head to head | 0.00 | 51% | Head-to-head covers, last 5 meetings +0.50 → over; Head-to-head margin, last 5 meetings +3.8 → over |
 | Rest and schedule | 0.00 | 46% | Night game +1.0 → under; Rest days (home minus away) -3.0 → under |
