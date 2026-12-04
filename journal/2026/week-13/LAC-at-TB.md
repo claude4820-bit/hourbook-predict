@@ -1,25 +1,25 @@
 # LAC at TB, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 6:09 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 7:07 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: TB 70%, Kalshi TB 72%.
-Brain: TB 70%, pick **TB**. First call was 72%.
+Market: TB 71%, Kalshi TB 72%.
+Brain: TB 71%, pick **TB**. First call was 72%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance TB wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 71% | Elo rating gap (with home edge) +1.5 → TB |
-| Recent form | 0.61 | 71% | Point margin this season +11 → LAC; Point margin, last 8 games +13 → TB |
-| Beating the line | 0.00 | 70% | Covered the spread, last 8 games +0.38 → LAC; Beat the spread by, last 5 games +14 → TB |
-| Head to head | 0.00 | 70% | Head-to-head margin, last 5 meetings +6.0 → TB; Head-to-head totals vs line, last 5 meetings +14 → LAC |
-| Rest and schedule | 0.00 | 71% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 64% | West coast team in an early East game +1.0 → LAC; Natural grass +1.0 → LAC |
+| Power ratings | 0.00 | 72% | Elo rating gap (with home edge) +1.5 → TB |
+| Recent form | 0.61 | 72% | Point margin this season +11 → LAC; Point margin, last 8 games +13 → TB |
+| Beating the line | 0.00 | 71% | Covered the spread, last 8 games +0.38 → LAC; Beat the spread by, last 5 games +14 → TB |
+| Head to head | 0.00 | 72% | Head-to-head margin, last 5 meetings +6.0 → TB; Head-to-head totals vs line, last 5 meetings +14 → LAC |
+| Rest and schedule | 0.00 | 72% | nothing stands out, stays near the market |
+| Venue and travel | 0.00 | 65% | West coast team in an early East game +1.0 → LAC; Natural grass +1.0 → LAC |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 73% | QB starts so far (home minus away) +4.2 → TB |
-| Everything model | 0.53 | 70% | Point margin this season +11 → LAC; Win rate, last 5 games +0.20 → TB |
+| Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) +4.2 → TB |
+| Everything model | 0.53 | 71% | Point margin this season +11 → LAC; Win rate, last 5 games +0.20 → TB |
 | Kalshi price | 0.00 | 72% | Kalshi has the home team at 72% |
 | Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
@@ -50,9 +50,9 @@ Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 48% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Scoring ratings expect 42 recently and 43 over the longer run, against a line of 41.5 → over |
+| Weather and injuries model (makes the call) | 1.00 | 48% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Weather 85 F, wind 11 mph → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 49% | Starting QBs: LAC: the depth chart has Justin Herbert first; DJ Uiagalelei started last game; TB: Baker Mayfield expected to start → over |
-| Brain (the old way, for the record) | 0.00 | 50% | the blend of the experts below |
+| Brain (the old way, for the record) | 0.00 | 49% | the blend of the experts below |
 | Recent form | 0.39 | 51% | Point margin, last 8 games +13 → over; Point margin this season +11 → under |
 | Scoring trends | 0.00 | 49% | Both teams' points allowed, last 5 +10 → under; Both teams' recent totals vs their lines +3.8 → under |
 | Head to head | 0.00 | 48% | Head-to-head wins, last 5 meetings +0.30 → under; Head-to-head margin, last 5 meetings +6.0 → over |
@@ -60,7 +60,7 @@ Low confidence: within 3% of the line.
 | Venue and travel | 0.00 | 47% | West coast team in an early East game +1.0 → under; Time zones traveled (away minus home) +3.0 → over |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.51 | 51% | nothing stands out, stays near the market |
+| Quarterbacks and coaches | 0.52 | 51% | nothing stands out, stays near the market |
 | Everything model | 0.50 | 47% | Wind (mph) +11 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.

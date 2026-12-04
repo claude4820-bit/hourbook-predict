@@ -1,25 +1,25 @@
 # KC at LA, 2026 week 13
 
-Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 6:09 PM ET, first Wed Dec 2, 9:12 PM ET.
+Kickoff Thu Dec 3, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 7:07 PM ET, first Wed Dec 2, 9:12 PM ET.
 
 ## Who wins
 
-Market: LA 49%, Kalshi LA 50%.
-Brain: LA 54%, pick **LA**, and it likes LA more than the market does. First call was 52%.
+Market: LA 50%, Kalshi LA 50%.
+Brain: LA 55%, pick **LA**, and it likes LA more than the market does. First call was 52%.
 Confident: the brain is at least 3% away from the market and Recent form, Everything model agree.
 
 | Expert | Trust | Chance LA wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 49% | Elo margin minus the spread +5.7 → KC; Elo rating gap (with home edge) +1.1 → LA |
-| Recent form | 0.61 | 53% | Win rate, last 5 games +0.40 → LA; Point margin this season -2.8 → LA |
-| Beating the line | 0.00 | 49% | Covered the spread, last 8 games +0.19 → KC |
-| Head to head | 0.00 | 46% | Head-to-head margin, last 5 meetings -14 → KC; Head-to-head covers, last 5 meetings -0.20 → LA |
-| Rest and schedule | 0.00 | 52% | Night game +1.0 → LA |
-| Venue and travel | 0.00 | 48% | Indoors (dome or closed roof) +1.0 → KC; Time zones traveled (away minus home) +2.0 → KC |
+| Power ratings | 0.00 | 50% | Elo margin minus the spread +5.7 → KC; Elo rating gap (with home edge) +1.1 → LA |
+| Recent form | 0.61 | 54% | Win rate, last 5 games +0.40 → LA; Point margin this season -2.8 → LA |
+| Beating the line | 0.00 | 50% | Covered the spread, last 8 games +0.19 → KC |
+| Head to head | 0.00 | 48% | Head-to-head margin, last 5 meetings -14 → KC; Head-to-head covers, last 5 meetings -0.20 → LA |
+| Rest and schedule | 0.00 | 54% | Night game +1.0 → LA |
+| Venue and travel | 0.00 | 49% | Indoors (dome or closed roof) +1.0 → KC; Time zones traveled (away minus home) +2.0 → KC |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 50% | QB starts so far (home minus away) +0.51 → LA |
-| Everything model | 0.53 | 54% | Win rate, last 5 games +0.40 → LA; Point margin this season -2.8 → LA |
+| Quarterbacks and coaches | 0.00 | 51% | QB starts so far (home minus away) +0.51 → LA |
+| Everything model | 0.53 | 55% | Win rate, last 5 games +0.40 → LA; Point margin this season -2.8 → LA |
 | Kalshi price | 0.00 | 50% | Kalshi has the home team at 50% |
 | Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
@@ -60,7 +60,7 @@ Low confidence: within 3% of the line.
 | Venue and travel | 0.00 | 54% | Time zones traveled (away minus home) +2.0 → over; Indoors (dome or closed roof) +1.0 → over |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.51 | 51% | nothing stands out, stays near the market |
+| Quarterbacks and coaches | 0.52 | 51% | nothing stands out, stays near the market |
 | Everything model | 0.50 | 54% | nothing stands out, stays near the market |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.

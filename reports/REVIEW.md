@@ -1,6 +1,6 @@
 # Weekly review: the experts' scoreboard
 
-Built 2026-12-03T23:09:54Z. Every number here comes from calls made the week before each game, using only games already played. The brain is scored from the 2023 season on.
+Built 2026-12-04T00:07:59Z. Every number here comes from calls made the week before each game, using only games already played. The brain is scored from the 2023 season on.
 
 **How to read it:** *vs market* is the log loss saved per game against the betting market, times 100. Above 0 means the chances were better than the market's; the market is hard to beat, so even +0.3 is good. *±* is the uncertainty: a gain bigger than twice it is probably real.
 
@@ -21,17 +21,17 @@ Confident picks: 38 of 63 won (60.3%); the market expected 54.1%, the brain 58.7
 | Rest and schedule | live | 1032 | -0.06 | 0.10 | +0.04 | 0.00 | 0.00 | doesn't help yet |
 | Head to head | live | 1032 | -0.08 | 0.11 | -0.09 | 0.00 | 0.00 | doesn't help yet |
 | Quarterbacks and coaches | live | 1032 | -0.09 | 0.10 | +0.14 | 0.00 | 0.00 | doesn't help yet |
-| Weather | live | 298 | -0.58 | 0.39 | -1.68 | 0.00 | 0.00 | doesn't help yet |
+| Weather | live | 298 | -0.86 | 0.47 | -0.15 | 0.00 | 0.00 | doesn't help yet |
 | Kalshi price | live (from now on) | 0 |  |  |  | 0.00 | 0.00 | too few games |
 | Line movement | live (from now on) | 0 |  |  |  | 0.00 | 0.00 | too few games |
 
-By season: 2023 -0.09, 2024 -0.01, 2025 +0.40, 2026 +0.37
+By season: 2023 -0.10, 2024 +0.00, 2025 +0.40, 2026 +0.37
 
 ## Against the spread
 
-Brain vs market over 1008 games: -0.04 (± 0.10). Picks right 50.3% (52.4% breaks even at -110).
+Brain vs market over 1008 games: -0.03 (± 0.09). Picks right 49.3% (52.4% breaks even at -110).
 
-Confident picks: 8 of 13 won (61.5%); the market expected 50.0%, the brain 55.5%; return per bet at -110 +17.5%.
+Confident picks: 6 of 9 won (66.7%); the market expected 50.0%, the brain 55.7%; return per bet at -110 +27.3%.
 
 | Expert | Status | Games | vs market | ± | Last 8 weeks | Trust now | 8 weeks ago | Verdict |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -44,21 +44,21 @@ Confident picks: 8 of 13 won (61.5%); the market expected 50.0%, the brain 55.5%
 | Head to head | live | 1008 | -0.13 | 0.09 | -0.28 | 0.00 | 0.00 | doesn't help yet |
 | Everything model | live | 1008 | -0.20 | 0.13 | -0.11 | 0.00 | 0.00 | doesn't help yet |
 | Venue and travel | live | 1008 | -0.24 | 0.14 | -0.20 | 0.00 | 0.00 | doesn't help yet |
-| Weather | live | 293 | -0.44 | 0.46 | -2.25 | 0.00 | 0.00 | doesn't help yet |
+| Weather | live | 293 | -0.65 | 0.50 | -1.76 | 0.00 | 0.00 | doesn't help yet |
 
-By season: 2023 -0.16, 2024 -0.20, 2025 +0.12, 2026 +0.17
+By season: 2023 -0.18, 2024 -0.19, 2025 +0.11, 2026 +0.21
 
 ## Over or under
 
-Brain vs market over 1027 games: +0.04 (± 0.11). Picks right 52.2% (52.4% breaks even at -110).
+Brain vs market over 1027 games: +0.05 (± 0.12). Picks right 52.2% (52.4% breaks even at -110).
 
-Confident picks: 47 of 84 won (56.0%); the market expected 50.0%, the brain 54.1%; return per bet at -110 +6.8%.
+Confident picks: 46 of 83 won (55.4%); the market expected 50.0%, the brain 54.2%; return per bet at -110 +5.8%.
 
 | Expert | Status | Games | vs market | ± | Last 8 weeks | Trust now | 8 weeks ago | Verdict |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Weather | live | 295 | +0.37 | 0.66 | +3.50 | 0.16 | 0.00 | maybe helps |
-| Everything model | live | 1027 | +0.19 | 0.18 | +1.07 | 0.50 | 0.34 | maybe helps |
-| Quarterbacks and coaches | live | 1027 | +0.10 | 0.17 | +0.12 | 0.51 | 0.47 | maybe helps |
+| Everything model | live | 1027 | +0.19 | 0.18 | +1.06 | 0.50 | 0.33 | maybe helps |
+| Weather | live | 295 | +0.17 | 0.54 | +2.58 | 0.19 | 0.15 | maybe helps |
+| Quarterbacks and coaches | live | 1027 | +0.10 | 0.17 | +0.12 | 0.52 | 0.47 | maybe helps |
 | Recent form | live | 1027 | +0.04 | 0.12 | +0.03 | 0.39 | 0.36 | maybe helps |
 | Head to head | live | 1027 | -0.03 | 0.08 | +0.03 | 0.00 | 0.00 | doesn't help yet |
 | Scoring trends | live | 1027 | -0.04 | 0.08 | -0.19 | 0.00 | 0.00 | doesn't help yet |
@@ -66,7 +66,7 @@ Confident picks: 47 of 84 won (56.0%); the market expected 50.0%, the brain 54.1
 | Venue and travel | live | 1027 | -0.10 | 0.17 | +0.58 | 0.00 | 0.00 | doesn't help yet |
 | Rest and schedule | live | 1027 | -0.10 | 0.15 | -0.51 | 0.00 | 0.00 | doesn't help yet |
 
-By season: 2023 +0.01, 2024 +0.00, 2025 -0.13, 2026 +0.40
+By season: 2023 +0.02, 2024 -0.01, 2025 -0.12, 2026 +0.45
 
 ## Proposed experts
 
