@@ -1,6 +1,6 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 2:40 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 3:38 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -15,7 +15,7 @@ Low confidence: within 3% of the market.
 | Beating the line | 0.00 | 31% | Covered the spread, last 8 games -0.44 → NO |
 | Head to head | 0.00 | 31% | Head-to-head covers, last 5 meetings -0.10 → NO; Head-to-head totals vs line, last 5 meetings -2.4 → NO |
 | Rest and schedule | 0.00 | 30% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 29% | Indoors (dome or closed roof) +1.0 → GB |
+| Venue and travel | 0.00 | 30% | Indoors (dome or closed roof) +1.0 → GB |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 27% | New starting QB (away minus home) -1.0 → GB; QB starts so far (home minus away) -1.6 → GB |
