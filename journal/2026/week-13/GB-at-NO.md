@@ -1,21 +1,21 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 8:06 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 9:04 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: NO 29%, Kalshi NO 28%.
-Brain: NO 28%, pick **GB**, and it likes GB more than the market does.
+Market: NO 30%, Kalshi NO 28%.
+Brain: NO 29%, pick **GB**, and it likes GB more than the market does. First call was 28%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NO wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 28% | Elo rating gap (with home edge) -0.83 → GB; Elo margin minus the spread +2.2 → GB |
-| Recent form | 0.61 | 28% | Win rate, last 5 games -0.20 → GB; Point margin, last 8 games -9.6 → GB |
-| Beating the line | 0.00 | 31% | Covered the spread, last 8 games -0.44 → NO |
-| Head to head | 0.00 | 30% | Head-to-head covers, last 5 meetings -0.10 → NO; Head-to-head totals vs line, last 5 meetings -2.4 → NO |
-| Rest and schedule | 0.00 | 30% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 29% | Indoors (dome or closed roof) +1.0 → GB |
+| Recent form | 0.61 | 29% | Win rate, last 5 games -0.20 → GB; Point margin, last 8 games -9.6 → GB |
+| Beating the line | 0.00 | 32% | Covered the spread, last 8 games -0.44 → NO |
+| Head to head | 0.00 | 31% | Head-to-head covers, last 5 meetings -0.10 → NO; Head-to-head totals vs line, last 5 meetings -2.4 → NO |
+| Rest and schedule | 0.00 | 31% | nothing stands out, stays near the market |
+| Venue and travel | 0.00 | 30% | Indoors (dome or closed roof) +1.0 → GB |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 27% | New starting QB (away minus home) -1.0 → GB; QB starts so far (home minus away) -1.6 → GB |
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.51 | 42% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.57 | 52% | Indoors (dome or closed roof) +1.0 → under |
+| Everything model | 0.53 | 52% | Indoors (dome or closed roof) +1.0 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

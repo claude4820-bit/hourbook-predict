@@ -1,11 +1,11 @@
 # JAX at CHI, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 8:06 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 9:04 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
 Market: CHI 59%, Kalshi CHI 60%.
-Brain: CHI 62%, pick **CHI**, and it likes CHI more than the market does.
+Brain: CHI 62%, pick **CHI**, and it likes CHI more than the market does. First call was 61%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance CHI wins | Why |
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 62% | Head-to-head margin, last 5 meetings +19 → CHI; Head-to-head covers, last 5 meetings +0.30 → JAX |
 | Rest and schedule | 0.00 | 59% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 59% | Natural grass +1.0 → JAX |
-| Weather | 0.00 | 60% | Rain during the game (mm) +1.2 → CHI; Real rain (over 1 mm) +1.0 → JAX |
+| Weather | 0.00 | 59% | Rain during the game (mm) +1.2 → CHI; Real rain (over 1 mm) +1.0 → JAX |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 59% | QB starts so far (home minus away) -0.72 → JAX |
 | Everything model | 0.53 | 62% | Win rate, last 5 games +0.20 → CHI; Point margin this season -6.2 → CHI |
@@ -58,10 +58,10 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Head to head | 0.00 | 52% | Head-to-head margin, last 5 meetings +19 → over; Head-to-head wins, last 5 meetings +0.30 → under |
 | Rest and schedule | 0.00 | 53% | Rest days (home minus away) +3.0 → over |
 | Venue and travel | 0.00 | 48% | Natural grass +1.0 → under |
-| Weather | 0.08 | 44% | Rain during the game (mm) +1.2 → under; Wind (mph) +13 → under |
+| Weather | 0.00 | 43% | Rain during the game (mm) +1.2 → under; Wind (mph) +13 → under |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.51 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.57 | 43% | Wind (mph) +13 → under |
+| Everything model | 0.53 | 42% | Wind (mph) +13 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
