@@ -1,27 +1,27 @@
 # BUF at NE, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 11:46 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Fri Dec 4, 12:44 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: NE 20%, Kalshi NE 20%.
+Market: NE 19%, Kalshi NE 20%.
 Brain: NE 17%, pick **BUF**, and it likes BUF more than the market does.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NE wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 18% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
+| Power ratings | 0.00 | 17% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
 | Recent form | 0.60 | 17% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
-| Beating the line | 0.00 | 20% | Beat the spread by, last 5 games -15 → BUF; Covered the spread, last 8 games -0.31 → NE |
+| Beating the line | 0.00 | 19% | Beat the spread by, last 5 games -15 → BUF; Covered the spread, last 8 games -0.31 → NE |
 | Head to head | 0.00 | 18% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head margin, last 5 meetings +1.2 → NE |
-| Rest and schedule | 0.00 | 19% | Division rivals +1.0 → BUF |
+| Rest and schedule | 0.00 | 18% | Division rivals +1.0 → BUF |
 | Venue and travel | 0.00 | 22% | nothing stands out, stays near the market |
-| Weather | 0.00 | 21% | Wind (mph) +6.2 → NE; Temperature at kickoff (F) +40 → NE |
+| Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 18% | QB starts so far (home minus away) -2.5 → BUF; New starting QB (away minus home) -1.0 → BUF |
-| Everything model | 0.51 | 18% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
+| Quarterbacks and coaches | 0.00 | 17% | QB starts so far (home minus away) -2.5 → BUF; New starting QB (away minus home) -1.0 → BUF |
+| Everything model | 0.51 | 17% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
 | Kalshi price | 0.00 | 20% | Kalshi has the home team at 20% |
-| Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
+| Line movement | 0.00 | 19% | Line moved from 20% to 19% for the home team |
 
 ## Against the spread
 
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 49% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head totals vs line, last 5 meetings +3.0 → BUF |
 | Rest and schedule | 0.00 | 49% | Late in the season (week 13+) +1.0 → NE; Rest days (home minus away) -3.0 → BUF |
 | Venue and travel | 0.00 | 52% | nothing stands out, stays near the market |
-| Weather | 0.00 | 51% | Wind (mph) +6.2 → NE |
+| Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 53% | New starting QB (away minus home) -1.0 → NE; New starting QBs in the game +1.0 → NE |
 | Everything model | 0.00 | 52% | Point margin this season -9.5 → NE |
@@ -58,10 +58,10 @@ Low confidence: within 3% of the line.
 | Head to head | 0.00 | 50% | Head-to-head covers, last 5 meetings +0.30 → over; Head-to-head wins, last 5 meetings +0.10 → under |
 | Rest and schedule | 0.00 | 47% | Rest days (home minus away) -3.0 → under; Division rivals +1.0 → under |
 | Venue and travel | 0.00 | 51% | nothing stands out, stays near the market |
-| Weather | 0.11 | 54% | Wind (mph) +6.2 → over; Temperature at kickoff (F) +40 → under |
+| Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 43% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 52% | Wind (mph) +6.2 → over |
+| Everything model | 0.54 | 52% | Wind (mph) +6.1 → over |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

@@ -1,6 +1,6 @@
 # DET at ATL, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 11:46 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 12:44 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 32% | Head-to-head covers, last 5 meetings -0.10 → ATL; Head-to-head totals vs line, last 5 meetings -6.8 → ATL |
 | Rest and schedule | 0.00 | 32% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 35% | nothing stands out, stays near the market |
-| Weather | 0.00 | 30% | Real rain (over 1 mm) +1.0 → DET; Rain during the game (mm) +0.92 → ATL |
+| Weather | 0.00 | 31% | Rain during the game (mm) +1.1 → ATL; Real rain (over 1 mm) +1.0 → DET |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 30% | QB starts so far (home minus away) -2.1 → DET; Coach's games with the team (home minus away) -2.1 → DET |
 | Everything model | 0.51 | 29% | Win rate, last 5 games -0.60 → DET; Point margin this season -12 → ATL |
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 51% | Head-to-head totals vs line, last 5 meetings -6.8 → ATL; Head-to-head covers, last 5 meetings -0.10 → ATL |
 | Rest and schedule | 0.00 | 50% | Late in the season (week 13+) +1.0 → ATL; Rest days (home minus away) -3.0 → DET |
 | Venue and travel | 0.00 | 52% | nothing stands out, stays near the market |
-| Weather | 0.00 | 45% | Real rain (over 1 mm) +1.0 → DET; Rain during the game (mm) +0.92 → ATL |
+| Weather | 0.00 | 45% | Real rain (over 1 mm) +1.0 → DET; Rain during the game (mm) +1.1 → ATL |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 49% | Coach's games with the team (home minus away) -2.1 → DET; QB starts so far (home minus away) -2.1 → DET |
 | Everything model | 0.00 | 52% | Point margin this season -12 → ATL |
@@ -58,7 +58,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Head to head | 0.00 | 51% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head totals vs line, last 5 meetings -6.8 → over |
 | Rest and schedule | 0.00 | 49% | Rest days (home minus away) -3.0 → under; Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 51% | nothing stands out, stays near the market |
-| Weather | 0.11 | 46% | Rain during the game (mm) +0.92 → under; Real rain (over 1 mm) +1.0 → over |
+| Weather | 0.11 | 46% | Rain during the game (mm) +1.1 → under; Real rain (over 1 mm) +1.0 → over |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 50% | Coach's games with the team (home minus away) -2.1 → under |
 | Everything model | 0.54 | 44% | Wind (mph) +12 → under |
