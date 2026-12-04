@@ -1,6 +1,6 @@
 # BUF at NE, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Fri Dec 4, 2:19 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Fri Dec 4, 3:17 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,15 +10,15 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NE wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 17% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
+| Power ratings | 0.00 | 18% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
 | Recent form | 0.60 | 17% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
 | Beating the line | 0.00 | 19% | Beat the spread by, last 5 games -15 → BUF; Covered the spread, last 8 games -0.31 → NE |
 | Head to head | 0.00 | 18% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head margin, last 5 meetings +1.2 → NE |
-| Rest and schedule | 0.00 | 18% | Division rivals +1.0 → BUF |
+| Rest and schedule | 0.00 | 19% | Division rivals +1.0 → BUF |
 | Venue and travel | 0.00 | 22% | nothing stands out, stays near the market |
-| Weather | 0.00 | 20% | Wind (mph) +5.8 → NE; Temperature at kickoff (F) +40 → NE |
+| Weather | 0.00 | 21% | Wind (mph) +5.8 → NE; Temperature at kickoff (F) +40 → NE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 17% | QB starts so far (home minus away) -2.5 → BUF; New starting QB (away minus home) -1.0 → BUF |
+| Quarterbacks and coaches | 0.00 | 18% | QB starts so far (home minus away) -2.5 → BUF; New starting QB (away minus home) -1.0 → BUF |
 | Everything model | 0.51 | 17% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
 | Kalshi price | 0.00 | 20% | Kalshi has the home team at 20% |
 | Line movement | 0.00 | 19% | Line moved from 20% to 19% for the home team |

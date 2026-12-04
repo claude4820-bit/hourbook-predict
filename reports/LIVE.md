@@ -1,6 +1,6 @@
 # Live record
 
-Built 2026-12-04T19:19:11Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
+Built 2026-12-04T20:17:28Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
 
 ## Calls waiting for a result
 
@@ -8,8 +8,8 @@ The latest call for each game, saved before kickoff and frozen at kickoff. Bold 
 
 | Game | Kickoff | Who wins | Spread | Over/under | First call |
 |---|---|---|---|---|---|
-| CIN at CLE | Sun Dec 6, 1:00 PM | CIN (76%) | CLE +7 (50%) | **under 42.5 (59%)** | Thu Dec 3, 4:18 AM |
-| DET at ATL | Sun Dec 6, 1:00 PM | DET (75%) | DET -6.5 (51%) | **under 53.5 (55%)** | Thu Dec 3, 4:18 AM |
+| CIN at CLE | Sun Dec 6, 1:00 PM | CIN (76%) | CLE +7 (50%) | **under 41.5 (59%)** | Thu Dec 3, 4:18 AM |
+| DET at ATL | Sun Dec 6, 1:00 PM | DET (76%) | DET -6.5 (51%) | **under 53.5 (55%)** | Thu Dec 3, 4:18 AM |
 | GB at NO | Sun Dec 6, 1:00 PM | GB (71%) | NO +5.5 (51%) | over 43.5 (51%) | Thu Dec 3, 4:18 AM |
 | JAX at CHI | Sun Dec 6, 1:00 PM | CHI (63%) | JAX +3 (52%) | **under 44.5 (53%)** | Thu Dec 3, 4:18 AM |
 | LAC at TB | Sun Dec 6, 1:00 PM | TB (72%) | TB -6 (51%) | under 41.5 (52%) | Thu Dec 3, 4:18 AM |

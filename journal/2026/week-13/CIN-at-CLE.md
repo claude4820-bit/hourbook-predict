@@ -1,6 +1,6 @@
 # CIN at CLE, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 2:19 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 3:17 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -12,11 +12,11 @@ Low confidence: within 3% of the market.
 |---|---:|---:|---|
 | Power ratings | 0.00 | 23% | Elo rating gap (with home edge) -1.1 → CIN; Elo margin minus the spread +2.7 → CIN |
 | Recent form | 0.60 | 24% | Point margin this season -12 → CLE; Win rate, last 5 games -0.40 → CIN |
-| Beating the line | 0.00 | 25% | Beat the spread by, last 5 games -6.0 → CIN |
-| Head to head | 0.00 | 25% | Head-to-head margin, last 5 meetings -8.2 → CIN; Head-to-head totals vs line, last 5 meetings -7.9 → CLE |
+| Beating the line | 0.00 | 24% | Beat the spread by, last 5 games -6.0 → CIN |
+| Head to head | 0.00 | 24% | Head-to-head margin, last 5 meetings -8.2 → CIN; Head-to-head totals vs line, last 5 meetings -7.9 → CLE |
 | Rest and schedule | 0.00 | 24% | Division rivals +1.0 → CIN |
 | Venue and travel | 0.00 | 25% | Natural grass +1.0 → CIN |
-| Weather | 0.00 | 24% | Wind (mph) +26 → CIN; Rain during the game (mm) +1.6 → CLE |
+| Weather | 0.00 | 23% | Wind (mph) +26 → CIN; Rain during the game (mm) +1.6 → CLE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 22% | QB starts so far (home minus away) -2.4 → CIN; New starting QB (away minus home) -1.0 → CIN |
 | Everything model | 0.51 | 24% | Win rate, last 5 games -0.40 → CIN; Point margin this season -12 → CLE |
@@ -44,8 +44,8 @@ Low confidence: within 3% of the market.
 
 ## Over or under
 
-Line: 42.5 points, a coin flip by design.
-Weather and injuries model: over 41%, pick **under 42.5**. First call was 48%.
+Line: 41.5 points, a coin flip by design.
+Weather and injuries model: over 41%, pick **under 41.5**. First call was 48%.
 Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
@@ -54,7 +54,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather, injuries and starting QB (trial) | 0.00 | 37% | Starting QBs: CIN: Joe Burrow expected to start; CLE: the depth chart has Shedeur Sanders first; Deshaun Watson started last game → under |
 | Brain (the old way, for the record) | 0.00 | 36% | the blend of the experts below |
 | Recent form | 0.37 | 48% | Point margin, last 8 games -12 → under; Point margin this season -12 → over |
-| Scoring trends | 0.00 | 50% | nothing stands out, stays near the market |
+| Scoring trends | 0.00 | 50% | Both teams' recent game totals minus this line +5.0 → under |
 | Head to head | 0.00 | 51% | Head-to-head wins, last 5 meetings -0.30 → over; Head-to-head margin, last 5 meetings -8.2 → under |
 | Rest and schedule | 0.00 | 49% | Division rivals +1.0 → under; Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 47% | Natural grass +1.0 → under |
