@@ -12,7 +12,9 @@
    "h2h_margin"
   ],
   "totals": [
-   "wind"
+   "wind",
+   "windy",
+   "dome"
   ],
   "props": [
    "side_wind",
