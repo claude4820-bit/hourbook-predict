@@ -1,6 +1,6 @@
 # WAS at TEN, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:32 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:48 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Confident: the brain is at least 3% away from the market and Recent form, Everyt
 | Head to head | 0.00 | 36% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
 | Rest and schedule | 0.00 | 36% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 35% | Natural grass +1.0 → WAS |
-| Weather | 0.00 | 40% | Rain during the game (mm) +2.5 → TEN; Wind (mph) +17 → WAS |
+| Weather | 0.00 | 39% | Rain during the game (mm) +2.5 → TEN; Wind (mph) +17 → WAS |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 35% | Coach's games with the team (home minus away) -1.4 → WAS |
 | Everything model | 0.53 | 31% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |

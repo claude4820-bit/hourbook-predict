@@ -1,6 +1,6 @@
 # BUF at NE, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:32 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:48 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 

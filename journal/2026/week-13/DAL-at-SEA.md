@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:32 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:48 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
