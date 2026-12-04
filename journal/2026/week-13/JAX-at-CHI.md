@@ -1,25 +1,25 @@
 # JAX at CHI, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 10:26 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 11:24 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: CHI 60%, Kalshi CHI 60%.
-Brain: CHI 62%, pick **CHI**, and it likes CHI more than the market does. First call was 61%.
+Market: CHI 59%, Kalshi CHI 60%.
+Brain: CHI 62%, pick **CHI**, and it likes CHI more than the market does.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance CHI wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 60% | Elo rating gap (with home edge) +0.82 → CHI |
+| Power ratings | 0.00 | 59% | Elo rating gap (with home edge) +0.82 → CHI |
 | Recent form | 0.60 | 61% | Point margin this season -6.2 → CHI; Win rate, last 5 games +0.20 → CHI |
 | Beating the line | 0.00 | 59% | Beat the spread by, last 5 games -4.0 → JAX |
 | Head to head | 0.00 | 62% | Head-to-head margin, last 5 meetings +19 → CHI; Head-to-head covers, last 5 meetings +0.30 → JAX |
-| Rest and schedule | 0.00 | 60% | nothing stands out, stays near the market |
+| Rest and schedule | 0.00 | 59% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 59% | Natural grass +1.0 → JAX |
 | Weather | 0.00 | 60% | Rain during the game (mm) +1.1 → CHI; Real rain (over 1 mm) +1.0 → JAX |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 59% | QB starts so far (home minus away) -0.72 → JAX |
-| Everything model | 0.51 | 63% | Win rate, last 5 games +0.20 → CHI; Point margin this season -6.2 → CHI |
+| Everything model | 0.51 | 62% | Win rate, last 5 games +0.20 → CHI; Point margin this season -6.2 → CHI |
 | Kalshi price | 0.00 | 60% | Kalshi has the home team at 60% |
 | Line movement | 0.00 | 60% | Line moved from 59% to 59% for the home team |
 
