@@ -1,6 +1,6 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Fri Dec 4, 7:31 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Fri Dec 4, 8:29 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -13,7 +13,7 @@ Low confidence: within 3% of the market.
 | Power ratings | 0.00 | 74% | Elo rating gap (with home edge) +1.7 → MIN |
 | Recent form | 0.60 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
 | Beating the line | 0.00 | 73% | Covered the spread, last 8 games -0.12 → MIN; Beat the spread by, last 5 games -4.9 → CAR |
-| Head to head | 0.00 | 74% | Head-to-head margin, last 5 meetings +4.0 → MIN; Head-to-head covers, last 5 meetings +0.10 → CAR |
+| Head to head | 0.00 | 73% | Head-to-head margin, last 5 meetings +4.0 → MIN; Head-to-head covers, last 5 meetings +0.10 → CAR |
 | Rest and schedule | 0.00 | 73% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 72% | Indoors (dome or closed roof) +1.0 → CAR |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |

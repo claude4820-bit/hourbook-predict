@@ -1,6 +1,6 @@
 # DET at ATL, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 7:31 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 8:29 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,10 +10,10 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance ATL wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 30% | Elo rating gap (with home edge) -1.5 → DET |
+| Power ratings | 0.00 | 30% | Elo rating gap (with home edge) -1.5 → DET; Elo margin minus the spread -1.5 → ATL |
 | Recent form | 0.60 | 29% | Win rate, last 5 games -0.60 → DET; Point margin this season -12 → ATL |
 | Beating the line | 0.00 | 32% | Covered the spread, last 8 games -0.38 → ATL; Beat the spread by, last 5 games -15 → DET |
-| Head to head | 0.00 | 32% | Head-to-head covers, last 5 meetings -0.10 → ATL; Head-to-head totals vs line, last 5 meetings -6.8 → ATL |
+| Head to head | 0.00 | 33% | Head-to-head covers, last 5 meetings -0.10 → ATL; Head-to-head totals vs line, last 5 meetings -6.8 → ATL |
 | Rest and schedule | 0.00 | 32% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 35% | nothing stands out, stays near the market |
 | Weather | 0.00 | 30% | Real rain (over 1 mm) +1.0 → DET; Rain during the game (mm) +0.92 → ATL |
@@ -25,13 +25,13 @@ Low confidence: within 3% of the market.
 
 ## Against the spread
 
-Line: ATL +5.5, a coin flip by design.
-Brain: ATL covers 49%, pick **DET -5.5**.
+Line: ATL +4.5, a coin flip by design.
+Brain: ATL covers 49%, pick **DET -4.5**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance ATL covers | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 50% | Elo rating gap (with home edge) -1.5 → ATL |
+| Power ratings | 0.00 | 50% | Elo rating gap (with home edge) -1.5 → ATL; Elo margin minus the spread -1.5 → DET |
 | Recent form | 0.74 | 48% | Points scored, last 5 games -13 → DET; Point margin this season -12 → ATL |
 | Beating the line | 0.00 | 52% | Covered the spread, last 8 games -0.38 → ATL; Beat the spread by, last 5 games -15 → DET |
 | Head to head | 0.00 | 51% | Head-to-head totals vs line, last 5 meetings -6.8 → ATL; Head-to-head covers, last 5 meetings -0.10 → ATL |

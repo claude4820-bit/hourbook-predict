@@ -1,6 +1,6 @@
 # CIN at CLE, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 7:31 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 8:29 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,11 +11,11 @@ Low confidence: within 3% of the market.
 | Expert | Trust | Chance CLE wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 24% | Elo rating gap (with home edge) -1.1 → CIN; Elo margin minus the spread +2.7 → CIN |
-| Recent form | 0.60 | 25% | Point margin this season -12 → CLE; Win rate, last 5 games -0.40 → CIN |
+| Recent form | 0.60 | 24% | Point margin this season -12 → CLE; Win rate, last 5 games -0.40 → CIN |
 | Beating the line | 0.00 | 25% | Beat the spread by, last 5 games -6.0 → CIN |
 | Head to head | 0.00 | 25% | Head-to-head margin, last 5 meetings -8.2 → CIN; Head-to-head totals vs line, last 5 meetings -7.9 → CLE |
 | Rest and schedule | 0.00 | 25% | Division rivals +1.0 → CIN |
-| Venue and travel | 0.00 | 26% | Natural grass +1.0 → CIN |
+| Venue and travel | 0.00 | 25% | Natural grass +1.0 → CIN |
 | Weather | 0.00 | 26% | Rain during the game (mm) +2.3 → CLE; Wind (mph) +25 → CIN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 22% | QB starts so far (home minus away) -2.4 → CIN; New starting QB (away minus home) -1.0 → CIN |
