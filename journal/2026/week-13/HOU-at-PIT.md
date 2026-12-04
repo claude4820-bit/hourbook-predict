@@ -1,6 +1,6 @@
 # HOU at PIT, 2026 week 13
 
-Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Fri Dec 4, 8:56 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Fri Dec 4, 9:28 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,12 +10,12 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance PIT wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 45% | Elo margin minus the spread +4.8 → HOU; Elo rating gap (with home edge) +0.83 → PIT |
+| Power ratings | 0.00 | 44% | Elo margin minus the spread +5.8 → HOU; Elo rating gap (with home edge) +0.83 → PIT |
 | Recent form | 0.60 | 45% | Points allowed, last 5 games -4.8 → PIT; Point margin, last 8 games -2.4 → HOU |
 | Beating the line | 0.00 | 45% | Covered the spread, last 8 games +0.12 → HOU; Beat the spread by, last 5 games +5.0 → PIT |
-| Head to head | 0.00 | 45% | Head-to-head covers, last 5 meetings +0.10 → HOU; Head-to-head margin, last 5 meetings -1.2 → HOU |
+| Head to head | 0.00 | 44% | Head-to-head covers, last 5 meetings +0.10 → HOU; Head-to-head margin, last 5 meetings -1.2 → HOU |
 | Rest and schedule | 0.00 | 48% | Night game +1.0 → PIT |
-| Venue and travel | 0.00 | 45% | Natural grass +1.0 → HOU |
+| Venue and travel | 0.00 | 44% | Natural grass +1.0 → HOU |
 | Weather | 0.00 | 49% | Rain during the game (mm) +2.0 → PIT; Windy (15 mph or more) +1.0 → PIT |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 44% | Coach's games with the team (home minus away) -1.7 → HOU; QB starts so far (home minus away) -0.81 → HOU |
@@ -25,13 +25,13 @@ Low confidence: within 3% of the market.
 
 ## Against the spread
 
-Line: PIT +1.5, a coin flip by design.
-Brain: PIT covers 50%, pick **HOU -1.5**.
+Line: PIT +2.5, a coin flip by design.
+Brain: PIT covers 50%, pick **HOU -2.5**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance PIT covers | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 51% | Elo margin minus the spread +4.8 → PIT |
+| Power ratings | 0.00 | 51% | Elo margin minus the spread +5.8 → PIT |
 | Recent form | 0.74 | 50% | Points scored, last 5 games -7.4 → HOU; Points allowed, last 5 games -4.8 → PIT |
 | Beating the line | 0.00 | 49% | Covered the spread, last 8 games +0.12 → HOU; Beat the spread by, last 5 games +5.0 → PIT |
 | Head to head | 0.00 | 50% | Head-to-head covers, last 5 meetings +0.10 → HOU |
