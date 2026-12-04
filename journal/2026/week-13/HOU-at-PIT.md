@@ -1,6 +1,6 @@
 # HOU at PIT, 2026 week 13
 
-Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Fri Dec 4, 11:24 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Fri Dec 4, 12:23 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 44% | Head-to-head covers, last 5 meetings +0.10 → HOU; Head-to-head margin, last 5 meetings -1.2 → HOU |
 | Rest and schedule | 0.00 | 48% | Night game +1.0 → PIT |
 | Venue and travel | 0.00 | 44% | Natural grass +1.0 → HOU |
-| Weather | 0.00 | 49% | Rain during the game (mm) +2.0 → PIT; Windy (15 mph or more) +1.0 → PIT |
+| Weather | 0.00 | 48% | Rain during the game (mm) +2.0 → PIT; Windy (15 mph or more) +1.0 → PIT |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 44% | Coach's games with the team (home minus away) -1.7 → HOU; QB starts so far (home minus away) -0.81 → HOU |
 | Everything model | 0.51 | 45% | nothing stands out, stays near the market |
