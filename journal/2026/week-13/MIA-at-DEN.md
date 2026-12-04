@@ -1,10 +1,10 @@
 # MIA at DEN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Fri Dec 4, 8:29 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Fri Dec 4, 8:56 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: DEN 89%, Kalshi DEN 92%.
+Market: DEN 90%, Kalshi DEN 92%.
 Brain: DEN 91%, pick **DEN**, and it likes DEN more than the market does.
 Low confidence: within 3% of the market.
 
