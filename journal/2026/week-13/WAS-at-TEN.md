@@ -1,6 +1,6 @@
 # WAS at TEN, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 1:21 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 2:19 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -18,10 +18,10 @@ Confident: the brain is at least 3% away from the market and Recent form, Everyt
 | Venue and travel | 0.00 | 35% | Natural grass +1.0 → WAS |
 | Weather | 0.00 | 39% | Rain during the game (mm) +2.0 → TEN; Wind (mph) +16 → WAS |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 36% | Coach's games with the team (home minus away) -1.4 → WAS |
+| Quarterbacks and coaches | 0.00 | 35% | Coach's games with the team (home minus away) -1.4 → WAS |
 | Everything model | 0.51 | 31% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
 | Kalshi price | 0.00 | 34% | Kalshi has the home team at 34% |
-| Line movement | 0.00 | 38% | Line moved from 34% to 36% for the home team |
+| Line movement | 0.00 | 37% | Line moved from 34% to 36% for the home team |
 
 ## Against the spread
 
