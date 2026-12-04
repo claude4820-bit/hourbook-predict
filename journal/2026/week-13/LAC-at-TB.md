@@ -1,6 +1,6 @@
 # LAC at TB, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 5:35 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 6:33 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.54 | 45% | Wind (mph) +11 → under |
+| Everything model | 0.54 | 46% | Wind (mph) +11 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

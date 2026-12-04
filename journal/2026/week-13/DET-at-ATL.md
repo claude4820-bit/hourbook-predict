@@ -1,10 +1,10 @@
 # DET at ATL, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 5:35 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 6:33 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: ATL 31%, Kalshi ATL 30%.
+Market: ATL 32%, Kalshi ATL 30%.
 Brain: ATL 29%, pick **DET**, and it likes DET more than the market does.
 Low confidence: within 3% of the market.
 
@@ -45,12 +45,12 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 54.5 points, a coin flip by design.
-Weather and injuries model: over 46%, pick **under 54.5**.
+Weather and injuries model: over 45%, pick **under 54.5**.
 Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 46% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Scoring ratings expect 52 recently and 53 over the longer run, against a line of 54.5 → under |
+| Weather and injuries model (makes the call) | 1.00 | 45% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Weather 72 F, wind 12 mph → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 46% | Starting QBs: DET: Jared Goff expected to start; ATL: Michael Penix Jr. expected to start |
 | Brain (the old way, for the record) | 0.00 | 45% | the blend of the experts below |
 | Recent form | 0.37 | 48% | Point margin, last 8 games -15 → under; Point margin this season -12 → over |
@@ -58,10 +58,10 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Head to head | 0.00 | 51% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head totals vs line, last 5 meetings -6.8 → over |
 | Rest and schedule | 0.00 | 49% | Rest days (home minus away) -3.0 → under; Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 51% | nothing stands out, stays near the market |
-| Weather | 0.11 | 46% | Rain during the game (mm) +1.1 → under; Real rain (over 1 mm) +1.0 → over |
+| Weather | 0.11 | 45% | Rain during the game (mm) +1.1 → under; Real rain (over 1 mm) +1.0 → over |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 50% | Coach's games with the team (home minus away) -2.1 → under |
-| Everything model | 0.54 | 44% | Wind (mph) +12 → under |
+| Everything model | 0.54 | 43% | Wind (mph) +12 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
