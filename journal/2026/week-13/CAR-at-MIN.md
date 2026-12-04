@@ -1,6 +1,6 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Fri Dec 4, 12:23 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Fri Dec 4, 1:21 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) +1.2 → MIN |
 | Everything model | 0.51 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
 | Kalshi price | 0.00 | 74% | Kalshi has the home team at 74% |
-| Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
+| Line movement | 0.00 | 72% | Line moved from 73% to 73% for the home team |
 
 ## Against the spread
 
