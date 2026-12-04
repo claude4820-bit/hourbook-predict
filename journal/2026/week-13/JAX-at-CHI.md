@@ -1,6 +1,6 @@
 # JAX at CHI, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 9:04 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:01 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 51% | Head-to-head margin, last 5 meetings +19 → CHI; Head-to-head covers, last 5 meetings +0.30 → JAX |
 | Rest and schedule | 0.00 | 52% | Late in the season (week 13+) +1.0 → CHI; Rest days (home minus away) +3.0 → CHI |
 | Venue and travel | 0.00 | 49% | Natural grass +1.0 → JAX |
-| Weather | 0.00 | 46% | Real rain (over 1 mm) +1.0 → JAX; Rain during the game (mm) +1.2 → CHI |
+| Weather | 0.00 | 45% | Real rain (over 1 mm) +1.0 → JAX; Rain during the game (mm) +1.2 → CHI |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 50% | nothing stands out, stays near the market |
 | Everything model | 0.00 | 53% | Head-to-head margin, last 5 meetings +19 → CHI; Point margin this season -6.2 → CHI |
@@ -58,10 +58,10 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Head to head | 0.00 | 52% | Head-to-head margin, last 5 meetings +19 → over; Head-to-head wins, last 5 meetings +0.30 → under |
 | Rest and schedule | 0.00 | 53% | Rest days (home minus away) +3.0 → over |
 | Venue and travel | 0.00 | 48% | Natural grass +1.0 → under |
-| Weather | 0.00 | 43% | Rain during the game (mm) +1.2 → under; Wind (mph) +13 → under |
+| Weather | 0.11 | 43% | Rain during the game (mm) +1.2 → under; Wind (mph) +13 → under |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.51 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.53 | 42% | Wind (mph) +13 → under |
+| Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
+| Everything model | 0.54 | 42% | Wind (mph) +13 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

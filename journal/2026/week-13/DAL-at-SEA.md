@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 9:04 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:01 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -60,8 +60,8 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Venue and travel | 0.00 | 54% | Time zones traveled (away minus home) +2.0 → over |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.51 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.53 | 55% | Wind (mph) +4.5 → over |
+| Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
+| Everything model | 0.54 | 55% | Wind (mph) +4.5 → over |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

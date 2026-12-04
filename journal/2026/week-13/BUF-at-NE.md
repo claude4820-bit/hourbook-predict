@@ -1,6 +1,6 @@
 # BUF at NE, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 9:04 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:01 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 18% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head margin, last 5 meetings +1.2 → NE |
 | Rest and schedule | 0.00 | 19% | Division rivals +1.0 → BUF |
 | Venue and travel | 0.00 | 22% | nothing stands out, stays near the market |
-| Weather | 0.00 | 22% | Wind (mph) +6.2 → NE; Temperature at kickoff (F) +40 → NE |
+| Weather | 0.00 | 21% | Wind (mph) +6.2 → NE; Temperature at kickoff (F) +40 → NE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 18% | QB starts so far (home minus away) -2.5 → BUF; New starting QB (away minus home) -1.0 → BUF |
 | Everything model | 0.53 | 17% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 49% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head totals vs line, last 5 meetings +3.0 → BUF |
 | Rest and schedule | 0.00 | 49% | Late in the season (week 13+) +1.0 → NE; Rest days (home minus away) -3.0 → BUF |
 | Venue and travel | 0.00 | 52% | nothing stands out, stays near the market |
-| Weather | 0.00 | 53% | Wind (mph) +6.2 → NE |
+| Weather | 0.00 | 51% | Wind (mph) +6.2 → NE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 53% | New starting QB (away minus home) -1.0 → NE; New starting QBs in the game +1.0 → NE |
 | Everything model | 0.00 | 52% | Point margin this season -9.5 → NE |
@@ -58,10 +58,10 @@ Low confidence: within 3% of the line.
 | Head to head | 0.00 | 50% | Head-to-head covers, last 5 meetings +0.30 → over; Head-to-head wins, last 5 meetings +0.10 → under |
 | Rest and schedule | 0.00 | 47% | Rest days (home minus away) -3.0 → under; Division rivals +1.0 → under |
 | Venue and travel | 0.00 | 51% | nothing stands out, stays near the market |
-| Weather | 0.00 | 54% | Wind (mph) +6.2 → over; Temperature at kickoff (F) +40 → under |
+| Weather | 0.11 | 54% | Wind (mph) +6.2 → over; Temperature at kickoff (F) +40 → under |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.51 | 43% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.53 | 52% | Wind (mph) +6.2 → over |
+| Quarterbacks and coaches | 0.50 | 43% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
+| Everything model | 0.54 | 52% | Wind (mph) +6.2 → over |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

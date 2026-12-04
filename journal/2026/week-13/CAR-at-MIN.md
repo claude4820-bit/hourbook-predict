@@ -1,6 +1,6 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 9:04 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:01 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -60,8 +60,8 @@ Low confidence: within 3% of the line.
 | Venue and travel | 0.00 | 53% | Indoors (dome or closed roof) +1.0 → over |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.51 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.53 | 52% | Indoors (dome or closed roof) +1.0 → under |
+| Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
+| Everything model | 0.54 | 52% | Indoors (dome or closed roof) +1.0 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
