@@ -1,6 +1,6 @@
 # MIA at DEN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:01 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:32 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -14,7 +14,7 @@ Low confidence: within 3% of the market.
 | Recent form | 0.61 | 91% | Win rate, last 5 games +0.80 → DEN; Point margin this season +9.8 → MIA |
 | Beating the line | 0.00 | 89% | Covered the spread, last 8 games +0.19 → MIA |
 | Head to head | 0.00 | 88% | Head-to-head margin, last 5 meetings -13 → MIA; Head-to-head totals vs line, last 5 meetings +10 → MIA |
-| Rest and schedule | 0.00 | 90% | nothing stands out, stays near the market |
+| Rest and schedule | 0.00 | 89% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 91% | Visiting Denver or Mexico City +1.0 → DEN; Natural grass +1.0 → MIA |
 | Weather | 0.00 | 89% | Temperature at kickoff (F) +39 → DEN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |

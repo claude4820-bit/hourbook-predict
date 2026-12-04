@@ -1,6 +1,6 @@
 # PHI at ARI, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:01 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Thu Dec 3, 10:32 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,7 +10,7 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance ARI wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 33% | Elo rating gap (with home edge) -0.22 → PHI; Elo margin minus the spread +3.6 → PHI |
+| Power ratings | 0.00 | 34% | Elo rating gap (with home edge) -0.22 → PHI; Elo margin minus the spread +3.6 → PHI |
 | Recent form | 0.61 | 34% | Point margin this season -5.6 → ARI; Win rate, last 5 games -0.20 → PHI |
 | Beating the line | 0.00 | 35% | Covered the spread, last 8 games -0.12 → ARI; Beat the spread by, last 5 games -3.3 → PHI |
 | Head to head | 0.00 | 33% | Head-to-head covers, last 5 meetings +0.30 → PHI; Head-to-head totals vs line, last 5 meetings +3.7 → PHI |
