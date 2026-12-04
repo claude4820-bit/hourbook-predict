@@ -1,6 +1,6 @@
 # CIN at CLE, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 6:33 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 7:31 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 25% | Head-to-head margin, last 5 meetings -8.2 → CIN; Head-to-head totals vs line, last 5 meetings -7.9 → CLE |
 | Rest and schedule | 0.00 | 25% | Division rivals +1.0 → CIN |
 | Venue and travel | 0.00 | 26% | Natural grass +1.0 → CIN |
-| Weather | 0.00 | 26% | Rain during the game (mm) +2.4 → CLE; Wind (mph) +25 → CIN |
+| Weather | 0.00 | 26% | Rain during the game (mm) +2.3 → CLE; Wind (mph) +25 → CIN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 22% | QB starts so far (home minus away) -2.4 → CIN; New starting QB (away minus home) -1.0 → CIN |
 | Everything model | 0.51 | 25% | Win rate, last 5 games -0.40 → CIN; Point margin this season -12 → CLE |
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 50% | Head-to-head totals vs line, last 5 meetings -7.9 → CLE; Head-to-head margin, last 5 meetings -8.2 → CIN |
 | Rest and schedule | 0.00 | 50% | Late in the season (week 13+) +1.0 → CLE; Division rivals +1.0 → CIN |
 | Venue and travel | 0.00 | 50% | Natural grass +1.0 → CIN |
-| Weather | 0.00 | 48% | Rain during the game (mm) +2.4 → CLE; Wind (mph) +25 → CIN |
+| Weather | 0.00 | 48% | Wind (mph) +25 → CIN; Rain during the game (mm) +2.3 → CLE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 51% | New starting QB (away minus home) -1.0 → CLE; Coach's games with the team (home minus away) -2.4 → CIN |
 | Everything model | 0.00 | 51% | Point margin this season -12 → CLE; Head-to-head margin, last 5 meetings -8.2 → CIN |
