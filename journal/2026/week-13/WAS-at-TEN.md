@@ -1,6 +1,6 @@
 # WAS at TEN, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 5:00 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 5:27 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,7 +11,7 @@ Confident: the brain is at least 3% away from the market and Recent form, Everyt
 | Expert | Trust | Chance TEN wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 34% | Elo rating gap (with home edge) -1.4 → WAS; Elo margin minus the spread -2.2 → TEN |
-| Recent form | 0.60 | 31% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
+| Recent form | 0.60 | 30% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
 | Beating the line | 0.00 | 36% | Covered the spread, last 8 games -0.25 → TEN; Beat the spread by, last 5 games -8.7 → WAS |
 | Head to head | 0.00 | 36% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
 | Rest and schedule | 0.00 | 36% | nothing stands out, stays near the market |
@@ -21,7 +21,7 @@ Confident: the brain is at least 3% away from the market and Recent form, Everyt
 | Quarterbacks and coaches | 0.00 | 36% | Coach's games with the team (home minus away) -1.4 → WAS |
 | Everything model | 0.51 | 31% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
 | Kalshi price | 0.00 | 34% | Kalshi has the home team at 34% |
-| Line movement | 0.00 | 38% | Line moved from 34% to 36% for the home team |
+| Line movement | 0.00 | 37% | Line moved from 34% to 36% for the home team |
 
 ## Against the spread
 
