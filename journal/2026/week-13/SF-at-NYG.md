@@ -1,10 +1,10 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 5:27 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 6:25 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: NYG 26%, Kalshi NYG 26%.
+Market: NYG 25%, Kalshi NYG 26%.
 Brain: NYG 27%, pick **SF**, and it likes NYG more than the market does. First call was 30%.
 Low confidence: within 3% of the market.
 

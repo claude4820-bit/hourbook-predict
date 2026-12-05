@@ -1,6 +1,6 @@
 # JAX at CHI, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 5:27 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 6:25 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -15,7 +15,7 @@ Low confidence: within 3% of the market.
 | Beating the line | 0.00 | 60% | Beat the spread by, last 5 games -4.0 → JAX |
 | Head to head | 0.00 | 63% | Head-to-head margin, last 5 meetings +19 → CHI; Head-to-head covers, last 5 meetings +0.30 → JAX |
 | Rest and schedule | 0.00 | 60% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 60% | Natural grass +1.0 → JAX |
+| Venue and travel | 0.00 | 59% | Natural grass +1.0 → JAX |
 | Weather | 0.00 | 65% | Rain during the game (mm) +2.3 → CHI; Wind (mph) +16 → JAX |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 60% | QB starts so far (home minus away) -0.72 → JAX |
