@@ -1,6 +1,6 @@
 # LAC at TB, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 2:32 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 3:30 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -45,14 +45,14 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 41.5 points, a coin flip by design.
-Weather and injuries model: over 52%, pick **over 41.5**. First call was 48%.
+Weather and injuries model: over 51%, pick **over 41.5**. First call was 48%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 52% | Injuries: about 1.5 full-time players out on offense (a starting QB counts 3) and 1.8 on defense → over; Scoring ratings expect 42 recently and 43 over the longer run, against a line of 41.5 → over |
-| Weather, injuries and starting QB (trial) | 0.00 | 53% | Starting QBs: LAC: the depth chart has Justin Herbert first; DJ Uiagalelei started last game; TB: Baker Mayfield expected to start → over |
-| Brain (the old way, for the record) | 0.00 | 53% | the blend of the experts below |
+| Weather and injuries model (makes the call) | 1.00 | 51% | Injuries: about 1.5 full-time players out on offense (a starting QB counts 3) and 1.8 on defense → over; Scoring ratings expect 42 recently and 43 over the longer run, against a line of 41.5 → over |
+| Weather, injuries and starting QB (trial) | 0.00 | 52% | Starting QBs: LAC: the depth chart has Justin Herbert first; DJ Uiagalelei started last game; TB: Baker Mayfield expected to start → over |
+| Brain (the old way, for the record) | 0.00 | 51% | the blend of the experts below |
 | Recent form | 0.37 | 51% | Point margin, last 8 games +13 → over; Point margin this season +11 → under |
 | Scoring trends | 0.00 | 49% | Both teams' points allowed, last 5 +10 → under; Both teams' recent totals vs their lines +3.8 → under |
 | Head to head | 0.00 | 48% | Head-to-head wins, last 5 meetings +0.30 → under; Head-to-head margin, last 5 meetings +6.0 → over |
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 53% | New starting QB (away minus home) +1.0 → over; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 52% | Wind (mph) +6.2 → over |
+| Everything model | 0.54 | 48% | Wind (mph) +9.3 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
