@@ -1,6 +1,6 @@
 # HOU at PIT, 2026 week 13
 
-Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Sat Dec 5, 3:30 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Sat Dec 5, 4:29 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
