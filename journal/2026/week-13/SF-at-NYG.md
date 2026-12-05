@@ -1,6 +1,6 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 1:56 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 2:55 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -50,8 +50,8 @@ Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 47% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Weather 44 F, wind 8 mph → under |
-| Weather, injuries and starting QB (trial) | 0.00 | 47% | Starting QBs: SF: the depth chart has Brock Purdy first; Mac Jones started last game; NYG: J.J. McCarthy expected to start → over |
+| Weather and injuries model (makes the call) | 1.00 | 47% | Injuries: about 1.3 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Weather 45 F, wind 8 mph → under |
+| Weather, injuries and starting QB (trial) | 0.00 | 48% | Starting QBs: SF: the depth chart has Brock Purdy first; Mac Jones started last game; NYG: J.J. McCarthy expected to start → over |
 | Brain (the old way, for the record) | 0.00 | 51% | the blend of the experts below |
 | Recent form | 0.37 | 50% | Point margin this season -8.8 → over; Point margin, last 8 games -5.0 → under |
 | Scoring trends | 0.00 | 49% | Both teams' recent totals vs their lines +5.0 → under |
@@ -61,7 +61,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 52% | New starting QB (away minus home) +1.0 → over; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 50% | Wind (mph) +7.9 → under |
+| Everything model | 0.54 | 49% | Wind (mph) +8.1 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

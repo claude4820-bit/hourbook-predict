@@ -1,6 +1,6 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sat Dec 5, 1:56 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sat Dec 5, 2:55 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -45,13 +45,13 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 44.5 points, a coin flip by design.
-Weather and injuries model: over 51%, pick **over 44.5**.
+Weather and injuries model: over 53%, pick **over 44.5**. First call was 51%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 51% | Indoors → over; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
-| Weather, injuries and starting QB (trial) | 0.00 | 51% | Starting QBs: CAR: Bryce Young expected to start; MIN: Kirk Cousins expected to start |
+| Weather and injuries model (makes the call) | 1.00 | 53% | Indoors → over; Scoring ratings expect 43 recently and 41 over the longer run, against a line of 44.5 → over |
+| Weather, injuries and starting QB (trial) | 0.00 | 53% | Starting QBs: CAR: Bryce Young expected to start; MIN: Kirk Cousins expected to start |
 | Brain (the old way, for the record) | 0.00 | 51% | the blend of the experts below |
 | Recent form | 0.37 | 49% | Point margin this season +3.3 → under; Points allowed, last 5 games -4.4 → under |
 | Scoring trends | 0.00 | 50% | nothing stands out, stays near the market |
