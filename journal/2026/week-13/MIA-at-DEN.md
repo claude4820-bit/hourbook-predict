@@ -1,6 +1,6 @@
 # MIA at DEN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:00 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:58 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 48% | Head-to-head totals vs line, last 5 meetings +10 → MIA; Head-to-head margin, last 5 meetings -13 → MIA |
 | Rest and schedule | 0.00 | 52% | Late in the season (week 13+) +1.0 → DEN; Rest days (home minus away) +2.0 → DEN |
 | Venue and travel | 0.00 | 52% | Visiting Denver or Mexico City +1.0 → DEN; Natural grass +1.0 → MIA |
-| Weather | 0.00 | 54% | Freezing (32 F or colder, outdoors) +1.0 → DEN; Wind (mph) +7.7 → DEN |
+| Weather | 0.00 | 55% | Freezing (32 F or colder, outdoors) +1.0 → DEN; Wind (mph) +7.7 → DEN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 51% | Coach's games with the team (home minus away) +1.7 → DEN; QB starts so far (home minus away) +2.5 → DEN |
 | Everything model | 0.00 | 47% | Point margin this season +9.8 → MIA; Head-to-head margin, last 5 meetings -13 → MIA |
@@ -58,7 +58,7 @@ Low confidence: within 3% of the line.
 | Head to head | 0.00 | 46% | Head-to-head margin, last 5 meetings -13 → under; Head-to-head totals vs line, last 5 meetings +10 → under |
 | Rest and schedule | 0.00 | 53% | Rest days (home minus away) +2.0 → over; Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 52% | Visiting Denver or Mexico City +1.0 → over; Natural grass +1.0 → under |
-| Weather | 0.11 | 56% | Freezing (32 F or colder, outdoors) +1.0 → over; Wind (mph) +7.7 → over |
+| Weather | 0.11 | 55% | Freezing (32 F or colder, outdoors) +1.0 → over; Wind (mph) +7.7 → over |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 51% | Coach's games with the team (home minus away) +1.7 → over |
 | Everything model | 0.54 | 50% | Wind (mph) +7.7 → under |

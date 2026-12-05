@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:00 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:58 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -50,7 +50,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 45% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Weather 48 F, wind 10 mph → under |
+| Weather and injuries model (makes the call) | 1.00 | 45% | Weather 48 F, wind 11 mph → under; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 46% | Starting QBs: DAL: Dak Prescott expected to start; SEA: Sam Darnold expected to start |
 | Brain (the old way, for the record) | 0.00 | 47% | the blend of the experts below |
 | Recent form | 0.37 | 47% | Points allowed, last 5 games -20 → under; Points scored, last 5 games -19 → under |
@@ -61,7 +61,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.54 | 46% | Wind (mph) +10 → under |
+| Everything model | 0.54 | 45% | Wind (mph) +11 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

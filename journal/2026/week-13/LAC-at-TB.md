@@ -1,6 +1,6 @@
 # LAC at TB, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:00 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:58 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,17 +11,17 @@ Low confidence: within 3% of the market.
 | Expert | Trust | Chance TB wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 73% | Elo rating gap (with home edge) +1.5 → TB |
-| Recent form | 0.60 | 72% | Point margin this season +11 → LAC; Point margin, last 8 games +13 → TB |
+| Recent form | 0.60 | 73% | Point margin this season +11 → LAC; Point margin, last 8 games +13 → TB |
 | Beating the line | 0.00 | 72% | Covered the spread, last 8 games +0.38 → LAC; Beat the spread by, last 5 games +14 → TB |
 | Head to head | 0.00 | 72% | Head-to-head margin, last 5 meetings +6.0 → TB; Head-to-head totals vs line, last 5 meetings +14 → LAC |
-| Rest and schedule | 0.00 | 72% | nothing stands out, stays near the market |
+| Rest and schedule | 0.00 | 73% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 66% | West coast team in an early East game +1.0 → LAC; Natural grass +1.0 → LAC |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) +4.2 → TB |
 | Everything model | 0.51 | 72% | Point margin this season +11 → LAC; Win rate, last 5 games +0.20 → TB |
 | Kalshi price | 0.00 | 72% | Kalshi has the home team at 72% |
-| Line movement | 0.00 | 71% | Line moved from 73% to 72% for the home team |
+| Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
 ## Against the spread
 

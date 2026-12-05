@@ -1,6 +1,6 @@
 # BUF at NE, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:00 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:58 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,18 +10,18 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NE wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 17% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
+| Power ratings | 0.00 | 18% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
 | Recent form | 0.60 | 17% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
 | Beating the line | 0.00 | 19% | Beat the spread by, last 5 games -15 → BUF; Covered the spread, last 8 games -0.31 → NE |
 | Head to head | 0.00 | 18% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head margin, last 5 meetings +1.2 → NE |
-| Rest and schedule | 0.00 | 18% | Division rivals +1.0 → BUF |
+| Rest and schedule | 0.00 | 19% | Division rivals +1.0 → BUF |
 | Venue and travel | 0.00 | 22% | nothing stands out, stays near the market |
-| Weather | 0.00 | 20% | Wind (mph) +5.4 → NE; Temperature at kickoff (F) +40 → NE |
+| Weather | 0.00 | 20% | Wind (mph) +6.0 → NE; Temperature at kickoff (F) +40 → NE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 17% | QB starts so far (home minus away) -2.5 → BUF; New starting QB (away minus home) -1.0 → BUF |
 | Everything model | 0.51 | 17% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
 | Kalshi price | 0.00 | 20% | Kalshi has the home team at 20% |
-| Line movement | 0.00 | 18% | Line moved from 20% to 19% for the home team |
+| Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
 ## Against the spread
 
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 49% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head totals vs line, last 5 meetings +3.0 → BUF |
 | Rest and schedule | 0.00 | 49% | Late in the season (week 13+) +1.0 → NE; Rest days (home minus away) -3.0 → BUF |
 | Venue and travel | 0.00 | 52% | nothing stands out, stays near the market |
-| Weather | 0.00 | 52% | Wind (mph) +5.4 → NE |
+| Weather | 0.00 | 52% | Wind (mph) +6.0 → NE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 53% | New starting QB (away minus home) -1.0 → NE; New starting QBs in the game +1.0 → NE |
 | Everything model | 0.00 | 52% | Point margin this season -9.5 → NE |
@@ -45,23 +45,23 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 44.5 points, a coin flip by design.
-Weather and injuries model: over 48%, pick **under 44.5**.
+Weather and injuries model: over 47%, pick **under 44.5**.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 48% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Scoring ratings expect 49 recently and 50 over the longer run, against a line of 44.5 → under |
-| Weather, injuries and starting QB (trial) | 0.00 | 44% | Starting QBs: BUF: Josh Allen expected to start; NE: the depth chart has Tommy DeVito first; Drake Maye started last game → under |
-| Brain (the old way, for the record) | 0.00 | 49% | the blend of the experts below |
+| Weather and injuries model (makes the call) | 1.00 | 47% | Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under; Weather 40 F, wind 6 mph → under |
+| Weather, injuries and starting QB (trial) | 0.00 | 43% | Starting QBs: BUF: Josh Allen expected to start; NE: the depth chart has Tommy DeVito first; Drake Maye started last game → under |
+| Brain (the old way, for the record) | 0.00 | 48% | the blend of the experts below |
 | Recent form | 0.37 | 51% | Point margin, last 8 games -8.2 → under; Points allowed, last 5 games +18 → over |
 | Scoring trends | 0.00 | 51% | Both teams' recent totals vs their lines -3.1 → over; Both teams' points allowed, last 5 -7.3 → over |
 | Head to head | 0.00 | 50% | Head-to-head covers, last 5 meetings +0.30 → over; Head-to-head wins, last 5 meetings +0.10 → under |
 | Rest and schedule | 0.00 | 47% | Rest days (home minus away) -3.0 → under; Division rivals +1.0 → under |
 | Venue and travel | 0.00 | 51% | nothing stands out, stays near the market |
-| Weather | 0.11 | 55% | Wind (mph) +5.4 → over; Temperature at kickoff (F) +40 → under |
+| Weather | 0.11 | 54% | Wind (mph) +6.0 → over; Temperature at kickoff (F) +40 → under |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 43% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 53% | Wind (mph) +5.4 → over |
+| Everything model | 0.54 | 53% | Wind (mph) +6.0 → over |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
