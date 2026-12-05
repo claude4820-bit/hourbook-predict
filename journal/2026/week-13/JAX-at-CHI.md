@@ -1,6 +1,6 @@
 # JAX at CHI, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 4:29 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 5:00 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,7 +11,7 @@ Low confidence: within 3% of the market.
 | Expert | Trust | Chance CHI wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 60% | Elo rating gap (with home edge) +0.82 → CHI |
-| Recent form | 0.60 | 62% | Point margin this season -6.2 → CHI; Win rate, last 5 games +0.20 → CHI |
+| Recent form | 0.60 | 61% | Point margin this season -6.2 → CHI; Win rate, last 5 games +0.20 → CHI |
 | Beating the line | 0.00 | 59% | Beat the spread by, last 5 games -4.0 → JAX |
 | Head to head | 0.00 | 62% | Head-to-head margin, last 5 meetings +19 → CHI; Head-to-head covers, last 5 meetings +0.30 → JAX |
 | Rest and schedule | 0.00 | 60% | nothing stands out, stays near the market |

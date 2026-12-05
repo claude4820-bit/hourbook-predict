@@ -1,10 +1,10 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 4:29 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 5:00 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: NYG 25%, Kalshi NYG 26%.
+Market: NYG 26%, Kalshi NYG 26%.
 Brain: NYG 27%, pick **SF**, and it likes NYG more than the market does. First call was 30%.
 Low confidence: within 3% of the market.
 
@@ -18,7 +18,7 @@ Low confidence: within 3% of the market.
 | Venue and travel | 0.00 | 23% | West coast team in an early East game +1.0 → SF; Time zones traveled (away minus home) +3.0 → SF |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 24% | New starting QB (away minus home) +1.0 → NYG; Coach's games with the team (home minus away) -2.7 → SF |
+| Quarterbacks and coaches | 0.00 | 25% | New starting QB (away minus home) +1.0 → NYG; Coach's games with the team (home minus away) -2.7 → SF |
 | Everything model | 0.51 | 27% | Point margin this season -8.8 → NYG |
 | Kalshi price | 0.00 | 26% | Kalshi has the home team at 26% |
 | Line movement | 0.00 | 23% | Line moved from 28% to 25% for the home team |
