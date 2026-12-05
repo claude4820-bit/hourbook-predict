@@ -1,6 +1,6 @@
 # JAX at CHI, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:58 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 1:56 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 60% | QB starts so far (home minus away) -0.72 → JAX |
 | Everything model | 0.51 | 63% | Win rate, last 5 games +0.20 → CHI; Point margin this season -6.2 → CHI |
 | Kalshi price | 0.00 | 60% | Kalshi has the home team at 60% |
-| Line movement | 0.00 | 62% | Line moved from 59% to 60% for the home team |
+| Line movement | 0.00 | 61% | Line moved from 59% to 60% for the home team |
 
 ## Against the spread
 

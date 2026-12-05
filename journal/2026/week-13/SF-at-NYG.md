@@ -1,6 +1,6 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:58 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 1:56 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,7 +11,7 @@ Low confidence: within 3% of the market.
 | Expert | Trust | Chance NYG wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 26% | Elo rating gap (with home edge) -1.2 → SF; Elo margin minus the spread +1.5 → SF |
-| Recent form | 0.60 | 29% | Point margin this season -8.8 → NYG; Point margin, last 8 games -5.0 → SF |
+| Recent form | 0.60 | 30% | Point margin this season -8.8 → NYG; Point margin, last 8 games -5.0 → SF |
 | Beating the line | 0.00 | 28% | Covered the spread, last 8 games -0.12 → NYG |
 | Head to head | 0.00 | 27% | Head-to-head margin, last 5 meetings -12 → SF; Head-to-head covers, last 5 meetings -0.30 → NYG |
 | Rest and schedule | 0.00 | 28% | nothing stands out, stays near the market |
@@ -19,7 +19,7 @@ Low confidence: within 3% of the market.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 27% | New starting QB (away minus home) +1.0 → NYG; Coach's games with the team (home minus away) -2.7 → SF |
-| Everything model | 0.51 | 29% | Point margin this season -8.8 → NYG |
+| Everything model | 0.51 | 30% | Point margin this season -8.8 → NYG |
 | Kalshi price | 0.00 | 28% | Kalshi has the home team at 28% |
 | Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
