@@ -1,11 +1,11 @@
 # LAC at TB, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 10:47 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 11:02 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
 Market: TB 72%, Kalshi TB 72%.
-Brain: TB 72%, pick **TB**. First call was 72%.
+Brain: TB 72%, pick **TB**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance TB wins | Why |
@@ -19,7 +19,7 @@ Low confidence: within 3% of the market.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) +4.2 → TB |
-| Everything model | 0.51 | 71% | Point margin this season +11 → LAC; Win rate, last 5 games +0.20 → TB |
+| Everything model | 0.51 | 72% | Point margin this season +11 → LAC; Win rate, last 5 games +0.20 → TB |
 | Kalshi price | 0.00 | 72% | Kalshi has the home team at 72% |
 | Line movement | 0.00 | 71% | Line moved from 73% to 72% for the home team |
 
