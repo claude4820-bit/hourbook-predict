@@ -1,6 +1,6 @@
 # MIA at DEN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Fri Dec 4, 7:10 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Fri Dec 4, 8:08 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
