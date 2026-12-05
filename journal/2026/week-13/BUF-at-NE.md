@@ -1,6 +1,6 @@
 # BUF at NE, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sat Dec 5, 10:40 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sat Dec 5, 11:38 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -15,7 +15,7 @@ Low confidence: within 3% of the market.
 | Beating the line | 0.00 | 20% | Beat the spread by, last 5 games -15 → BUF; Covered the spread, last 8 games -0.31 → NE |
 | Head to head | 0.00 | 19% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head margin, last 5 meetings +1.2 → NE |
 | Rest and schedule | 0.00 | 19% | Division rivals +1.0 → BUF |
-| Venue and travel | 0.00 | 22% | nothing stands out, stays near the market |
+| Venue and travel | 0.00 | 23% | nothing stands out, stays near the market |
 | Weather | 0.00 | 21% | Wind (mph) +6.4 → NE; Temperature at kickoff (F) +40 → NE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 18% | QB starts so far (home minus away) -2.5 → BUF; New starting QB (away minus home) -1.0 → BUF |
