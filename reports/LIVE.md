@@ -1,6 +1,6 @@
 # Live record
 
-Built 2026-12-05T13:44:00Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
+Built 2026-12-05T14:42:00Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
 
 ## Calls waiting for a result
 
@@ -8,18 +8,18 @@ The latest call for each game, saved before kickoff and frozen at kickoff. Bold 
 
 | Game | Kickoff | Who wins | Spread | Over/under | First call |
 |---|---|---|---|---|---|
-| CIN at CLE | Sun Dec 6, 1:00 PM | CIN (76%) | CLE +7 (50%) | under 40.5 (52%) | Thu Dec 3, 4:18 AM |
+| CIN at CLE | Sun Dec 6, 1:00 PM | CIN (76%) | CLE +7 (50%) | **under 40.5 (57%)** | Thu Dec 3, 4:18 AM |
 | DET at ATL | Sun Dec 6, 1:00 PM | DET (76%) | DET -6.5 (51%) | under 53.5 (53%) | Thu Dec 3, 4:18 AM |
 | GB at NO | Sun Dec 6, 1:00 PM | GB (71%) | NO +5.5 (51%) | over 43.5 (52%) | Thu Dec 3, 4:18 AM |
-| JAX at CHI | Sun Dec 6, 1:00 PM | CHI (62%) | JAX +3 (52%) | under 43.5 (52%) | Thu Dec 3, 4:18 AM |
-| LAC at TB | Sun Dec 6, 1:00 PM | TB (72%) | TB -6 (51%) | over 41.5 (51%) | Thu Dec 3, 4:18 AM |
+| JAX at CHI | Sun Dec 6, 1:00 PM | CHI (63%) | JAX +3 (52%) | under 43.5 (53%) | Thu Dec 3, 4:18 AM |
+| LAC at TB | Sun Dec 6, 1:00 PM | TB (72%) | TB -6 (51%) | over 41.5 (52%) | Thu Dec 3, 4:18 AM |
 | SF at NYG | Sun Dec 6, 1:00 PM | SF (70%) | NYG +6.5 (51%) | **under 46.5 (53%)** | Thu Dec 3, 4:18 AM |
-| WAS at TEN | Sun Dec 6, 1:00 PM | **WAS (70%)** | WAS -3.5 (51%) | **under 43.5 (55%)** | Thu Dec 3, 4:18 AM |
-| MIA at DEN | Sun Dec 6, 4:05 PM | DEN (92%) | MIA +16.5 (50%) | over 36.5 (51%) | Thu Dec 3, 4:18 AM |
+| WAS at TEN | Sun Dec 6, 1:00 PM | **WAS (70%)** | WAS -3.5 (51%) | under 43.5 (52%) | Thu Dec 3, 4:18 AM |
+| MIA at DEN | Sun Dec 6, 4:05 PM | DEN (92%) | MIA +16.5 (50%) | over 36.5 (52%) | Thu Dec 3, 4:18 AM |
 | PHI at ARI | Sun Dec 6, 4:05 PM | PHI (63%) | ARI +3.5 (51%) | over 37.5 (52%) | Thu Dec 3, 4:18 AM |
 | BUF at NE | Sun Dec 6, 4:25 PM | BUF (83%) | BUF -8.5 (52%) | under 44.5 (50%) | Thu Dec 3, 4:18 AM |
 | CAR at MIN | Sun Dec 6, 4:25 PM | MIN (72%) | CAR +7 (51%) | over 44.5 (53%) | Thu Dec 3, 4:18 AM |
-| HOU at PIT | Sun Dec 6, 8:20 PM | HOU (54%) | HOU -1.5 (50%) | under 36.5 (51%) | Thu Dec 3, 4:18 AM |
+| HOU at PIT | Sun Dec 6, 8:20 PM | HOU (54%) | HOU -1.5 (50%) | **under 36.5 (55%)** | Thu Dec 3, 4:18 AM |
 | DAL at SEA | Mon Dec 7, 8:15 PM | SEA (73%) | SEA -6.5 (51%) | **under 51.5 (55%)** | Thu Dec 3, 4:18 AM |
 
 ## Who wins
