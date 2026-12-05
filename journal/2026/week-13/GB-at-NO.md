@@ -1,11 +1,11 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 6:12 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 7:10 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: NO 30%, Kalshi NO 28%.
-Brain: NO 29%, pick **GB**, and it likes GB more than the market does.
+Market: NO 29%, Kalshi NO 28%.
+Brain: NO 28%, pick **GB**, and it likes GB more than the market does.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NO wins | Why |
