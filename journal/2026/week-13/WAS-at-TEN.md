@@ -1,6 +1,6 @@
 # WAS at TEN, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 12:36 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 1:34 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -18,7 +18,7 @@ Confident: the brain is at least 3% away from the market and Recent form, Everyt
 | Venue and travel | 0.00 | 35% | Natural grass +1.0 → WAS |
 | Weather | 0.00 | 34% | Real rain (over 1 mm) +1.0 → WAS; Rain during the game (mm) +0.88 → TEN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 35% | Coach's games with the team (home minus away) -1.4 → WAS |
+| Quarterbacks and coaches | 0.00 | 36% | Coach's games with the team (home minus away) -1.4 → WAS |
 | Everything model | 0.51 | 31% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
 | Kalshi price | 0.00 | 34% | Kalshi has the home team at 34% |
 | Line movement | 0.00 | 37% | Line moved from 34% to 36% for the home team |
@@ -44,17 +44,17 @@ Low confidence: within 3% of the market.
 
 ## Over or under
 
-Line: 43.5 points, a coin flip by design.
-Weather and injuries model: over 48%, pick **under 43.5**. First call was 46%.
+Line: 42.5 points, a coin flip by design.
+Weather and injuries model: over 49%, pick **under 42.5**. First call was 46%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 48% | Weather 72 F, wind 13 mph → under; Injuries: about 3.6 full-time players out on offense (a starting QB counts 3) and 1.0 on defense → over |
+| Weather and injuries model (makes the call) | 1.00 | 49% | Weather 72 F, wind 13 mph → under; Injuries: about 3.6 full-time players out on offense (a starting QB counts 3) and 1.0 on defense → over |
 | Weather, injuries and starting QB (trial) | 0.00 | 49% | Starting QBs: WAS: Jayden Daniels expected to start; TEN: Cam Ward expected to start |
 | Brain (the old way, for the record) | 0.00 | 45% | the blend of the experts below |
 | Recent form | 0.37 | 50% | Point margin, last 8 games -11 → under; Points allowed, last 5 games +22 → over |
-| Scoring trends | 0.00 | 48% | Both teams' recent totals vs their lines +7.6 → under; Both teams' points allowed, last 5 +14 → under |
+| Scoring trends | 0.00 | 48% | Both teams' recent totals vs their lines +7.6 → under; Both teams' recent game totals minus this line +11 → under |
 | Head to head | 0.00 | 50% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head margin, last 5 meetings -3.0 → under |
 | Rest and schedule | 0.00 | 51% | Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 48% | Natural grass +1.0 → under |
