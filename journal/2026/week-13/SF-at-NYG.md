@@ -1,6 +1,6 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 9:06 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 10:04 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 27% | New starting QB (away minus home) +1.0 → NYG; Coach's games with the team (home minus away) -2.7 → SF |
 | Everything model | 0.51 | 30% | Point margin this season -8.8 → NYG |
 | Kalshi price | 0.00 | 28% | Kalshi has the home team at 28% |
-| Line movement | 0.00 | 29% | Line moved from 28% to 29% for the home team |
+| Line movement | 0.00 | 29% | Line moved from 28% to 28% for the home team |
 
 ## Against the spread
 

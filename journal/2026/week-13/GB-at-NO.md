@@ -1,6 +1,6 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 9:06 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Fri Dec 4, 10:04 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 27% | New starting QB (away minus home) -1.0 → GB; QB starts so far (home minus away) -1.6 → GB |
 | Everything model | 0.51 | 29% | Win rate, last 5 games -0.20 → GB; Point margin this season -4.0 → NO |
 | Kalshi price | 0.00 | 28% | Kalshi has the home team at 28% |
-| Line movement | 0.00 | 30% | Line moved from 29% to 30% for the home team |
+| Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
 ## Against the spread
 
