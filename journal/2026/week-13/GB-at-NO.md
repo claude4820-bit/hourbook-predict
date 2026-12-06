@@ -1,37 +1,37 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 5:04 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 6:02 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: NO 30%, Kalshi NO 28%.
-Brain: NO 29%, pick **GB**, and it likes GB more than the market does. First call was 28%.
+Market: NO 29%, Kalshi NO 28%.
+Brain: NO 28%, pick **GB**, and it likes GB more than the market does.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NO wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 28% | Elo rating gap (with home edge) -0.83 → GB; Elo margin minus the spread +2.2 → GB |
-| Recent form | 0.60 | 29% | Win rate, last 5 games -0.20 → GB; Point margin, last 8 games -9.6 → GB |
-| Beating the line | 0.00 | 31% | Covered the spread, last 8 games -0.44 → NO |
-| Head to head | 0.00 | 31% | Head-to-head covers, last 5 meetings -0.10 → NO; Head-to-head totals vs line, last 5 meetings -2.4 → NO |
-| Rest and schedule | 0.00 | 30% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 30% | Indoors (dome or closed roof) +1.0 → GB |
+| Power ratings | 0.00 | 27% | Elo rating gap (with home edge) -0.83 → GB; Elo margin minus the spread +2.7 → GB |
+| Recent form | 0.60 | 28% | Win rate, last 5 games -0.20 → GB; Point margin, last 8 games -9.6 → GB |
+| Beating the line | 0.00 | 30% | Covered the spread, last 8 games -0.44 → NO |
+| Head to head | 0.00 | 30% | Head-to-head covers, last 5 meetings -0.10 → NO; Head-to-head totals vs line, last 5 meetings -2.4 → NO |
+| Rest and schedule | 0.00 | 29% | nothing stands out, stays near the market |
+| Venue and travel | 0.00 | 28% | Indoors (dome or closed roof) +1.0 → GB |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 27% | New starting QB (away minus home) -1.0 → GB; QB starts so far (home minus away) -1.6 → GB |
-| Everything model | 0.51 | 29% | Win rate, last 5 games -0.20 → GB; Point margin this season -4.0 → NO |
+| Quarterbacks and coaches | 0.00 | 26% | New starting QB (away minus home) -1.0 → GB; QB starts so far (home minus away) -1.6 → GB |
+| Everything model | 0.51 | 28% | Win rate, last 5 games -0.20 → GB; Point margin this season -4.0 → NO |
 | Kalshi price | 0.00 | 28% | Kalshi has the home team at 28% |
-| Line movement | 0.00 | 31% | Line moved from 29% to 30% for the home team |
+| Line movement | 0.00 | 28% | Line moved from 29% to 29% for the home team |
 
 ## Against the spread
 
-Line: NO +5.5, a coin flip by design.
-Brain: NO covers 51%, pick **NO +5.5**.
+Line: NO +6, a coin flip by design.
+Brain: NO covers 51%, pick **NO +6**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NO covers | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 51% | Elo margin minus the spread +2.2 → NO; Elo rating gap (with home edge) -0.83 → NO |
+| Power ratings | 0.00 | 51% | Elo margin minus the spread +2.7 → NO; Elo rating gap (with home edge) -0.83 → NO |
 | Recent form | 0.74 | 51% | Points scored, last 5 games -8.0 → GB; Points allowed, last 5 games -4.8 → NO |
 | Beating the line | 0.00 | 55% | Covered the spread, last 8 games -0.44 → NO |
 | Head to head | 0.00 | 51% | Head-to-head totals vs line, last 5 meetings -2.4 → NO; Head-to-head covers, last 5 meetings -0.10 → NO |
