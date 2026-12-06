@@ -1,6 +1,6 @@
 # HOU at PIT, 2026 week 13
 
-Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Sat Dec 5, 9:19 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 8:20 PM ET. Calls update until kickoff. Last call Sat Dec 5, 10:17 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 45% | Coach's games with the team (home minus away) -1.7 → HOU; QB starts so far (home minus away) -0.81 → HOU |
 | Everything model | 0.51 | 46% | nothing stands out, stays near the market |
 | Kalshi price | 0.00 | 46% | Kalshi has the home team at 46% |
-| Line movement | 0.00 | 46% | Line moved from 45% to 45% for the home team |
+| Line movement | 0.00 | 47% | Line moved from 45% to 46% for the home team |
 
 ## Against the spread
 

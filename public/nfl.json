@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-06T02:19:34Z",
+ "generated": "2026-12-06T03:17:42Z",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -77,7 +77,7 @@
    "kickoff": "2026-12-06T18:00:00Z",
    "home": "CLE",
    "away": "CIN",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/CIN-at-CLE.md",
    "moves": {
@@ -91,13 +91,13 @@
    "experts": [
     {
      "label": "Recent form",
-     "p": 0.2342,
+     "p": 0.2344,
      "trust": 0.6032,
      "why": "Point margin this season -12 \u2192 CLE; Win rate, last 5 games -0.40 \u2192 CIN"
     },
     {
      "label": "Everything model",
-     "p": 0.2361,
+     "p": 0.2362,
      "trust": 0.508,
      "why": "Win rate, last 5 games -0.40 \u2192 CIN; Point margin this season -12 \u2192 CLE"
     },
@@ -108,18 +108,18 @@
      "why": "QB starts so far (home minus away) -2.4 \u2192 CIN; New starting QB (away minus home) -1.0 \u2192 CIN"
     },
     {
-     "label": "Weather",
-     "p": 0.2669,
+     "label": "Power ratings",
+     "p": 0.2263,
      "trust": 0.0,
-     "why": "Rain during the game (mm) +2.3 \u2192 CLE; Wind (mph) +20 \u2192 CIN"
+     "why": "Elo rating gap (with home edge) -1.1 \u2192 CIN; Elo margin minus the spread +2.7 \u2192 CIN"
     }
    ],
    "moneyline": {
-    "p": 0.2342,
+    "p": 0.2343,
     "pick": "CIN",
     "flag": "low",
     "line": -7.0,
-    "market": 0.2438,
+    "market": 0.2439,
     "kalshi": 0.245,
     "lean": "CIN"
    },
@@ -130,7 +130,7 @@
     "line": -7.0
    },
    "totals": {
-    "p": 0.431,
+    "p": 0.4313,
     "pick": "under 40.5",
     "flag": "confident",
     "line": 40.5
@@ -142,7 +142,7 @@
    "kickoff": "2026-12-06T18:00:00Z",
    "home": "ATL",
    "away": "DET",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/DET-at-ATL.md",
    "moves": {
@@ -195,7 +195,7 @@
     "line": -6.5
    },
    "totals": {
-    "p": 0.474,
+    "p": 0.4738,
     "pick": "under 53.5",
     "flag": "low",
     "line": 53.5
@@ -207,7 +207,7 @@
    "kickoff": "2026-12-06T18:00:00Z",
    "home": "NO",
    "away": "GB",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/GB-at-NO.md",
    "moves": {
@@ -272,12 +272,12 @@
    "kickoff": "2026-12-06T18:00:00Z",
    "home": "CHI",
    "away": "JAX",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/JAX-at-CHI.md",
    "moves": {
     "line_first": 0.588,
-    "line_now": 0.6002,
+    "line_now": 0.6042,
     "since": "2026-12-03T02:12:14Z",
     "kalshi_first": 0.595,
     "kalshi_now": 0.605,
@@ -286,35 +286,35 @@
    "experts": [
     {
      "label": "Everything model",
-     "p": 0.6325,
+     "p": 0.6354,
      "trust": 0.508,
      "why": "Win rate, last 5 games +0.20 \u2192 CHI; Point margin this season -6.2 \u2192 CHI"
     },
     {
      "label": "Recent form",
-     "p": 0.6183,
+     "p": 0.6213,
      "trust": 0.6032,
      "why": "Point margin this season -6.2 \u2192 CHI; Win rate, last 5 games +0.20 \u2192 CHI"
     },
     {
      "label": "Weather",
-     "p": 0.6454,
+     "p": 0.6441,
      "trust": 0.0,
-     "why": "Rain during the game (mm) +2.3 \u2192 CHI; Wind (mph) +16 \u2192 JAX"
+     "why": "Rain during the game (mm) +2.2 \u2192 CHI; Wind (mph) +17 \u2192 JAX"
     },
     {
      "label": "Head to head",
-     "p": 0.6275,
+     "p": 0.6305,
      "trust": 0.0,
      "why": "Head-to-head margin, last 5 meetings +19 \u2192 CHI; Head-to-head covers, last 5 meetings +0.30 \u2192 JAX"
     }
    ],
    "moneyline": {
-    "p": 0.6274,
+    "p": 0.6304,
     "pick": "CHI",
     "flag": "low",
     "line": 3.0,
-    "market": 0.6012,
+    "market": 0.6042,
     "kalshi": 0.605,
     "lean": "CHI"
    },
@@ -325,7 +325,7 @@
     "line": 3.0
    },
    "totals": {
-    "p": 0.4398,
+    "p": 0.4387,
     "pick": "under 43.5",
     "flag": "confident",
     "line": 43.5
@@ -337,7 +337,7 @@
    "kickoff": "2026-12-06T18:00:00Z",
    "home": "TB",
    "away": "LAC",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/LAC-at-TB.md",
    "moves": {
@@ -389,7 +389,7 @@
     "line": 6.0
    },
    "totals": {
-    "p": 0.5103,
+    "p": 0.5102,
     "pick": "over 41.5",
     "flag": "low",
     "line": 41.5
@@ -401,7 +401,7 @@
    "kickoff": "2026-12-06T18:00:00Z",
    "home": "NYG",
    "away": "SF",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/SF-at-NYG.md",
    "moves": {
@@ -444,7 +444,7 @@
     "flag": "low",
     "line": -7.5,
     "market": 0.2464,
-    "kalshi": 0.2374,
+    "kalshi": 0.235,
     "lean": "NYG"
    },
    "spread": {
@@ -454,7 +454,7 @@
     "line": -7.5
    },
    "totals": {
-    "p": 0.4653,
+    "p": 0.4654,
     "pick": "under 47.5",
     "flag": "confident",
     "line": 47.5
@@ -466,7 +466,7 @@
    "kickoff": "2026-12-06T18:00:00Z",
    "home": "TEN",
    "away": "WAS",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/WAS-at-TEN.md",
    "moves": {
@@ -519,9 +519,9 @@
     "line": -3.5
    },
    "totals": {
-    "p": 0.4555,
+    "p": 0.4816,
     "pick": "under 42.5",
-    "flag": "confident",
+    "flag": "low",
     "line": 42.5
    }
   },
@@ -531,7 +531,7 @@
    "kickoff": "2026-12-06T21:05:00Z",
    "home": "DEN",
    "away": "MIA",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/MIA-at-DEN.md",
    "moves": {
@@ -545,35 +545,35 @@
    "experts": [
     {
      "label": "Everything model",
-     "p": 0.9278,
+     "p": 0.9291,
      "trust": 0.508,
      "why": "Win rate, last 5 games +0.80 \u2192 DEN; Point margin this season +9.8 \u2192 MIA"
     },
     {
      "label": "Recent form",
-     "p": 0.9252,
+     "p": 0.9265,
      "trust": 0.6032,
      "why": "Win rate, last 5 games +0.80 \u2192 DEN; Point margin this season +9.8 \u2192 MIA"
     },
     {
      "label": "Line movement",
-     "p": 0.928,
+     "p": 0.9293,
      "trust": 0.0,
      "why": "Line moved from 89% to 91% for the home team"
     },
     {
      "label": "Venue and travel",
-     "p": 0.9277,
+     "p": 0.929,
      "trust": 0.0,
      "why": "Visiting Denver or Mexico City +1.0 \u2192 DEN; Natural grass +1.0 \u2192 MIA"
     }
    ],
    "moneyline": {
-    "p": 0.9278,
+    "p": 0.9291,
     "pick": "DEN",
     "flag": "low",
     "line": 16.5,
-    "market": 0.9126,
+    "market": 0.9142,
     "kalshi": 0.915,
     "lean": "DEN"
    },
@@ -596,7 +596,7 @@
    "kickoff": "2026-12-06T21:05:00Z",
    "home": "ARI",
    "away": "PHI",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/PHI-at-ARI.md",
    "moves": {
@@ -610,35 +610,35 @@
    "experts": [
     {
      "label": "Recent form",
-     "p": 0.347,
+     "p": 0.3474,
      "trust": 0.6032,
      "why": "Point margin this season -5.6 \u2192 ARI; Win rate, last 5 games -0.20 \u2192 PHI"
     },
     {
      "label": "Everything model",
-     "p": 0.349,
+     "p": 0.3493,
      "trust": 0.508,
      "why": "Win rate, last 5 games -0.20 \u2192 PHI; Point margin this season -5.6 \u2192 ARI"
     },
     {
      "label": "Quarterbacks and coaches",
-     "p": 0.322,
+     "p": 0.3223,
      "trust": 0.0,
      "why": "New starting QB (away minus home) -1.0 \u2192 PHI; QB starts so far (home minus away) -1.6 \u2192 PHI"
     },
     {
      "label": "Head to head",
-     "p": 0.3355,
+     "p": 0.3358,
      "trust": 0.0,
      "why": "Head-to-head covers, last 5 meetings +0.30 \u2192 PHI; Head-to-head totals vs line, last 5 meetings +3.7 \u2192 PHI"
     }
    ],
    "moneyline": {
-    "p": 0.3472,
+    "p": 0.3476,
     "pick": "PHI",
     "flag": "low",
     "line": -3.5,
-    "market": 0.3544,
+    "market": 0.3548,
     "kalshi": 0.345,
     "lean": "PHI"
    },
@@ -661,12 +661,12 @@
    "kickoff": "2026-12-06T21:25:00Z",
    "home": "NE",
    "away": "BUF",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/BUF-at-NE.md",
    "moves": {
     "line_first": 0.1958,
-    "line_now": 0.2059,
+    "line_now": 0.2113,
     "since": "2026-12-03T02:12:14Z",
     "kalshi_first": 0.185,
     "kalshi_now": 0.205,
@@ -675,35 +675,35 @@
    "experts": [
     {
      "label": "Recent form",
-     "p": 0.1787,
+     "p": 0.186,
      "trust": 0.6032,
      "why": "Win rate, last 5 games -0.60 \u2192 BUF; Point margin this season -9.5 \u2192 NE"
     },
     {
      "label": "Everything model",
-     "p": 0.1818,
+     "p": 0.1892,
      "trust": 0.508,
      "why": "Win rate, last 5 games -0.60 \u2192 BUF; Point margin this season -9.5 \u2192 NE"
     },
     {
      "label": "Venue and travel",
-     "p": 0.2308,
+     "p": 0.2395,
      "trust": 0.0,
      "why": "nothing stands out, stays near the market"
     },
     {
      "label": "Quarterbacks and coaches",
-     "p": 0.1841,
+     "p": 0.1916,
      "trust": 0.0,
      "why": "QB starts so far (home minus away) -2.5 \u2192 BUF; New starting QB (away minus home) -1.0 \u2192 BUF"
     }
    ],
    "moneyline": {
-    "p": 0.1777,
+    "p": 0.185,
     "pick": "BUF",
     "flag": "low",
     "line": -8.5,
-    "market": 0.2032,
+    "market": 0.2113,
     "kalshi": 0.205,
     "lean": "BUF"
    },
@@ -726,7 +726,7 @@
    "kickoff": "2026-12-06T21:25:00Z",
    "home": "MIN",
    "away": "CAR",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/CAR-at-MIN.md",
    "moves": {
@@ -791,12 +791,12 @@
    "kickoff": "2026-12-07T01:20:00Z",
    "home": "PIT",
    "away": "HOU",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/HOU-at-PIT.md",
    "moves": {
     "line_first": 0.4474,
-    "line_now": 0.4541,
+    "line_now": 0.4573,
     "since": "2026-12-03T02:12:14Z",
     "kalshi_first": 0.445,
     "kalshi_now": 0.455,
@@ -805,35 +805,35 @@
    "experts": [
     {
      "label": "Everything model",
-     "p": 0.4561,
+     "p": 0.4581,
      "trust": 0.508,
      "why": "nothing stands out, stays near the market"
     },
     {
      "label": "Recent form",
-     "p": 0.4557,
+     "p": 0.4577,
      "trust": 0.6032,
      "why": "Points allowed, last 5 games -4.8 \u2192 PIT; Point margin, last 8 games -2.4 \u2192 HOU"
     },
     {
      "label": "Weather",
-     "p": 0.4966,
+     "p": 0.4986,
      "trust": 0.0,
      "why": "Rain during the game (mm) +2.2 \u2192 PIT; Wind (mph) +16 \u2192 HOU"
     },
     {
      "label": "Rest and schedule",
-     "p": 0.4869,
+     "p": 0.489,
      "trust": 0.0,
      "why": "Night game +1.0 \u2192 PIT"
     }
    ],
    "moneyline": {
-    "p": 0.456,
+    "p": 0.458,
     "pick": "HOU",
     "flag": "low",
     "line": -1.5,
-    "market": 0.4553,
+    "market": 0.4573,
     "kalshi": 0.455
    },
    "spread": {
@@ -855,7 +855,7 @@
    "kickoff": "2026-12-08T01:15:00Z",
    "home": "SEA",
    "away": "DAL",
-   "made_at": "2026-12-06T02:19:34Z",
+   "made_at": "2026-12-06T03:17:42Z",
    "frozen": false,
    "journal": "journal/2026/week-13/DAL-at-SEA.md",
    "moves": {

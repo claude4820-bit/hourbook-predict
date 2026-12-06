@@ -1,6 +1,6 @@
 # MIA at DEN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sat Dec 5, 9:19 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sat Dec 5, 10:17 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,13 +10,13 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance DEN wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 92% | Elo rating gap (with home edge) +3.5 → DEN; Elo margin minus the spread -2.4 → DEN |
+| Power ratings | 0.00 | 93% | Elo rating gap (with home edge) +3.5 → DEN; Elo margin minus the spread -2.4 → DEN |
 | Recent form | 0.60 | 93% | Win rate, last 5 games +0.80 → DEN; Point margin this season +9.8 → MIA |
 | Beating the line | 0.00 | 91% | Covered the spread, last 8 games +0.19 → MIA |
 | Head to head | 0.00 | 90% | Head-to-head margin, last 5 meetings -13 → MIA; Head-to-head totals vs line, last 5 meetings +10 → MIA |
 | Rest and schedule | 0.00 | 91% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 93% | Visiting Denver or Mexico City +1.0 → DEN; Natural grass +1.0 → MIA |
-| Weather | 0.00 | 91% | Wind (mph) +3.6 → DEN; Freezing (32 F or colder, outdoors) +1.0 → MIA |
+| Weather | 0.00 | 92% | Wind (mph) +3.6 → DEN; Freezing (32 F or colder, outdoors) +1.0 → MIA |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 92% | QB starts so far (home minus away) +2.5 → DEN; Coach's games with the team (home minus away) +1.7 → DEN |
 | Everything model | 0.51 | 93% | Win rate, last 5 games +0.80 → DEN; Point margin this season +9.8 → MIA |
