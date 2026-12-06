@@ -1,6 +1,6 @@
 # CIN at CLE, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 10:17 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 10:27 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
