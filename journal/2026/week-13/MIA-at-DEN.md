@@ -1,6 +1,6 @@
 # MIA at DEN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 4:06 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 5:04 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,7 +10,7 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance DEN wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 93% | Elo rating gap (with home edge) +3.5 → DEN; Elo margin minus the spread -2.4 → DEN |
+| Power ratings | 0.00 | 93% | Elo rating gap (with home edge) +3.5 → DEN; Elo margin minus the spread -3.4 → DEN |
 | Recent form | 0.60 | 93% | Win rate, last 5 games +0.80 → DEN; Point margin this season +9.8 → MIA |
 | Beating the line | 0.00 | 91% | Covered the spread, last 8 games +0.19 → MIA |
 | Head to head | 0.00 | 91% | Head-to-head margin, last 5 meetings -13 → MIA; Head-to-head totals vs line, last 5 meetings +10 → MIA |
@@ -25,13 +25,13 @@ Low confidence: within 3% of the market.
 
 ## Against the spread
 
-Line: DEN -16.5, a coin flip by design.
-Brain: DEN covers 50%, pick **MIA +16.5**.
+Line: DEN -17.5, a coin flip by design.
+Brain: DEN covers 50%, pick **MIA +17.5**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance DEN covers | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 49% | Elo rating gap (with home edge) +3.5 → MIA; Elo margin minus the spread -2.4 → MIA |
+| Power ratings | 0.00 | 48% | Elo rating gap (with home edge) +3.5 → MIA; Elo margin minus the spread -3.4 → MIA |
 | Recent form | 0.74 | 49% | Points scored, last 5 games +11 → DEN; Point margin this season +9.8 → MIA |
 | Beating the line | 0.00 | 48% | Covered the spread, last 8 games +0.19 → MIA |
 | Head to head | 0.00 | 48% | Head-to-head totals vs line, last 5 meetings +10 → MIA; Head-to-head margin, last 5 meetings -13 → MIA |
