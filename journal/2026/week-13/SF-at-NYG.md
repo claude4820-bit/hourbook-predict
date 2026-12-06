@@ -1,37 +1,37 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 7:23 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 8:21 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
 Market: NYG 25%, Kalshi NYG 24%.
-Brain: NYG 27%, pick **SF**, and it likes NYG more than the market does. First call was 30%.
+Brain: NYG 26%, pick **SF**, and it likes NYG more than the market does. First call was 30%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NYG wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 23% | Elo rating gap (with home edge) -1.2 → SF; Elo margin minus the spread +2.0 → SF |
+| Power ratings | 0.00 | 23% | Elo rating gap (with home edge) -1.2 → SF; Elo margin minus the spread +2.5 → SF |
 | Recent form | 0.60 | 26% | Point margin this season -8.8 → NYG; Point margin, last 8 games -5.0 → SF |
 | Beating the line | 0.00 | 25% | Covered the spread, last 8 games -0.12 → NYG |
-| Head to head | 0.00 | 24% | Head-to-head margin, last 5 meetings -12 → SF; Head-to-head covers, last 5 meetings -0.30 → NYG |
+| Head to head | 0.00 | 23% | Head-to-head margin, last 5 meetings -12 → SF; Head-to-head covers, last 5 meetings -0.30 → NYG |
 | Rest and schedule | 0.00 | 25% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 23% | West coast team in an early East game +1.0 → SF; Time zones traveled (away minus home) +3.0 → SF |
+| Venue and travel | 0.00 | 22% | West coast team in an early East game +1.0 → SF; Time zones traveled (away minus home) +3.0 → SF |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 24% | New starting QB (away minus home) +1.0 → NYG; Coach's games with the team (home minus away) -2.7 → SF |
 | Everything model | 0.51 | 26% | Point margin this season -8.8 → NYG |
 | Kalshi price | 0.00 | 24% | Kalshi has the home team at 24% |
-| Line movement | 0.00 | 22% | Line moved from 28% to 25% for the home team |
+| Line movement | 0.00 | 21% | Line moved from 28% to 25% for the home team |
 
 ## Against the spread
 
-Line: NYG +7, a coin flip by design.
-Brain: NYG covers 51%, pick **NYG +7**.
+Line: NYG +7.5, a coin flip by design.
+Brain: NYG covers 51%, pick **NYG +7.5**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NYG covers | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 51% | Elo rating gap (with home edge) -1.2 → NYG; Elo margin minus the spread +2.0 → NYG |
+| Power ratings | 0.00 | 51% | Elo rating gap (with home edge) -1.2 → NYG; Elo margin minus the spread +2.5 → NYG |
 | Recent form | 0.74 | 52% | Point margin this season -8.8 → NYG; Points scored, last 5 games -7.0 → SF |
 | Beating the line | 0.00 | 51% | Covered the spread, last 8 games -0.12 → NYG |
 | Head to head | 0.00 | 49% | Head-to-head margin, last 5 meetings -12 → SF; Head-to-head covers, last 5 meetings -0.30 → NYG |
@@ -44,8 +44,8 @@ Low confidence: within 3% of the market.
 
 ## Over or under
 
-Line: 46.5 points, a coin flip by design.
-Weather and injuries model: over 47%, pick **under 46.5**. First call was 46%.
+Line: 47.5 points, a coin flip by design.
+Weather and injuries model: over 47%, pick **under 47.5**. First call was 46%.
 Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
