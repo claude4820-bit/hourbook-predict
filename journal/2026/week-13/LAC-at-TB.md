@@ -1,6 +1,6 @@
 # LAC at TB, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 7:59 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 8:53 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -14,7 +14,7 @@ Low confidence: within 3% of the market.
 | Recent form | 0.60 | 72% | Point margin this season +11 → LAC; Point margin, last 8 games +13 → TB |
 | Beating the line | 0.00 | 71% | Covered the spread, last 8 games +0.38 → LAC; Beat the spread by, last 5 games +14 → TB |
 | Head to head | 0.00 | 71% | Head-to-head margin, last 5 meetings +6.0 → TB; Head-to-head totals vs line, last 5 meetings +14 → LAC |
-| Rest and schedule | 0.00 | 72% | nothing stands out, stays near the market |
+| Rest and schedule | 0.00 | 71% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 65% | West coast team in an early East game +1.0 → LAC; Natural grass +1.0 → LAC |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
@@ -25,8 +25,8 @@ Low confidence: within 3% of the market.
 
 ## Against the spread
 
-Line: TB -5.5, a coin flip by design.
-Brain: TB covers 51%, pick **TB -5.5**.
+Line: TB -6, a coin flip by design.
+Brain: TB covers 51%, pick **TB -6**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance TB covers | Why |

@@ -1,6 +1,6 @@
 # BUF at NE, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 7:59 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 8:53 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,7 +11,7 @@ Low confidence: within 3% of the market.
 | Expert | Trust | Chance NE wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 19% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
-| Recent form | 0.60 | 18% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
+| Recent form | 0.60 | 19% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
 | Beating the line | 0.00 | 21% | Beat the spread by, last 5 games -15 → BUF; Covered the spread, last 8 games -0.31 → NE |
 | Head to head | 0.00 | 20% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head margin, last 5 meetings +1.2 → NE |
 | Rest and schedule | 0.00 | 20% | Division rivals +1.0 → BUF |

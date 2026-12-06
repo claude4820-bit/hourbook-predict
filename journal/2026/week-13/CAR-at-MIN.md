@@ -1,11 +1,11 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 7:59 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 8:53 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
 Market: MIN 74%, Kalshi MIN 74%.
-Brain: MIN 72%, pick **MIN**, and it likes CAR more than the market does. First call was 71%.
+Brain: MIN 72%, pick **MIN**, and it likes CAR more than the market does.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance MIN wins | Why |
