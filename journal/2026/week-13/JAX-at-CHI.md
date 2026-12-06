@@ -1,6 +1,6 @@
 # JAX at CHI, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 8:21 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 9:19 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -52,7 +52,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 |---|---:|---:|---|
 | Weather and injuries model (makes the call) | 1.00 | 44% | Weather 49 F, wind 16 mph → under; Scoring ratings expect 50 recently and 50 over the longer run, against a line of 43.5 → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 45% | Starting QBs: JAX: Trevor Lawrence expected to start; CHI: Caleb Williams expected to start |
-| Brain (the old way, for the record) | 0.00 | 50% | the blend of the experts below |
+| Brain (the old way, for the record) | 0.00 | 49% | the blend of the experts below |
 | Recent form | 0.37 | 50% | Point margin, last 8 games -7.2 → under; Point margin this season -6.2 → over |
 | Scoring trends | 0.00 | 49% | Both teams' recent game totals minus this line +8.2 → under; Both teams' recent totals vs their lines +4.4 → under |
 | Head to head | 0.00 | 52% | Head-to-head margin, last 5 meetings +19 → over; Head-to-head wins, last 5 meetings +0.30 → under |
