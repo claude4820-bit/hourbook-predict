@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-06T22:02:16Z",
+ "generated": "2026-12-06T22:40:18Z",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -812,7 +812,7 @@
    "kickoff": "2026-12-07T01:20:00Z",
    "home": "PIT",
    "away": "HOU",
-   "made_at": "2026-12-06T22:02:16Z",
+   "made_at": "2026-12-06T22:40:18Z",
    "frozen": false,
    "journal": "journal/2026/week-13/HOU-at-PIT.md",
    "moves": {
@@ -843,10 +843,10 @@
      "why": "Night game +1.0 \u2192 PIT"
     },
     {
-     "label": "Weather",
-     "p": 0.4754,
+     "label": "Power ratings",
+     "p": 0.4472,
      "trust": 0.0,
-     "why": "Rain during the game (mm) +1.7 \u2192 PIT; Wind (mph) +18 \u2192 HOU"
+     "why": "Elo margin minus the spread +5.8 \u2192 HOU; Elo rating gap (with home edge) +0.83 \u2192 PIT"
     }
    ],
    "moneyline": {
@@ -864,7 +864,7 @@
     "line": -2.5
    },
    "totals": {
-    "p": 0.4507,
+    "p": 0.4431,
     "pick": "under 36.5",
     "flag": "confident",
     "line": 36.5
@@ -876,7 +876,7 @@
    "kickoff": "2026-12-08T01:15:00Z",
    "home": "SEA",
    "away": "DAL",
-   "made_at": "2026-12-06T22:02:16Z",
+   "made_at": "2026-12-06T22:40:18Z",
    "frozen": false,
    "journal": "journal/2026/week-13/DAL-at-SEA.md",
    "moves": {
@@ -907,10 +907,10 @@
      "why": "Night game +1.0 \u2192 SEA"
     },
     {
-     "label": "Head to head",
-     "p": 0.7127,
+     "label": "Venue and travel",
+     "p": 0.7596,
      "trust": 0.0,
-     "why": "Head-to-head covers, last 5 meetings +0.50 \u2192 DAL; Head-to-head margin, last 5 meetings +3.8 \u2192 SEA"
+     "why": "Time zones traveled (away minus home) +2.0 \u2192 DAL"
     }
    ],
    "moneyline": {
@@ -929,7 +929,7 @@
     "line": 7.0
    },
    "totals": {
-    "p": 0.4666,
+    "p": 0.4667,
     "pick": "under 51.5",
     "flag": "confident",
     "line": 51.5
