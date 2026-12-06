@@ -1,27 +1,27 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 11:51 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 12:49 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
 Market: SEA 74%, Kalshi SEA 73%.
-Brain: SEA 76%, pick **SEA**, and it likes SEA more than the market does. First call was 73%.
+Brain: SEA 75%, pick **SEA**, and it likes SEA more than the market does. First call was 73%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance SEA wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 75% | Elo rating gap (with home edge) +2.3 → SEA; Elo margin minus the spread +2.4 → DAL |
-| Recent form | 0.60 | 76% | Win rate, last 5 games +0.20 → SEA; Points allowed, last 5 games -20 → SEA |
-| Beating the line | 0.00 | 74% | Covered the spread, last 8 games +0.19 → DAL |
-| Head to head | 0.00 | 72% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head margin, last 5 meetings +3.8 → SEA |
-| Rest and schedule | 0.00 | 77% | Night game +1.0 → SEA |
+| Recent form | 0.60 | 75% | Win rate, last 5 games +0.20 → SEA; Points allowed, last 5 games -20 → SEA |
+| Beating the line | 0.00 | 73% | Covered the spread, last 8 games +0.19 → DAL |
+| Head to head | 0.00 | 71% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head margin, last 5 meetings +3.8 → SEA |
+| Rest and schedule | 0.00 | 76% | Night game +1.0 → SEA |
 | Venue and travel | 0.00 | 76% | Time zones traveled (away minus home) +2.0 → DAL |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) -0.45 → DAL |
 | Everything model | 0.51 | 75% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
 | Kalshi price | 0.00 | 73% | Kalshi has the home team at 73% |
-| Line movement | 0.00 | 76% | Line moved from 72% to 74% for the home team |
+| Line movement | 0.00 | 75% | Line moved from 72% to 74% for the home team |
 
 ## Against the spread
 
