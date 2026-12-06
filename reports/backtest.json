@@ -400,8 +400,8 @@
       "2026": {
        "n": 180,
        "acc": 0.6167,
-       "brier": 0.243,
-       "logloss": 0.679
+       "brier": 0.2429,
+       "logloss": 0.6789
       }
      }
     },
@@ -447,15 +447,15 @@
     },
     {
      "band": "55-60%",
-     "n": 220,
+     "n": 219,
      "expected": 0.57,
-     "hit": 0.55
+     "hit": 0.548
     },
     {
      "band": "60-70%",
-     "n": 21,
+     "n": 22,
      "expected": 0.61,
-     "hit": 0.619
+     "hit": 0.636
     }
    ],
    "ai_picks": {
@@ -471,10 +471,10 @@
     "hit": 0.556
    },
    "ai_picks_60": {
-    "n": 21,
-    "won": 13,
+    "n": 22,
+    "won": 14,
     "lost": 8,
-    "hit": 0.619
+    "hit": 0.6364
    }
   },
   "props": {
@@ -516,7 +516,7 @@
        "n": 355,
        "acc": 0.5831,
        "brier": 0.2477,
-       "logloss": 0.6886
+       "logloss": 0.6885
       }
      }
     },
@@ -618,7 +618,7 @@
   "hourbook_-140": 0.5833
  },
  "meta": {
-  "generated": "2026-12-04T20:17:28Z",
+  "generated": "2026-12-06T18:48:05Z",
   "variables_version": "f843dc1d4d",
   "data_through": "2026-12-03",
   "train_from": 2010,
@@ -629,7 +629,7 @@
   "test_from": 2023,
   "test_through": "2026 week 13",
   "variables_total": 64,
-  "weather_archive": 3278
+  "weather_archive": 3281
  },
  "screens": {
   "moneyline": {

@@ -1,6 +1,6 @@
 # Backtest: Hourbook football model
 
-Data through 2026-12-03. Variables version `f843dc1d4d` (64 variables in hbpredict/variables.py). Generated 2026-12-04T20:17:28Z.
+Data through 2026-12-03. Variables version `f843dc1d4d` (64 variables in hbpredict/variables.py). Generated 2026-12-06T18:48:05Z.
 
 How it was tested: variables were chosen on the 2015-2022 seasons only. Then, from 2023 week 1 to 2026 week 13, the model was refit every week on games played before that week and predicted that week's games. Nothing from the test weeks was used to build it.
 
@@ -35,7 +35,7 @@ These are close to coin flips by design. Breaking even needs 52.4% at the usual 
 | Bet | Kept variables | All picks | Picks at 55%+ | Picks at 60%+ |
 |---|---|---|---|---|
 | Spread (cover) | Point margin this season, Head-to-head margin, last 5 meetings | 505-504 (50.0%) | 17-18 (48.6%) | – |
-| Total points (over/under) | Wind (mph), Indoors (dome or closed roof), Windy (15 mph or more) | 556-472 (54.1%) | 134-107 (55.6%) | 13-8 (61.9%) |
+| Total points (over/under) | Wind (mph), Indoors (dome or closed roof), Windy (15 mph or more) | 556-472 (54.1%) | 134-107 (55.6%) | 14-8 (63.6%) |
 | Team total points (prop) | Wind (mph), Opponent has a new starting QB | 1090-956 (53.3%) | 84-84 (50.0%) | 2-0 (100.0%) |
 
 ## Parlays (each week, the AI's most confident moneyline picks)

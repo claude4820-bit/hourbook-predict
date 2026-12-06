@@ -1,6 +1,6 @@
 # MIA at DEN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 12:49 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 1:48 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 91% | Head-to-head margin, last 5 meetings -13 → MIA; Head-to-head totals vs line, last 5 meetings +10 → MIA |
 | Rest and schedule | 0.00 | 92% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 93% | Visiting Denver or Mexico City +1.0 → DEN; Natural grass +1.0 → MIA |
-| Weather | 0.00 | 92% | Wind (mph) +4.0 → DEN; Temperature at kickoff (F) +35 → DEN |
+| Weather | 0.00 | 92% | Wind (mph) +3.8 → DEN; Temperature at kickoff (F) +34 → DEN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 92% | QB starts so far (home minus away) +2.5 → DEN; Coach's games with the team (home minus away) +1.7 → DEN |
 | Everything model | 0.51 | 93% | Win rate, last 5 games +0.80 → DEN; Point margin this season +9.8 → MIA |
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 48% | Head-to-head totals vs line, last 5 meetings +10 → MIA; Head-to-head margin, last 5 meetings -13 → MIA |
 | Rest and schedule | 0.00 | 52% | Late in the season (week 13+) +1.0 → DEN; Rest days (home minus away) +2.0 → DEN |
 | Venue and travel | 0.00 | 52% | Visiting Denver or Mexico City +1.0 → DEN; Natural grass +1.0 → MIA |
-| Weather | 0.00 | 52% | Wind (mph) +4.0 → DEN |
+| Weather | 0.00 | 52% | Wind (mph) +3.8 → DEN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 51% | Coach's games with the team (home minus away) +1.7 → DEN; QB starts so far (home minus away) +2.5 → DEN |
 | Everything model | 0.00 | 47% | Point margin this season +9.8 → MIA; Head-to-head margin, last 5 meetings -13 → MIA |
@@ -45,7 +45,7 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 36.5 points, a coin flip by design.
-Weather and injuries model: over 50%, pick **under 36.5**. First call was 52%.
+Weather and injuries model: over 50%, pick **over 36.5**. First call was 52%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
@@ -58,10 +58,10 @@ Low confidence: within 3% of the line.
 | Head to head | 0.00 | 46% | Head-to-head margin, last 5 meetings -13 → under; Head-to-head totals vs line, last 5 meetings +10 → under |
 | Rest and schedule | 0.00 | 53% | Rest days (home minus away) +2.0 → over; Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 52% | Visiting Denver or Mexico City +1.0 → over; Natural grass +1.0 → under |
-| Weather | 0.11 | 57% | Wind (mph) +4.0 → over; Temperature at kickoff (F) +35 → under |
+| Weather | 0.11 | 57% | Wind (mph) +3.8 → over; Temperature at kickoff (F) +34 → under |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 51% | Coach's games with the team (home minus away) +1.7 → over |
-| Everything model | 0.54 | 56% | Wind (mph) +4.0 → over |
+| Everything model | 0.54 | 56% | Wind (mph) +3.8 → over |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

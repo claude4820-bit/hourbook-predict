@@ -1,10 +1,10 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 12:49 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 1:48 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: MIN 73%, Kalshi MIN 74%.
+Market: MIN 73%, Kalshi MIN 72%.
 Brain: MIN 71%, pick **MIN**, and it likes CAR more than the market does.
 Low confidence: within 3% of the market.
 
@@ -20,7 +20,7 @@ Low confidence: within 3% of the market.
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) +1.2 → MIN |
 | Everything model | 0.51 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
-| Kalshi price | 0.00 | 74% | Kalshi has the home team at 74% |
+| Kalshi price | 0.00 | 72% | Kalshi has the home team at 72% |
 | Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
 ## Against the spread
