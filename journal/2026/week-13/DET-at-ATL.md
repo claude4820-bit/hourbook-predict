@@ -1,6 +1,6 @@
 # DET at ATL, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 8:53 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 8:57 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 29% | Head-to-head covers, last 5 meetings -0.10 → ATL; Head-to-head totals vs line, last 5 meetings -6.8 → ATL |
 | Rest and schedule | 0.00 | 29% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 32% | nothing stands out, stays near the market |
-| Weather | 0.00 | 26% | Wind (mph) +14 → DET; Temperature at kickoff (F) +69 → DET |
+| Weather | 0.00 | 26% | Wind (mph) +14 → DET; Temperature at kickoff (F) +68 → DET |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 27% | QB starts so far (home minus away) -2.1 → DET; Coach's games with the team (home minus away) -2.1 → DET |
 | Everything model | 0.51 | 26% | Win rate, last 5 games -0.60 → DET; Point margin this season -12 → ATL |
@@ -50,18 +50,18 @@ Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 47% | Weather 69 F, wind 14 mph → under; Scoring ratings expect 52 recently and 53 over the longer run, against a line of 53.5 → under |
-| Weather, injuries and starting QB (trial) | 0.00 | 48% | Starting QBs: DET: Jared Goff expected to start; ATL: Michael Penix Jr. expected to start |
-| Brain (the old way, for the record) | 0.00 | 44% | the blend of the experts below |
+| Weather and injuries model (makes the call) | 1.00 | 47% | Weather 68 F, wind 14 mph → under; Scoring ratings expect 52 recently and 53 over the longer run, against a line of 53.5 → under |
+| Weather, injuries and starting QB (trial) | 0.00 | 47% | Starting QBs: DET: Jared Goff expected to start; ATL: Michael Penix Jr. expected to start |
+| Brain (the old way, for the record) | 0.00 | 43% | the blend of the experts below |
 | Recent form | 0.37 | 48% | Point margin, last 8 games -15 → under; Point margin this season -12 → over |
 | Scoring trends | 0.00 | 52% | Both teams' recent game totals minus this line -9.6 → over; Both teams' recent totals vs their lines -4.6 → over |
 | Head to head | 0.00 | 51% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head totals vs line, last 5 meetings -6.8 → over |
 | Rest and schedule | 0.00 | 49% | Rest days (home minus away) -3.0 → under; Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 51% | nothing stands out, stays near the market |
-| Weather | 0.11 | 46% | Wind (mph) +14 → under; Temperature at kickoff (F) +69 → over |
+| Weather | 0.11 | 45% | Wind (mph) +14 → under; Temperature at kickoff (F) +68 → over |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 50% | Coach's games with the team (home minus away) -2.1 → under |
-| Everything model | 0.54 | 41% | Wind (mph) +14 → under |
+| Everything model | 0.54 | 40% | Wind (mph) +14 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
