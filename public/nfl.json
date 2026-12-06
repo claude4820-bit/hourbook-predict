@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-06T21:42:20Z",
+ "generated": "2026-12-06T22:02:16Z",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -812,7 +812,7 @@
    "kickoff": "2026-12-07T01:20:00Z",
    "home": "PIT",
    "away": "HOU",
-   "made_at": "2026-12-06T21:42:20Z",
+   "made_at": "2026-12-06T22:02:16Z",
    "frozen": false,
    "journal": "journal/2026/week-13/HOU-at-PIT.md",
    "moves": {
@@ -837,16 +837,16 @@
      "why": "Points allowed, last 5 games -4.8 \u2192 PIT; Point margin, last 8 games -2.4 \u2192 HOU"
     },
     {
-     "label": "Weather",
-     "p": 0.4952,
-     "trust": 0.0,
-     "why": "Rain during the game (mm) +2.2 \u2192 PIT; Wind (mph) +17 \u2192 HOU"
-    },
-    {
      "label": "Rest and schedule",
      "p": 0.4885,
      "trust": 0.0,
      "why": "Night game +1.0 \u2192 PIT"
+    },
+    {
+     "label": "Weather",
+     "p": 0.4754,
+     "trust": 0.0,
+     "why": "Rain during the game (mm) +1.7 \u2192 PIT; Wind (mph) +18 \u2192 HOU"
     }
    ],
    "moneyline": {
@@ -864,7 +864,7 @@
     "line": -2.5
    },
    "totals": {
-    "p": 0.4536,
+    "p": 0.4507,
     "pick": "under 36.5",
     "flag": "confident",
     "line": 36.5
@@ -876,7 +876,7 @@
    "kickoff": "2026-12-08T01:15:00Z",
    "home": "SEA",
    "away": "DAL",
-   "made_at": "2026-12-06T21:42:20Z",
+   "made_at": "2026-12-06T22:02:16Z",
    "frozen": false,
    "journal": "journal/2026/week-13/DAL-at-SEA.md",
    "moves": {
@@ -929,7 +929,7 @@
     "line": 7.0
    },
    "totals": {
-    "p": 0.4667,
+    "p": 0.4666,
     "pick": "under 51.5",
     "flag": "confident",
     "line": 51.5
