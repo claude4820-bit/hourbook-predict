@@ -1,32 +1,32 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 1:48 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 2:45 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: MIN 73%, Kalshi MIN 72%.
-Brain: MIN 71%, pick **MIN**, and it likes CAR more than the market does.
+Market: MIN 72%, Kalshi MIN 72%.
+Brain: MIN 70%, pick **MIN**, and it likes CAR more than the market does. First call was 71%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance MIN wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 74% | Elo rating gap (with home edge) +1.7 → MIN |
-| Recent form | 0.60 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
-| Beating the line | 0.00 | 73% | Covered the spread, last 8 games -0.12 → MIN; Beat the spread by, last 5 games -4.9 → CAR |
-| Head to head | 0.00 | 74% | Head-to-head margin, last 5 meetings +4.0 → MIN; Head-to-head covers, last 5 meetings +0.10 → CAR |
-| Rest and schedule | 0.00 | 73% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 72% | Indoors (dome or closed roof) +1.0 → CAR |
+| Power ratings | 0.00 | 73% | Elo rating gap (with home edge) +1.7 → MIN |
+| Recent form | 0.60 | 70% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
+| Beating the line | 0.00 | 72% | Covered the spread, last 8 games -0.12 → MIN; Beat the spread by, last 5 games -4.9 → CAR |
+| Head to head | 0.00 | 72% | Head-to-head margin, last 5 meetings +4.0 → MIN; Head-to-head covers, last 5 meetings +0.10 → CAR |
+| Rest and schedule | 0.00 | 72% | nothing stands out, stays near the market |
+| Venue and travel | 0.00 | 71% | Indoors (dome or closed roof) +1.0 → CAR |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) +1.2 → MIN |
-| Everything model | 0.51 | 71% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
+| Quarterbacks and coaches | 0.00 | 73% | QB starts so far (home minus away) +1.2 → MIN |
+| Everything model | 0.51 | 70% | Win rate, last 5 games -0.20 → CAR; Point margin this season +3.3 → CAR |
 | Kalshi price | 0.00 | 72% | Kalshi has the home team at 72% |
-| Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
+| Line movement | 0.00 | 70% | Line moved from 73% to 72% for the home team |
 
 ## Against the spread
 
-Line: MIN -7, a coin flip by design.
-Brain: MIN covers 49%, pick **CAR +7**.
+Line: MIN -6.5, a coin flip by design.
+Brain: MIN covers 49%, pick **CAR +6.5**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance MIN covers | Why |

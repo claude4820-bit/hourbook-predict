@@ -1,6 +1,6 @@
 # Live record
 
-Built 2026-12-06T18:48:05Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
+Built 2026-12-06T19:45:57Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
 
 ## Calls waiting for a result
 
@@ -16,10 +16,10 @@ The latest call for each game, saved before kickoff and frozen at kickoff. Bold 
 | SF at NYG | Sun Dec 6, 1:00 PM | SF (73%) | NYG +7 (51%) | **under 47.5 (53%)** | Thu Dec 3, 4:18 AM |
 | WAS at TEN | Sun Dec 6, 1:00 PM | **WAS (71%)** | WAS -3.5 (51%) | under 41.5 (52%) | Thu Dec 3, 4:18 AM |
 | MIA at DEN | Sun Dec 6, 4:05 PM | DEN (93%) | MIA +16.5 (50%) | over 36.5 (50%) | Thu Dec 3, 4:18 AM |
-| PHI at ARI | Sun Dec 6, 4:05 PM | PHI (66%) | ARI +3.5 (51%) | over 38.5 (52%) | Thu Dec 3, 4:18 AM |
+| PHI at ARI | Sun Dec 6, 4:05 PM | PHI (66%) | ARI +3.5 (51%) | over 38.5 (51%) | Thu Dec 3, 4:18 AM |
 | BUF at NE | Sun Dec 6, 4:25 PM | BUF (81%) | BUF -8.5 (52%) | under 44.5 (50%) | Thu Dec 3, 4:18 AM |
-| CAR at MIN | Sun Dec 6, 4:25 PM | MIN (71%) | CAR +7 (51%) | over 44.5 (53%) | Thu Dec 3, 4:18 AM |
-| HOU at PIT | Sun Dec 6, 8:20 PM | HOU (54%) | HOU -2.5 (50%) | **under 36.5 (55%)** | Thu Dec 3, 4:18 AM |
+| CAR at MIN | Sun Dec 6, 4:25 PM | MIN (70%) | CAR +6.5 (51%) | over 44.5 (53%) | Thu Dec 3, 4:18 AM |
+| HOU at PIT | Sun Dec 6, 8:20 PM | HOU (54%) | HOU -2.5 (50%) | **under 36.5 (57%)** | Thu Dec 3, 4:18 AM |
 | DAL at SEA | Mon Dec 7, 8:15 PM | SEA (75%) | SEA -7 (51%) | under 51.5 (53%) | Thu Dec 3, 4:18 AM |
 
 ## Who wins

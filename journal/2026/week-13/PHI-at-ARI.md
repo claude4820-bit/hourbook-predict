@@ -1,6 +1,6 @@
 # PHI at ARI, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 1:48 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 2:45 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -45,12 +45,12 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 38.5 points, a coin flip by design.
-Weather and injuries model: over 52%, pick **over 38.5**. First call was 50%.
+Weather and injuries model: over 51%, pick **over 38.5**. First call was 50%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 52% | Scoring ratings expect 42 recently and 43 over the longer run, against a line of 38.5 → over; Injuries: about 4.3 full-time players out on offense (a starting QB counts 3) and 0.8 on defense → over |
+| Weather and injuries model (makes the call) | 1.00 | 51% | Scoring ratings expect 42 recently and 43 over the longer run, against a line of 38.5 → over; Injuries: about 4.3 full-time players out on offense (a starting QB counts 3) and 0.8 on defense → over |
 | Weather, injuries and starting QB (trial) | 0.00 | 52% | Starting QBs: PHI: Joe Milton III expected to start; ARI: Josh Johnson expected to start |
 | Brain (the old way, for the record) | 0.00 | 47% | the blend of the experts below |
 | Recent form | 0.37 | 49% | Point margin, last 8 games -7.1 → under; Point margin this season -5.6 → over |
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 42% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 53% | Wind (mph) +5.7 → over |
+| Everything model | 0.54 | 53% | Wind (mph) +5.9 → over |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
