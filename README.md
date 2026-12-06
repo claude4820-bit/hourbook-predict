@@ -13,6 +13,7 @@ spends money. It runs free on GitHub Actions and publishes one small file that H
 | `method.json` | How over/under is called: `weather_injuries` (default) or `brain` (the old way). |
 | `reports/METHODS.md` | The overnight bake-off: every method and data source replayed against the closing line, and what won. |
 | `reports/FINDINGS.md` | A one-page, plain-English summary of what was tested, what works and what the live record will show. |
+| `reports/FADE_PUBLIC.md` | Betting against the public: two NFL seasons of fading favourites, popular teams, overs and parlays, team by team, with the margin and chance checks. |
 | `reports/totals_model.json` | The weather and injuries model's replay record since 2023, against the line and the brain. |
 | `journal/<season>/week-NN/AWAY-at-HOME.md` | One page per asked game: every expert's call and reason, the brain's pick, and the result. |
 | `reports/REVIEW.md` | The weekly review: each expert's scoreboard against the market, its trust now and 8 weeks ago, and proposed new experts. |
