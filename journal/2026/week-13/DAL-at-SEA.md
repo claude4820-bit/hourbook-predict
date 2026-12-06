@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 1:12 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 2:10 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -45,13 +45,13 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 51.5 points, a coin flip by design.
-Weather and injuries model: over 45%, pick **under 51.5**. First call was 47%.
-Confident: the weather and injuries model is at least 3% away from the line.
+Weather and injuries model: over 47%, pick **under 51.5**.
+Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 45% | Weather 50 F, wind 11 mph → under; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
-| Weather, injuries and starting QB (trial) | 0.00 | 45% | Starting QBs: DAL: Dak Prescott expected to start; SEA: Sam Darnold expected to start |
+| Weather and injuries model (makes the call) | 1.00 | 47% | Weather 50 F, wind 11 mph → under; Scoring ratings expect 53 recently and 54 over the longer run, against a line of 51.5 → under |
+| Weather, injuries and starting QB (trial) | 0.00 | 47% | Starting QBs: DAL: Dak Prescott expected to start; SEA: Sam Darnold expected to start |
 | Brain (the old way, for the record) | 0.00 | 47% | the blend of the experts below |
 | Recent form | 0.37 | 47% | Points allowed, last 5 games -20 → under; Points scored, last 5 games -19 → under |
 | Scoring trends | 0.00 | 50% | Both teams' recent totals vs their lines +4.5 → under |

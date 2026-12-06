@@ -1,6 +1,6 @@
 # PHI at ARI, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 1:12 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 2:10 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -45,14 +45,14 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 37.5 points, a coin flip by design.
-Weather and injuries model: over 52%, pick **over 37.5**. First call was 50%.
+Weather and injuries model: over 51%, pick **over 37.5**. First call was 50%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 52% | Scoring ratings expect 42 recently and 43 over the longer run, against a line of 37.5 → over; Injuries: about 4.3 full-time players out on offense (a starting QB counts 3) and 0.8 on defense → over |
-| Weather, injuries and starting QB (trial) | 0.00 | 53% | Starting QBs: PHI: Joe Milton III expected to start; ARI: Josh Johnson expected to start |
-| Brain (the old way, for the record) | 0.00 | 48% | the blend of the experts below |
+| Weather and injuries model (makes the call) | 1.00 | 51% | Scoring ratings expect 42 recently and 43 over the longer run, against a line of 37.5 → over; Injuries: about 4.3 full-time players out on offense (a starting QB counts 3) and 0.8 on defense → over |
+| Weather, injuries and starting QB (trial) | 0.00 | 52% | Starting QBs: PHI: Joe Milton III expected to start; ARI: Josh Johnson expected to start |
+| Brain (the old way, for the record) | 0.00 | 46% | the blend of the experts below |
 | Recent form | 0.37 | 49% | Point margin, last 8 games -7.1 → under; Point margin this season -5.6 → over |
 | Scoring trends | 0.00 | 48% | Both teams' points allowed, last 5 +18 → under; Both teams' recent game totals minus this line +7.1 → under |
 | Head to head | 0.00 | 50% | Head-to-head covers, last 5 meetings +0.30 → over; Head-to-head wins, last 5 meetings +0.10 → under |
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 42% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 54% | Wind (mph) +5.0 → over |
+| Everything model | 0.54 | 51% | Wind (mph) +7.0 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
