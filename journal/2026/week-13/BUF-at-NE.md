@@ -1,20 +1,20 @@
 # BUF at NE, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 12:13 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 1:12 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
 Market: NE 21%, Kalshi NE 20%.
-Brain: NE 18%, pick **BUF**, and it likes BUF more than the market does. First call was 17%.
+Brain: NE 19%, pick **BUF**, and it likes BUF more than the market does. First call was 17%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NE wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 19% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
+| Power ratings | 0.00 | 20% | Elo rating gap (with home edge) -1.00 → BUF; Elo margin minus the spread +4.5 → BUF |
 | Recent form | 0.60 | 19% | Win rate, last 5 games -0.60 → BUF; Point margin this season -9.5 → NE |
 | Beating the line | 0.00 | 21% | Beat the spread by, last 5 games -15 → BUF; Covered the spread, last 8 games -0.31 → NE |
 | Head to head | 0.00 | 20% | Head-to-head covers, last 5 meetings +0.30 → BUF; Head-to-head margin, last 5 meetings +1.2 → NE |
-| Rest and schedule | 0.00 | 20% | Division rivals +1.0 → BUF |
+| Rest and schedule | 0.00 | 21% | Division rivals +1.0 → BUF |
 | Venue and travel | 0.00 | 24% | nothing stands out, stays near the market |
 | Weather | 0.00 | 22% | Wind (mph) +6.8 → NE; Temperature at kickoff (F) +40 → NE |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
@@ -45,12 +45,12 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 44.5 points, a coin flip by design.
-Weather and injuries model: over 50%, pick **under 44.5**. First call was 47%.
+Weather and injuries model: over 49%, pick **under 44.5**. First call was 47%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 50% | Injuries: about 3.0 full-time players out on offense (a starting QB counts 3) and 1.3 on defense → over; Weather 40 F, wind 7 mph → under |
+| Weather and injuries model (makes the call) | 1.00 | 49% | Injuries: about 3.0 full-time players out on offense (a starting QB counts 3) and 1.3 on defense → over; Weather 40 F, wind 7 mph → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 46% | Starting QBs: BUF: Josh Allen expected to start; NE: Drake Maye is listed Out and the depth chart has Tommy DeVito first → under |
 | Brain (the old way, for the record) | 0.00 | 48% | the blend of the experts below |
 | Recent form | 0.37 | 51% | Point margin, last 8 games -8.2 → under; Points allowed, last 5 games +18 → over |

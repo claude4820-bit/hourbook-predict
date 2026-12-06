@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 12:13 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 1:12 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -20,8 +20,8 @@ Low confidence: within 3% of the market.
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) -0.45 → DAL |
 | Everything model | 0.51 | 75% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
-| Kalshi price | 0.00 | 74% | Kalshi has the home team at 74% |
-| Line movement | 0.00 | 75% | Line moved from 72% to 74% for the home team |
+| Kalshi price | 0.00 | 73% | Kalshi has the home team at 73% |
+| Line movement | 0.00 | 76% | Line moved from 72% to 74% for the home team |
 
 ## Against the spread
 
@@ -50,8 +50,8 @@ Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 45% | Weather 48 F, wind 11 mph → under; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
-| Weather, injuries and starting QB (trial) | 0.00 | 46% | Starting QBs: DAL: Dak Prescott expected to start; SEA: Sam Darnold expected to start |
+| Weather and injuries model (makes the call) | 1.00 | 45% | Weather 50 F, wind 11 mph → under; Injuries: about 0.0 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
+| Weather, injuries and starting QB (trial) | 0.00 | 45% | Starting QBs: DAL: Dak Prescott expected to start; SEA: Sam Darnold expected to start |
 | Brain (the old way, for the record) | 0.00 | 47% | the blend of the experts below |
 | Recent form | 0.37 | 47% | Points allowed, last 5 games -20 → under; Points scored, last 5 games -19 → under |
 | Scoring trends | 0.00 | 50% | Both teams' recent totals vs their lines +4.5 → under |
@@ -61,7 +61,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.54 | 46% | Wind (mph) +11 → under |
+| Everything model | 0.54 | 45% | Wind (mph) +11 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
