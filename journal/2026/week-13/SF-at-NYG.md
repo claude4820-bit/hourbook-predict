@@ -1,6 +1,6 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 6:02 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 7:01 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -14,7 +14,7 @@ Low confidence: within 3% of the market.
 | Recent form | 0.60 | 26% | Point margin this season -8.8 → NYG; Point margin, last 8 games -5.0 → SF |
 | Beating the line | 0.00 | 25% | Covered the spread, last 8 games -0.12 → NYG |
 | Head to head | 0.00 | 23% | Head-to-head margin, last 5 meetings -12 → SF; Head-to-head covers, last 5 meetings -0.30 → NYG |
-| Rest and schedule | 0.00 | 24% | nothing stands out, stays near the market |
+| Rest and schedule | 0.00 | 25% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 22% | West coast team in an early East game +1.0 → SF; Time zones traveled (away minus home) +3.0 → SF |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
@@ -45,13 +45,13 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 47.5 points, a coin flip by design.
-Weather and injuries model: over 46%, pick **under 47.5**.
+Weather and injuries model: over 47%, pick **under 47.5**. First call was 46%.
 Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 46% | Weather 47 F, wind 10 mph → under; Injuries: about 1.3 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
-| Weather, injuries and starting QB (trial) | 0.00 | 47% | Starting QBs: SF: the depth chart has Brock Purdy first; Mac Jones started last game; NYG: J.J. McCarthy expected to start → over |
+| Weather and injuries model (makes the call) | 1.00 | 47% | Weather 46 F, wind 9 mph → under; Injuries: about 1.3 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
+| Weather, injuries and starting QB (trial) | 0.00 | 48% | Starting QBs: SF: the depth chart has Brock Purdy first; Mac Jones started last game; NYG: J.J. McCarthy expected to start → over |
 | Brain (the old way, for the record) | 0.00 | 50% | the blend of the experts below |
 | Recent form | 0.37 | 50% | Point margin this season -8.8 → over; Point margin, last 8 games -5.0 → under |
 | Scoring trends | 0.00 | 49% | Both teams' recent totals vs their lines +5.0 → under |
@@ -61,7 +61,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 52% | New starting QB (away minus home) +1.0 → over; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 47% | Wind (mph) +9.6 → under |
+| Everything model | 0.54 | 48% | Wind (mph) +8.7 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

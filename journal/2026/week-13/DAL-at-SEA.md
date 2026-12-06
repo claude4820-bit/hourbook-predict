@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 6:02 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 7:01 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 74% | QB starts so far (home minus away) -0.45 → DAL |
 | Everything model | 0.51 | 75% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
 | Kalshi price | 0.00 | 73% | Kalshi has the home team at 73% |
-| Line movement | 0.00 | 75% | Line moved from 72% to 74% for the home team |
+| Line movement | 0.00 | 76% | Line moved from 72% to 74% for the home team |
 
 ## Against the spread
 
@@ -45,12 +45,12 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 51.5 points, a coin flip by design.
-Weather and injuries model: over 48%, pick **under 51.5**.
+Weather and injuries model: over 47%, pick **under 51.5**.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 48% | Scoring ratings expect 53 recently and 54 over the longer run, against a line of 51.5 → under; Weather 46 F, wind 9 mph → under |
+| Weather and injuries model (makes the call) | 1.00 | 47% | Scoring ratings expect 53 recently and 54 over the longer run, against a line of 51.5 → under; Weather 46 F, wind 9 mph → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 48% | Starting QBs: DAL: Dak Prescott expected to start; SEA: Sam Darnold expected to start |
 | Brain (the old way, for the record) | 0.00 | 48% | the blend of the experts below |
 | Recent form | 0.37 | 47% | Points allowed, last 5 games -20 → under; Points scored, last 5 games -19 → under |
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.54 | 48% | Wind (mph) +9.1 → under |
+| Everything model | 0.54 | 47% | Wind (mph) +9.4 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
