@@ -1,10 +1,10 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sat Dec 5, 11:15 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 12:13 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: SEA 74%, Kalshi SEA 74%.
+Market: SEA 74%, Kalshi SEA 73%.
 Brain: SEA 75%, pick **SEA**, and it likes SEA more than the market does. First call was 73%.
 Low confidence: within 3% of the market.
 
