@@ -1,6 +1,6 @@
 # CAR at MIN, 2026 week 13
 
-Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 3:08 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:25 PM ET. Calls update until kickoff. Last call Sun Dec 6, 4:06 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 

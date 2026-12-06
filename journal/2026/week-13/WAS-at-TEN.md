@@ -1,6 +1,6 @@
 # WAS at TEN, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 3:08 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 4:06 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,7 +16,7 @@ Confident: the brain is at least 3% away from the market and Recent form, Everyt
 | Head to head | 0.00 | 37% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
 | Rest and schedule | 0.00 | 37% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 37% | Natural grass +1.0 → WAS |
-| Weather | 0.00 | 40% | Rain during the game (mm) +2.0 → TEN; Real rain (over 1 mm) +1.0 → WAS |
+| Weather | 0.00 | 38% | Rain during the game (mm) +1.4 → TEN; Real rain (over 1 mm) +1.0 → WAS |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 37% | Coach's games with the team (home minus away) -1.4 → WAS |
 | Everything model | 0.51 | 32% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 50% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head totals vs line, last 5 meetings -1.0 → TEN |
 | Rest and schedule | 0.00 | 51% | Late in the season (week 13+) +1.0 → TEN |
 | Venue and travel | 0.00 | 49% | Natural grass +1.0 → WAS |
-| Weather | 0.00 | 48% | Real rain (over 1 mm) +1.0 → WAS; Rain during the game (mm) +2.0 → TEN |
+| Weather | 0.00 | 47% | Real rain (over 1 mm) +1.0 → WAS; Rain during the game (mm) +1.4 → TEN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 49% | Coach's games with the team (home minus away) -1.4 → WAS |
 | Everything model | 0.00 | 51% | Point margin this season -8.6 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
@@ -50,18 +50,18 @@ Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 49% | Weather 68 F, wind 12 mph → under; Injuries: about 3.6 full-time players out on offense (a starting QB counts 3) and 1.0 on defense → over |
+| Weather and injuries model (makes the call) | 1.00 | 49% | Weather 67 F, wind 11 mph → under; Injuries: about 3.6 full-time players out on offense (a starting QB counts 3) and 1.0 on defense → over |
 | Weather, injuries and starting QB (trial) | 0.00 | 50% | Starting QBs: WAS: Jayden Daniels expected to start; TEN: Cam Ward expected to start |
-| Brain (the old way, for the record) | 0.00 | 46% | the blend of the experts below |
+| Brain (the old way, for the record) | 0.00 | 47% | the blend of the experts below |
 | Recent form | 0.37 | 50% | Point margin, last 8 games -11 → under; Points allowed, last 5 games +22 → over |
 | Scoring trends | 0.00 | 48% | Both teams' recent totals vs their lines +7.6 → under; Both teams' recent game totals minus this line +11 → under |
 | Head to head | 0.00 | 50% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head margin, last 5 meetings -3.0 → under |
 | Rest and schedule | 0.00 | 51% | Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 48% | Natural grass +1.0 → under |
-| Weather | 0.11 | 42% | Rain during the game (mm) +2.0 → under; Real rain (over 1 mm) +1.0 → over |
+| Weather | 0.11 | 46% | Rain during the game (mm) +1.4 → under; Real rain (over 1 mm) +1.0 → over |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 50% | Coach's games with the team (home minus away) -1.4 → under |
-| Everything model | 0.54 | 44% | Wind (mph) +12 → under |
+| Everything model | 0.54 | 45% | Wind (mph) +11 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

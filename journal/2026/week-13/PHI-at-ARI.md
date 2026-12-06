@@ -1,10 +1,10 @@
 # PHI at ARI, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 3:08 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sun Dec 6, 4:06 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: ARI 35%, Kalshi ARI 35%.
+Market: ARI 35%, Kalshi ARI 34%.
 Brain: ARI 35%, pick **PHI**, and it likes PHI more than the market does. First call was 33%.
 Low confidence: within 3% of the market.
 
@@ -20,7 +20,7 @@ Low confidence: within 3% of the market.
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 32% | New starting QB (away minus home) -1.0 → PHI; QB starts so far (home minus away) -1.6 → PHI |
 | Everything model | 0.51 | 35% | Win rate, last 5 games -0.20 → PHI; Point margin this season -5.6 → ARI |
-| Kalshi price | 0.00 | 35% | Kalshi has the home team at 35% |
+| Kalshi price | 0.00 | 34% | Kalshi has the home team at 34% |
 | Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
 
 ## Against the spread
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 42% | New starting QB (away minus home) -1.0 → under; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 53% | Wind (mph) +5.4 → over |
+| Everything model | 0.54 | 54% | Wind (mph) +5.3 → over |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
