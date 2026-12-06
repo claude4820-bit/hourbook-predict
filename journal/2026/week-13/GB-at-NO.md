@@ -1,6 +1,6 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 8:57 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 9:55 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -12,16 +12,16 @@ Low confidence: within 3% of the market.
 |---|---:|---:|---|
 | Power ratings | 0.00 | 26% | Elo rating gap (with home edge) -0.83 → GB; Elo margin minus the spread +2.7 → GB |
 | Recent form | 0.60 | 27% | Win rate, last 5 games -0.20 → GB; Point margin, last 8 games -9.6 → GB |
-| Beating the line | 0.00 | 30% | Covered the spread, last 8 games -0.44 → NO |
-| Head to head | 0.00 | 29% | Head-to-head covers, last 5 meetings -0.10 → NO; Head-to-head totals vs line, last 5 meetings -2.4 → NO |
-| Rest and schedule | 0.00 | 29% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 28% | Indoors (dome or closed roof) +1.0 → GB |
+| Beating the line | 0.00 | 29% | Covered the spread, last 8 games -0.44 → NO |
+| Head to head | 0.00 | 28% | Head-to-head covers, last 5 meetings -0.10 → NO; Head-to-head totals vs line, last 5 meetings -2.4 → NO |
+| Rest and schedule | 0.00 | 28% | nothing stands out, stays near the market |
+| Venue and travel | 0.00 | 27% | Indoors (dome or closed roof) +1.0 → GB |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 25% | New starting QB (away minus home) -1.0 → GB; QB starts so far (home minus away) -1.6 → GB |
 | Everything model | 0.51 | 27% | Win rate, last 5 games -0.20 → GB; Point margin this season -4.0 → NO |
 | Kalshi price | 0.00 | 28% | Kalshi has the home team at 28% |
-| Line movement | 0.00 | 27% | Line moved from 29% to 28% for the home team |
+| Line movement | 0.00 | 26% | Line moved from 29% to 28% for the home team |
 
 ## Against the spread
 
@@ -44,17 +44,17 @@ Low confidence: within 3% of the market.
 
 ## Over or under
 
-Line: 43.5 points, a coin flip by design.
-Weather and injuries model: over 52%, pick **over 43.5**. First call was 51%.
+Line: 44.5 points, a coin flip by design.
+Weather and injuries model: over 52%, pick **over 44.5**. First call was 51%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 52% | Indoors → over; Scoring ratings expect 42 recently and 42 over the longer run, against a line of 43.5 → over |
+| Weather and injuries model (makes the call) | 1.00 | 52% | Indoors → over; Scoring ratings expect 42 recently and 42 over the longer run, against a line of 44.5 → over |
 | Weather, injuries and starting QB (trial) | 0.00 | 48% | Starting QBs: GB: Jordan Love expected to start; NO: Tyler Shough is listed Out → under |
 | Brain (the old way, for the record) | 0.00 | 46% | the blend of the experts below |
 | Recent form | 0.37 | 47% | Point margin, last 8 games -9.6 → under; Point margin this season -4.0 → over |
-| Scoring trends | 0.00 | 51% | Both teams' recent totals vs their lines -6.0 → over; Both teams' overs, last 8 games -0.25 → over |
+| Scoring trends | 0.00 | 51% | Both teams' recent totals vs their lines -6.0 → over; Both teams' recent game totals minus this line -4.1 → over |
 | Head to head | 0.00 | 51% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head covers, last 5 meetings -0.10 → under |
 | Rest and schedule | 0.00 | 49% | Rest days (home minus away) -4.0 → under; Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 51% | Indoors (dome or closed roof) +1.0 → over |
