@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-06T22:40:18Z",
+ "generated": "2026-12-06T23:38:31Z",
  "games": [
   {
    "id": "2026_13_KC_LA",
@@ -812,7 +812,7 @@
    "kickoff": "2026-12-07T01:20:00Z",
    "home": "PIT",
    "away": "HOU",
-   "made_at": "2026-12-06T22:40:18Z",
+   "made_at": "2026-12-06T23:38:31Z",
    "frozen": false,
    "journal": "journal/2026/week-13/HOU-at-PIT.md",
    "moves": {
@@ -876,7 +876,7 @@
    "kickoff": "2026-12-08T01:15:00Z",
    "home": "SEA",
    "away": "DAL",
-   "made_at": "2026-12-06T22:40:18Z",
+   "made_at": "2026-12-06T23:38:31Z",
    "frozen": false,
    "journal": "journal/2026/week-13/DAL-at-SEA.md",
    "moves": {
