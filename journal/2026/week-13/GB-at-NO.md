@@ -1,6 +1,6 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 2:10 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 3:08 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 

@@ -1,6 +1,6 @@
 # SF at NYG, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 2:10 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 3:08 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 23% | New starting QB (away minus home) +1.0 → NYG; Coach's games with the team (home minus away) -2.7 → SF |
 | Everything model | 0.51 | 26% | Point margin this season -8.8 → NYG |
 | Kalshi price | 0.00 | 24% | Kalshi has the home team at 24% |
-| Line movement | 0.00 | 21% | Line moved from 28% to 25% for the home team |
+| Line movement | 0.00 | 21% | Line moved from 28% to 24% for the home team |
 
 ## Against the spread
 
@@ -45,12 +45,12 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 47.5 points, a coin flip by design.
-Weather and injuries model: over 46%, pick **under 47.5**.
+Weather and injuries model: over 47%, pick **under 47.5**. First call was 46%.
 Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 46% | Weather 47 F, wind 10 mph → under; Injuries: about 1.3 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
+| Weather and injuries model (makes the call) | 1.00 | 47% | Weather 46 F, wind 9 mph → under; Injuries: about 1.3 full-time players out on offense (a starting QB counts 3) and 0.0 on defense → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 47% | Starting QBs: SF: the depth chart has Brock Purdy first; Mac Jones started last game; NYG: J.J. McCarthy expected to start → over |
 | Brain (the old way, for the record) | 0.00 | 50% | the blend of the experts below |
 | Recent form | 0.37 | 50% | Point margin this season -8.8 → over; Point margin, last 8 games -5.0 → under |
@@ -61,7 +61,7 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 52% | New starting QB (away minus home) +1.0 → over; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 47% | Wind (mph) +9.6 → under |
+| Everything model | 0.54 | 47% | Wind (mph) +9.4 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
