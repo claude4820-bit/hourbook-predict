@@ -1,6 +1,6 @@
 # GB at NO, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 10:53 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 11:51 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,7 +10,7 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NO wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 26% | Elo rating gap (with home edge) -0.83 → GB; Elo margin minus the spread +2.7 → GB |
+| Power ratings | 0.00 | 26% | Elo rating gap (with home edge) -0.83 → GB; Elo margin minus the spread +3.2 → GB |
 | Recent form | 0.60 | 26% | Win rate, last 5 games -0.20 → GB; Point margin, last 8 games -9.6 → GB |
 | Beating the line | 0.00 | 29% | Covered the spread, last 8 games -0.44 → NO |
 | Head to head | 0.00 | 28% | Head-to-head covers, last 5 meetings -0.10 → NO; Head-to-head totals vs line, last 5 meetings -2.4 → NO |
@@ -25,13 +25,13 @@ Low confidence: within 3% of the market.
 
 ## Against the spread
 
-Line: NO +6, a coin flip by design.
-Brain: NO covers 51%, pick **NO +6**.
+Line: NO +6.5, a coin flip by design.
+Brain: NO covers 51%, pick **NO +6.5**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance NO covers | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 51% | Elo margin minus the spread +2.7 → NO; Elo rating gap (with home edge) -0.83 → NO |
+| Power ratings | 0.00 | 51% | Elo margin minus the spread +3.2 → NO; Elo rating gap (with home edge) -0.83 → NO |
 | Recent form | 0.74 | 51% | Points scored, last 5 games -8.0 → GB; Points allowed, last 5 games -4.8 → NO |
 | Beating the line | 0.00 | 55% | Covered the spread, last 8 games -0.44 → NO |
 | Head to head | 0.00 | 51% | Head-to-head totals vs line, last 5 meetings -2.4 → NO; Head-to-head covers, last 5 meetings -0.10 → NO |
