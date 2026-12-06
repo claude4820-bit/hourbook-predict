@@ -1,6 +1,6 @@
 # DET at ATL, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 6:25 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 7:23 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -19,7 +19,7 @@ Low confidence: within 3% of the market.
 | Weather | 0.00 | 26% | Windy (15 mph or more) +1.0 → ATL; Wind (mph) +15 → DET |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 25% | QB starts so far (home minus away) -2.1 → DET; Coach's games with the team (home minus away) -2.1 → DET |
-| Everything model | 0.51 | 24% | Win rate, last 5 games -0.60 → DET; Point margin this season -12 → ATL |
+| Everything model | 0.51 | 25% | Win rate, last 5 games -0.60 → DET; Point margin this season -12 → ATL |
 | Kalshi price | 0.00 | 26% | Kalshi has the home team at 26% |
 | Line movement | 0.00 | 22% | Line moved from 31% to 27% for the home team |
 

@@ -1,6 +1,6 @@
 # CIN at CLE, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 6:25 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sat Dec 5, 7:23 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -19,7 +19,7 @@ Low confidence: within 3% of the market.
 | Weather | 0.00 | 29% | Rain during the game (mm) +2.3 → CLE; Wind (mph) +18 → CIN |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 23% | QB starts so far (home minus away) -2.4 → CIN; New starting QB (away minus home) -1.0 → CIN |
-| Everything model | 0.51 | 26% | Win rate, last 5 games -0.40 → CIN; Point margin this season -12 → CLE |
+| Everything model | 0.51 | 25% | Win rate, last 5 games -0.40 → CIN; Point margin this season -12 → CLE |
 | Kalshi price | 0.00 | 24% | Kalshi has the home team at 24% |
 | Line movement | 0.00 | 27% | Line moved from 26% to 27% for the home team |
 

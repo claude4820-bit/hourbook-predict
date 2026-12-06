@@ -1,10 +1,10 @@
 # PHI at ARI, 2026 week 13
 
-Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sat Dec 5, 6:25 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 4:05 PM ET. Calls update until kickoff. Last call Sat Dec 5, 7:23 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: ARI 37%, Kalshi ARI 34%.
+Market: ARI 37%, Kalshi ARI 35%.
 Brain: ARI 36%, pick **PHI**, and it likes PHI more than the market does. First call was 33%.
 Low confidence: within 3% of the market.
 
@@ -20,7 +20,7 @@ Low confidence: within 3% of the market.
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 34% | New starting QB (away minus home) -1.0 → PHI; QB starts so far (home minus away) -1.6 → PHI |
 | Everything model | 0.51 | 37% | Win rate, last 5 games -0.20 → PHI; Point margin this season -5.6 → ARI |
-| Kalshi price | 0.00 | 34% | Kalshi has the home team at 34% |
+| Kalshi price | 0.00 | 35% | Kalshi has the home team at 35% |
 | Line movement | 0.00 | 39% | Line moved from 36% to 37% for the home team |
 
 ## Against the spread
