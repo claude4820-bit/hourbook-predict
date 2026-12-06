@@ -1,6 +1,6 @@
 # LAC at TB, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 9:55 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 10:53 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -11,17 +11,17 @@ Low confidence: within 3% of the market.
 | Expert | Trust | Chance TB wins | Why |
 |---|---:|---:|---|
 | Power ratings | 0.00 | 72% | Elo rating gap (with home edge) +1.5 → TB |
-| Recent form | 0.60 | 72% | Point margin this season +11 → LAC; Point margin, last 8 games +13 → TB |
+| Recent form | 0.60 | 71% | Point margin this season +11 → LAC; Point margin, last 8 games +13 → TB |
 | Beating the line | 0.00 | 71% | Covered the spread, last 8 games +0.38 → LAC; Beat the spread by, last 5 games +14 → TB |
 | Head to head | 0.00 | 71% | Head-to-head margin, last 5 meetings +6.0 → TB; Head-to-head totals vs line, last 5 meetings +14 → LAC |
 | Rest and schedule | 0.00 | 71% | nothing stands out, stays near the market |
 | Venue and travel | 0.00 | 65% | West coast team in an early East game +1.0 → LAC; Natural grass +1.0 → LAC |
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 72% | New starting QB (away minus home) +1.0 → TB; New starting QBs in the game +1.0 → LAC |
-| Everything model | 0.51 | 71% | Point margin this season +11 → LAC; Win rate, last 5 games +0.20 → TB |
+| Quarterbacks and coaches | 0.00 | 71% | New starting QB (away minus home) +1.0 → TB; New starting QBs in the game +1.0 → LAC |
+| Everything model | 0.51 | 70% | Point margin this season +11 → LAC; Win rate, last 5 games +0.20 → TB |
 | Kalshi price | 0.00 | 72% | Kalshi has the home team at 72% |
-| Line movement | 0.00 | 70% | Line moved from 73% to 71% for the home team |
+| Line movement | 0.00 | 69% | Line moved from 73% to 71% for the home team |
 
 ## Against the spread
 
@@ -61,7 +61,7 @@ Low confidence: within 3% of the line.
 | Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 53% | New starting QB (away minus home) +1.0 → over; New starting QBs in the game +1.0 → under |
-| Everything model | 0.54 | 48% | Wind (mph) +9.0 → under |
+| Everything model | 0.54 | 48% | Wind (mph) +8.9 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 

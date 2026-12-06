@@ -1,27 +1,27 @@
 # WAS at TEN, 2026 week 13
 
-Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 9:55 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Sun Dec 6, 1:00 PM ET. Calls update until kickoff. Last call Sun Dec 6, 10:53 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
 Market: TEN 35%, Kalshi TEN 34%.
-Brain: TEN 29%, pick **WAS**, and it likes WAS more than the market does.
+Brain: TEN 30%, pick **WAS**, and it likes WAS more than the market does. First call was 29%.
 Confident: the brain is at least 3% away from the market and Recent form, Everything model agree.
 
 | Expert | Trust | Chance TEN wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 33% | Elo rating gap (with home edge) -1.4 → WAS; Elo margin minus the spread -2.2 → TEN |
-| Recent form | 0.60 | 29% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
-| Beating the line | 0.00 | 35% | Covered the spread, last 8 games -0.25 → TEN; Beat the spread by, last 5 games -8.7 → WAS |
-| Head to head | 0.00 | 35% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
-| Rest and schedule | 0.00 | 35% | nothing stands out, stays near the market |
-| Venue and travel | 0.00 | 34% | Natural grass +1.0 → WAS |
-| Weather | 0.00 | 33% | Real rain (over 1 mm) +1.0 → WAS; Rain during the game (mm) +0.74 → TEN |
+| Power ratings | 0.00 | 34% | Elo rating gap (with home edge) -1.4 → WAS; Elo margin minus the spread -2.2 → TEN |
+| Recent form | 0.60 | 30% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
+| Beating the line | 0.00 | 36% | Covered the spread, last 8 games -0.25 → TEN; Beat the spread by, last 5 games -8.7 → WAS |
+| Head to head | 0.00 | 36% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
+| Rest and schedule | 0.00 | 36% | nothing stands out, stays near the market |
+| Venue and travel | 0.00 | 35% | Natural grass +1.0 → WAS |
+| Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 35% | Coach's games with the team (home minus away) -1.4 → WAS |
-| Everything model | 0.51 | 30% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
+| Everything model | 0.51 | 31% | Win rate, last 5 games -0.80 → WAS; Point margin this season -8.6 → TEN |
 | Kalshi price | 0.00 | 34% | Kalshi has the home team at 34% |
-| Line movement | | quiet | Speaks when the line has moved since we first saw it, a day or more earlier. |
+| Line movement | 0.00 | 37% | Line moved from 34% to 35% for the home team |
 
 ## Against the spread
 
@@ -37,31 +37,31 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 50% | Head-to-head covers, last 5 meetings -0.10 → TEN; Head-to-head totals vs line, last 5 meetings -1.0 → TEN |
 | Rest and schedule | 0.00 | 51% | Late in the season (week 13+) +1.0 → TEN |
 | Venue and travel | 0.00 | 49% | Natural grass +1.0 → WAS |
-| Weather | 0.00 | 45% | Real rain (over 1 mm) +1.0 → WAS; Rain during the game (mm) +0.74 → TEN |
+| Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 49% | Coach's games with the team (home minus away) -1.4 → WAS |
 | Everything model | 0.00 | 51% | Point margin this season -8.6 → TEN; Head-to-head margin, last 5 meetings -3.0 → WAS |
 
 ## Over or under
 
-Line: 42.5 points, a coin flip by design.
-Weather and injuries model: over 49%, pick **under 42.5**. First call was 46%.
+Line: 41.5 points, a coin flip by design.
+Weather and injuries model: over 50%, pick **under 41.5**. First call was 46%.
 Low confidence: within 3% of the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 49% | Weather 73 F, wind 11 mph → under; Injuries: about 3.6 full-time players out on offense (a starting QB counts 3) and 1.0 on defense → over |
+| Weather and injuries model (makes the call) | 1.00 | 50% | Injuries: about 3.6 full-time players out on offense (a starting QB counts 3) and 1.0 on defense → over; Weather 71 F, wind 10 mph → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 50% | Starting QBs: WAS: Jayden Daniels expected to start; TEN: Cam Ward expected to start |
-| Brain (the old way, for the record) | 0.00 | 47% | the blend of the experts below |
+| Brain (the old way, for the record) | 0.00 | 49% | the blend of the experts below |
 | Recent form | 0.37 | 50% | Point margin, last 8 games -11 → under; Points allowed, last 5 games +22 → over |
-| Scoring trends | 0.00 | 48% | Both teams' recent totals vs their lines +7.6 → under; Both teams' recent game totals minus this line +11 → under |
+| Scoring trends | 0.00 | 48% | Both teams' recent totals vs their lines +7.6 → under; Both teams' recent game totals minus this line +12 → under |
 | Head to head | 0.00 | 50% | Head-to-head wins, last 5 meetings -0.10 → over; Head-to-head margin, last 5 meetings -3.0 → under |
 | Rest and schedule | 0.00 | 51% | Late in the season (week 13+) +1.0 → under |
 | Venue and travel | 0.00 | 48% | Natural grass +1.0 → under |
-| Weather | 0.11 | 48% | Real rain (over 1 mm) +1.0 → over; Rain during the game (mm) +0.74 → under |
+| Weather | | quiet | Speaks outdoors in cold (40 F or less), wind (12 mph or more) or rain. |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.50 | 50% | Coach's games with the team (home minus away) -1.4 → under |
-| Everything model | 0.54 | 45% | Wind (mph) +11 → under |
+| Everything model | 0.54 | 47% | Wind (mph) +9.5 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
