@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-07T03:47:06Z",
+ "generated": "2026-12-07T04:29:14Z",
  "games": [
   {
    "id": "2026_13_CIN_CLE",
@@ -799,19 +799,22 @@
     "flag": "low",
     "line": -2.5,
     "market": 0.4573,
-    "kalshi": 0.4604
+    "kalshi": 0.4604,
+    "result": "miss"
    },
    "spread": {
     "p": 0.4993,
     "pick": "HOU -2.5",
     "flag": "low",
-    "line": -2.5
+    "line": -2.5,
+    "result": "miss"
    },
    "totals": {
     "p": 0.4489,
     "pick": "under 36.5",
     "flag": "confident",
-    "line": 36.5
+    "line": 36.5,
+    "result": "hit"
    }
   },
   {
@@ -820,60 +823,60 @@
    "kickoff": "2026-12-08T01:15:00Z",
    "home": "SEA",
    "away": "DAL",
-   "made_at": "2026-12-07T03:47:06Z",
+   "made_at": "2026-12-07T04:29:14Z",
    "frozen": false,
    "journal": "journal/2026/week-13/DAL-at-SEA.md",
    "moves": {
     "line_first": 0.7182,
-    "line_now": 0.7373,
+    "line_now": 0.7253,
     "since": "2026-12-03T02:12:14Z",
     "kalshi_first": 0.725,
-    "kalshi_now": 0.735,
+    "kalshi_now": 0.7277,
     "kalshi_since": "2026-12-03T03:07:37Z"
    },
    "experts": [
     {
      "label": "Recent form",
-     "p": 0.7512,
+     "p": 0.74,
      "trust": 0.5824,
      "why": "Win rate, last 5 games +0.20 \u2192 SEA; Points allowed, last 5 games -20 \u2192 SEA"
     },
     {
      "label": "Everything model",
-     "p": 0.7475,
+     "p": 0.7356,
      "trust": 0.4866,
      "why": "Win rate, last 5 games +0.20 \u2192 SEA; Point margin this season +2.1 \u2192 DAL"
     },
     {
      "label": "Rest and schedule",
-     "p": 0.7643,
+     "p": 0.7534,
      "trust": 0.0,
-     "why": "Night game +1.0 \u2192 SEA"
+     "why": "Night game +1.0 \u2192 SEA; Late in the season (week 13+) +1.0 \u2192 SEA"
     },
     {
      "label": "Venue and travel",
-     "p": 0.7611,
+     "p": 0.7496,
      "trust": 0.0,
      "why": "Time zones traveled (away minus home) +2.0 \u2192 DAL"
     }
    ],
    "moneyline": {
-    "p": 0.7504,
+    "p": 0.7389,
     "pick": "SEA",
     "flag": "low",
-    "line": 7.0,
-    "market": 0.7375,
-    "kalshi": 0.735,
+    "line": 6.5,
+    "market": 0.7253,
+    "kalshi": 0.7277,
     "lean": "SEA"
    },
    "spread": {
-    "p": 0.504,
-    "pick": "SEA -7",
+    "p": 0.5044,
+    "pick": "SEA -6.5",
     "flag": "low",
-    "line": 7.0
+    "line": 6.5
    },
    "totals": {
-    "p": 0.4351,
+    "p": 0.4347,
     "pick": "under 51.5",
     "flag": "confident",
     "line": 51.5
@@ -881,190 +884,190 @@
   }
  ],
  "record": {
-  "scored": 36,
+  "scored": 39,
   "questions": {
    "moneyline": {
-    "n": 12,
+    "n": 13,
     "hits": 7,
-    "vs_market": -3.484,
+    "vs_market": -3.206,
     "confident": {
      "n": 2,
      "hits": 0
     },
     "market_hits": 8,
     "closing_line": {
-     "n": 12,
-     "toward": 8,
+     "n": 13,
+     "toward": 9,
      "against": 4,
-     "avg": 1.12,
+     "avg": 1.09,
      "unit": "percentage points"
     },
     "experts": {
      "all_in": {
-      "n": 12,
-      "vs_market": -2.937
+      "n": 13,
+      "vs_market": -2.697
      },
      "form": {
-      "n": 12,
-      "vs_market": -3.235
+      "n": 13,
+      "vs_market": -2.981
      },
      "h2h": {
-      "n": 12,
-      "vs_market": -0.469
+      "n": 13,
+      "vs_market": -0.54
      },
      "kalshi": {
-      "n": 12,
-      "vs_market": -0.659
+      "n": 13,
+      "vs_market": -0.556
      },
      "line_move": {
-      "n": 10,
-      "vs_market": 1.699
+      "n": 11,
+      "vs_market": 1.74
      },
      "qb": {
-      "n": 12,
-      "vs_market": -2.035
+      "n": 13,
+      "vs_market": -2.011
      },
      "ratings": {
-      "n": 12,
-      "vs_market": -0.969
+      "n": 13,
+      "vs_market": -1.029
      },
      "schedule": {
-      "n": 12,
-      "vs_market": -1.021
+      "n": 13,
+      "vs_market": -0.405
      },
      "venue": {
-      "n": 12,
-      "vs_market": 0.099
+      "n": 13,
+      "vs_market": 0.005
      },
      "vs_line": {
-      "n": 12,
-      "vs_market": -0.34
+      "n": 13,
+      "vs_market": -0.321
      },
      "weather": {
-      "n": 6,
-      "vs_market": 0.971
+      "n": 7,
+      "vs_market": 2.43
      }
     }
    },
    "spread": {
-    "n": 12,
+    "n": 13,
     "hits": 5,
-    "vs_market": -0.876,
+    "vs_market": -0.819,
     "confident": {
      "n": 0,
      "hits": 0
     },
     "closing_line": {
-     "n": 12,
+     "n": 13,
      "toward": 3,
      "against": 5,
-     "avg": -0.21,
+     "avg": -0.19,
      "unit": "points"
     },
     "experts": {
      "all_in": {
-      "n": 12,
-      "vs_market": 0.319
+      "n": 13,
+      "vs_market": 0.279
      },
      "form": {
-      "n": 12,
-      "vs_market": -1.197
+      "n": 13,
+      "vs_market": -1.118
      },
      "h2h": {
-      "n": 12,
-      "vs_market": -0.447
+      "n": 13,
+      "vs_market": -0.414
      },
      "qb": {
-      "n": 12,
-      "vs_market": 1.086
+      "n": 13,
+      "vs_market": 0.84
      },
      "ratings": {
-      "n": 12,
-      "vs_market": -0.418
+      "n": 13,
+      "vs_market": -0.231
      },
      "schedule": {
-      "n": 12,
-      "vs_market": 0.183
+      "n": 13,
+      "vs_market": 1.001
      },
      "venue": {
-      "n": 12,
-      "vs_market": -0.588
+      "n": 13,
+      "vs_market": -0.63
      },
      "vs_line": {
-      "n": 12,
-      "vs_market": -1.39
+      "n": 13,
+      "vs_market": -1.388
      },
      "weather": {
-      "n": 6,
-      "vs_market": -0.245
+      "n": 7,
+      "vs_market": 0.317
      }
     }
    },
    "totals": {
-    "n": 12,
-    "hits": 7,
-    "vs_market": 1.295,
+    "n": 13,
+    "hits": 8,
+    "vs_market": 1.944,
     "confident": {
-     "n": 2,
-     "hits": 1
+     "n": 3,
+     "hits": 2
     },
     "closing_line": {
-     "n": 12,
-     "toward": 6,
+     "n": 13,
+     "toward": 7,
      "against": 3,
-     "avg": 0.67,
+     "avg": 0.77,
      "unit": "points"
     },
     "experts": {
      "all_in": {
-      "n": 12,
-      "vs_market": 3.962
+      "n": 13,
+      "vs_market": 4.467
      },
      "brain": {
-      "n": 12,
-      "vs_market": 1.081
+      "n": 13,
+      "vs_market": 1.702
      },
      "form": {
-      "n": 12,
-      "vs_market": -0.418
+      "n": 13,
+      "vs_market": -0.201
      },
      "h2h": {
-      "n": 12,
-      "vs_market": -1.193
+      "n": 13,
+      "vs_market": -1.017
      },
      "qb": {
-      "n": 12,
-      "vs_market": -2.922
+      "n": 13,
+      "vs_market": -2.713
      },
      "qb_trial": {
-      "n": 12,
-      "vs_market": 0.709
+      "n": 13,
+      "vs_market": 1.323
      },
      "schedule": {
-      "n": 12,
-      "vs_market": 0.021
+      "n": 13,
+      "vs_market": 0.076
      },
      "scoring": {
-      "n": 12,
-      "vs_market": -0.62
+      "n": 13,
+      "vs_market": -0.514
      },
      "venue": {
-      "n": 12,
-      "vs_market": 1.317
+      "n": 13,
+      "vs_market": 1.477
      },
      "weather": {
-      "n": 6,
-      "vs_market": 6.847
+      "n": 7,
+      "vs_market": 8.646
      },
      "weather_injuries": {
-      "n": 12,
-      "vs_market": 1.295
+      "n": 13,
+      "vs_market": 1.944
      }
     }
    }
   },
   "starters": {
-   "checked": 24,
+   "checked": 26,
    "changes": 6,
    "flagged": 5,
    "right": 5
@@ -1087,8 +1090,8 @@
    "hit": 0.499
   },
   "totals": {
-   "n": 1039,
-   "hit": 0.5294,
+   "n": 1040,
+   "hit": 0.5298,
    "by": "weather_injuries"
   }
  },
