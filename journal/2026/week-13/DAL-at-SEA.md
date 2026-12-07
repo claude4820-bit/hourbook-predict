@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 7:36 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Sun Dec 6, 8:34 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 74% | nothing stands out, stays near the market |
 | Everything model | 0.49 | 75% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
 | Kalshi price | 0.00 | 74% | Kalshi has the home team at 74% |
-| Line movement | 0.00 | 75% | Line moved from 72% to 74% for the home team |
+| Line movement | 0.00 | 76% | Line moved from 72% to 74% for the home team |
 
 ## Against the spread
 

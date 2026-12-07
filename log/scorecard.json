@@ -1,190 +1,190 @@
 {
- "scored": 30,
+ "scored": 36,
  "questions": {
   "moneyline": {
-   "n": 10,
-   "hits": 6,
-   "vs_market": -2.538,
+   "n": 12,
+   "hits": 7,
+   "vs_market": -3.484,
    "confident": {
     "n": 2,
     "hits": 0
    },
-   "market_hits": 7,
+   "market_hits": 8,
    "closing_line": {
-    "n": 10,
-    "toward": 7,
-    "against": 3,
-    "avg": 1.32,
+    "n": 12,
+    "toward": 8,
+    "against": 4,
+    "avg": 1.12,
     "unit": "percentage points"
    },
    "experts": {
     "all_in": {
-     "n": 10,
-     "vs_market": -2.102
+     "n": 12,
+     "vs_market": -2.937
     },
     "form": {
-     "n": 10,
-     "vs_market": -2.362
+     "n": 12,
+     "vs_market": -3.235
     },
     "h2h": {
-     "n": 10,
-     "vs_market": -0.029
+     "n": 12,
+     "vs_market": -0.469
     },
     "kalshi": {
-     "n": 10,
-     "vs_market": -0.731
+     "n": 12,
+     "vs_market": -0.659
     },
     "line_move": {
-     "n": 8,
-     "vs_market": 1.666
+     "n": 10,
+     "vs_market": 1.699
     },
     "qb": {
-     "n": 10,
-     "vs_market": -1.592
+     "n": 12,
+     "vs_market": -2.035
     },
     "ratings": {
-     "n": 10,
-     "vs_market": -0.447
+     "n": 12,
+     "vs_market": -0.969
     },
     "schedule": {
-     "n": 10,
-     "vs_market": -0.928
+     "n": 12,
+     "vs_market": -1.021
     },
     "venue": {
-     "n": 10,
-     "vs_market": -1.017
+     "n": 12,
+     "vs_market": 0.099
     },
     "vs_line": {
-     "n": 10,
-     "vs_market": -0.374
+     "n": 12,
+     "vs_market": -0.34
     },
     "weather": {
-     "n": 5,
-     "vs_market": -0.084
+     "n": 6,
+     "vs_market": 0.971
     }
    }
   },
   "spread": {
-   "n": 10,
+   "n": 12,
    "hits": 5,
-   "vs_market": -0.495,
+   "vs_market": -0.876,
    "confident": {
     "n": 0,
     "hits": 0
    },
    "closing_line": {
-    "n": 10,
-    "toward": 2,
-    "against": 4,
-    "avg": -0.2,
+    "n": 12,
+    "toward": 3,
+    "against": 5,
+    "avg": -0.21,
     "unit": "points"
    },
    "experts": {
     "all_in": {
-     "n": 10,
-     "vs_market": 0.084
+     "n": 12,
+     "vs_market": 0.319
     },
     "form": {
-     "n": 10,
-     "vs_market": -0.679
+     "n": 12,
+     "vs_market": -1.197
     },
     "h2h": {
-     "n": 10,
-     "vs_market": -0.374
+     "n": 12,
+     "vs_market": -0.447
     },
     "qb": {
-     "n": 10,
-     "vs_market": 0.766
+     "n": 12,
+     "vs_market": 1.086
     },
     "ratings": {
-     "n": 10,
-     "vs_market": -0.7
+     "n": 12,
+     "vs_market": -0.418
     },
     "schedule": {
-     "n": 10,
-     "vs_market": 0.02
+     "n": 12,
+     "vs_market": 0.183
     },
     "venue": {
-     "n": 10,
-     "vs_market": -1.234
+     "n": 12,
+     "vs_market": -0.588
     },
     "vs_line": {
-     "n": 10,
-     "vs_market": -2.105
+     "n": 12,
+     "vs_market": -1.39
     },
     "weather": {
-     "n": 5,
-     "vs_market": -0.94
+     "n": 6,
+     "vs_market": -0.245
     }
    }
   },
   "totals": {
-   "n": 10,
-   "hits": 6,
-   "vs_market": 1.093,
+   "n": 12,
+   "hits": 7,
+   "vs_market": 1.295,
    "confident": {
     "n": 2,
     "hits": 1
    },
    "closing_line": {
-    "n": 10,
+    "n": 12,
     "toward": 6,
-    "against": 2,
-    "avg": 1.0,
+    "against": 3,
+    "avg": 0.67,
     "unit": "points"
    },
    "experts": {
     "all_in": {
-     "n": 10,
-     "vs_market": 3.787
+     "n": 12,
+     "vs_market": 3.962
     },
     "brain": {
-     "n": 10,
-     "vs_market": 1.357
+     "n": 12,
+     "vs_market": 1.081
     },
     "form": {
-     "n": 10,
-     "vs_market": -0.336
+     "n": 12,
+     "vs_market": -0.418
     },
     "h2h": {
-     "n": 10,
-     "vs_market": -1.203
+     "n": 12,
+     "vs_market": -1.193
     },
     "qb": {
-     "n": 10,
-     "vs_market": -2.156
+     "n": 12,
+     "vs_market": -2.922
     },
     "qb_trial": {
-     "n": 10,
-     "vs_market": 1.104
+     "n": 12,
+     "vs_market": 0.709
     },
     "schedule": {
-     "n": 10,
-     "vs_market": 0.335
+     "n": 12,
+     "vs_market": 0.021
     },
     "scoring": {
-     "n": 10,
-     "vs_market": -0.96
+     "n": 12,
+     "vs_market": -0.62
     },
     "venue": {
-     "n": 10,
-     "vs_market": 0.874
+     "n": 12,
+     "vs_market": 1.317
     },
     "weather": {
-     "n": 5,
-     "vs_market": 6.412
+     "n": 6,
+     "vs_market": 6.847
     },
     "weather_injuries": {
-     "n": 10,
-     "vs_market": 1.093
+     "n": 12,
+     "vs_market": 1.295
     }
    }
   }
  },
  "starters": {
-  "checked": 20,
-  "changes": 5,
-  "flagged": 4,
-  "right": 4
+  "checked": 24,
+  "changes": 6,
+  "flagged": 5,
+  "right": 5
  }
 }
