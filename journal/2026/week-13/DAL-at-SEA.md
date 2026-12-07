@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Mon Dec 7, 4:56 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Mon Dec 7, 5:54 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -21,7 +21,7 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 70% | nothing stands out, stays near the market |
 | Everything model | 0.49 | 71% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
 | Kalshi price | 0.00 | 70% | Kalshi has the home team at 70% |
-| Line movement | 0.00 | 69% | Line moved from 72% to 70% for the home team |
+| Line movement | 0.00 | 68% | Line moved from 72% to 70% for the home team |
 
 ## Against the spread
 
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 48% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head totals vs line, last 5 meetings +5.1 → DAL |
 | Rest and schedule | 0.00 | 54% | Night game +1.0 → SEA; Late in the season (week 13+) +1.0 → SEA |
 | Venue and travel | 0.00 | 52% | Time zones traveled (away minus home) +2.0 → DAL |
-| Weather | 0.00 | 48% | Wind (mph) +13 → DAL |
+| Weather | 0.00 | 49% | Wind (mph) +13 → DAL |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 50% | nothing stands out, stays near the market |
 | Everything model | 0.00 | 50% | Head-to-head margin, last 5 meetings +3.8 → SEA; Point margin this season +2.1 → DAL |
