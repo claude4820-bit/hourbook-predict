@@ -1,16 +1,16 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Mon Dec 7, 1:03 PM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Mon Dec 7, 2:01 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
-Market: SEA 70%, Kalshi SEA 70%.
+Market: SEA 71%, Kalshi SEA 70%.
 Brain: SEA 72%, pick **SEA**, and it likes SEA more than the market does. First call was 73%.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance SEA wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 72% | Elo rating gap (with home edge) +2.3 → SEA; Elo margin minus the spread +3.4 → DAL |
+| Power ratings | 0.00 | 72% | Elo rating gap (with home edge) +2.3 → SEA; Elo margin minus the spread +2.9 → DAL |
 | Recent form | 0.58 | 72% | Win rate, last 5 games +0.20 → SEA; Points allowed, last 5 games -20 → SEA |
 | Beating the line | 0.00 | 70% | Covered the spread, last 8 games +0.19 → DAL |
 | Head to head | 0.00 | 68% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head margin, last 5 meetings +3.8 → SEA |
@@ -21,17 +21,17 @@ Low confidence: within 3% of the market.
 | Quarterbacks and coaches | 0.00 | 71% | nothing stands out, stays near the market |
 | Everything model | 0.49 | 72% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
 | Kalshi price | 0.00 | 70% | Kalshi has the home team at 70% |
-| Line movement | 0.00 | 69% | Line moved from 72% to 70% for the home team |
+| Line movement | 0.00 | 69% | Line moved from 72% to 71% for the home team |
 
 ## Against the spread
 
-Line: SEA -6, a coin flip by design.
-Brain: SEA covers 50%, pick **SEA -6**.
+Line: SEA -6.5, a coin flip by design.
+Brain: SEA covers 50%, pick **SEA -6.5**.
 Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance SEA covers | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 50% | Elo margin minus the spread +3.4 → SEA; Elo rating gap (with home edge) +2.3 → DAL |
+| Power ratings | 0.00 | 50% | Elo margin minus the spread +2.9 → SEA; Elo rating gap (with home edge) +2.3 → DAL |
 | Recent form | 0.72 | 51% | Points allowed, last 5 games -20 → SEA; Points scored, last 5 games -19 → DAL |
 | Beating the line | 0.00 | 48% | Covered the spread, last 8 games +0.19 → DAL |
 | Head to head | 0.00 | 48% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head totals vs line, last 5 meetings +5.1 → DAL |
