@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Mon Dec 7, 1:25 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Mon Dec 7, 2:23 AM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -10,7 +10,7 @@ Low confidence: within 3% of the market.
 
 | Expert | Trust | Chance SEA wins | Why |
 |---|---:|---:|---|
-| Power ratings | 0.00 | 74% | Elo rating gap (with home edge) +2.3 → SEA; Elo margin minus the spread +2.9 → DAL |
+| Power ratings | 0.00 | 73% | Elo rating gap (with home edge) +2.3 → SEA; Elo margin minus the spread +2.9 → DAL |
 | Recent form | 0.58 | 74% | Win rate, last 5 games +0.20 → SEA; Points allowed, last 5 games -20 → SEA |
 | Beating the line | 0.00 | 72% | Covered the spread, last 8 games +0.19 → DAL |
 | Head to head | 0.00 | 70% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head margin, last 5 meetings +3.8 → SEA |
