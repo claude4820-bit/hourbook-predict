@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-07T01:34:51Z",
+ "generated": "2026-12-07T02:32:58Z",
  "games": [
   {
    "id": "2026_13_CIN_CLE",
@@ -820,7 +820,7 @@
    "kickoff": "2026-12-08T01:15:00Z",
    "home": "SEA",
    "away": "DAL",
-   "made_at": "2026-12-07T01:34:51Z",
+   "made_at": "2026-12-07T02:32:58Z",
    "frozen": false,
    "journal": "journal/2026/week-13/DAL-at-SEA.md",
    "moves": {
@@ -834,35 +834,35 @@
    "experts": [
     {
      "label": "Recent form",
-     "p": 0.7511,
+     "p": 0.7512,
      "trust": 0.5824,
      "why": "Win rate, last 5 games +0.20 \u2192 SEA; Points allowed, last 5 games -20 \u2192 SEA"
     },
     {
      "label": "Everything model",
-     "p": 0.7474,
+     "p": 0.7475,
      "trust": 0.4866,
      "why": "Win rate, last 5 games +0.20 \u2192 SEA; Point margin this season +2.1 \u2192 DAL"
     },
     {
      "label": "Rest and schedule",
-     "p": 0.7642,
+     "p": 0.7643,
      "trust": 0.0,
      "why": "Night game +1.0 \u2192 SEA"
     },
     {
      "label": "Venue and travel",
-     "p": 0.7605,
+     "p": 0.7611,
      "trust": 0.0,
      "why": "Time zones traveled (away minus home) +2.0 \u2192 DAL"
     }
    ],
    "moneyline": {
-    "p": 0.7502,
+    "p": 0.7504,
     "pick": "SEA",
     "flag": "low",
     "line": 7.0,
-    "market": 0.7373,
+    "market": 0.7375,
     "kalshi": 0.735,
     "lean": "SEA"
    },
@@ -873,7 +873,7 @@
     "line": 7.0
    },
    "totals": {
-    "p": 0.467,
+    "p": 0.4351,
     "pick": "under 51.5",
     "flag": "confident",
     "line": 51.5
