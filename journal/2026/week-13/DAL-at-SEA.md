@@ -1,6 +1,6 @@
 # DAL at SEA, 2026 week 13
 
-Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Mon Dec 7, 11:07 AM ET, first Thu Dec 3, 4:18 AM ET.
+Kickoff Mon Dec 7, 8:15 PM ET. Calls update until kickoff. Last call Mon Dec 7, 12:06 PM ET, first Thu Dec 3, 4:18 AM ET.
 
 ## Who wins
 
@@ -16,10 +16,10 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 68% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head margin, last 5 meetings +3.8 → SEA |
 | Rest and schedule | 0.00 | 73% | Night game +1.0 → SEA; Late in the season (week 13+) +1.0 → SEA |
 | Venue and travel | 0.00 | 73% | Time zones traveled (away minus home) +2.0 → DAL |
-| Weather | 0.00 | 69% | Wind (mph) +14 → DAL |
+| Weather | 0.00 | 69% | Wind (mph) +13 → DAL |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
-| Quarterbacks and coaches | 0.00 | 71% | nothing stands out, stays near the market |
-| Everything model | 0.49 | 72% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
+| Quarterbacks and coaches | 0.00 | 70% | nothing stands out, stays near the market |
+| Everything model | 0.49 | 71% | Win rate, last 5 games +0.20 → SEA; Point margin this season +2.1 → DAL |
 | Kalshi price | 0.00 | 70% | Kalshi has the home team at 70% |
 | Line movement | 0.00 | 69% | Line moved from 72% to 70% for the home team |
 
@@ -37,7 +37,7 @@ Low confidence: within 3% of the market.
 | Head to head | 0.00 | 48% | Head-to-head covers, last 5 meetings +0.50 → DAL; Head-to-head totals vs line, last 5 meetings +5.1 → DAL |
 | Rest and schedule | 0.00 | 54% | Night game +1.0 → SEA; Late in the season (week 13+) +1.0 → SEA |
 | Venue and travel | 0.00 | 52% | Time zones traveled (away minus home) +2.0 → DAL |
-| Weather | 0.00 | 48% | Wind (mph) +14 → DAL |
+| Weather | 0.00 | 49% | Wind (mph) +13 → DAL |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.00 | 50% | nothing stands out, stays near the market |
 | Everything model | 0.00 | 50% | Head-to-head margin, last 5 meetings +3.8 → SEA; Point margin this season +2.1 → DAL |
@@ -45,12 +45,12 @@ Low confidence: within 3% of the market.
 ## Over or under
 
 Line: 51.5 points, a coin flip by design.
-Weather and injuries model: over 46%, pick **under 51.5**. First call was 47%.
+Weather and injuries model: over 47%, pick **under 51.5**. First call was 47%.
 Confident: the weather and injuries model is at least 3% away from the line.
 
 | Expert | Trust | Chance over | Why |
 |---|---:|---:|---|
-| Weather and injuries model (makes the call) | 1.00 | 46% | Weather 48 F, wind 14 mph → under; Scoring ratings expect 53 recently and 54 over the longer run, against a line of 51.5 → under |
+| Weather and injuries model (makes the call) | 1.00 | 47% | Weather 48 F, wind 13 mph → under; Scoring ratings expect 53 recently and 54 over the longer run, against a line of 51.5 → under |
 | Weather, injuries and starting QB (trial) | 0.00 | 47% | Starting QBs: DAL: Dak Prescott expected to start; SEA: Sam Darnold expected to start |
 | Brain (the old way, for the record) | 0.00 | 44% | the blend of the experts below |
 | Recent form | 0.36 | 47% | Points allowed, last 5 games -20 → under; Points scored, last 5 games -19 → under |
@@ -58,10 +58,10 @@ Confident: the weather and injuries model is at least 3% away from the line.
 | Head to head | 0.00 | 51% | Head-to-head covers, last 5 meetings +0.50 → over; Head-to-head wins, last 5 meetings +0.10 → under |
 | Rest and schedule | 0.00 | 46% | Night game +1.0 → under; Rest days (home minus away) -3.0 → under |
 | Venue and travel | 0.00 | 54% | Time zones traveled (away minus home) +2.0 → over |
-| Weather | 0.12 | 45% | Wind (mph) +14 → under |
+| Weather | 0.12 | 46% | Wind (mph) +13 → under |
 | Referee | | quiet | Speaks once the referee is known (usually the week of the game). |
 | Quarterbacks and coaches | 0.49 | 51% | nothing stands out, stays near the market |
-| Everything model | 0.55 | 41% | Wind (mph) +14 → under |
+| Everything model | 0.55 | 42% | Wind (mph) +13 → under |
 
 Trust is the weight the brain gives each expert, learned from how its past calls did against the market. The full scoreboard is in reports/REVIEW.md.
 
