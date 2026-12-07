@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-07T03:31:04Z",
+ "generated": "2026-12-07T03:47:06Z",
  "games": [
   {
    "id": "2026_13_CIN_CLE",
@@ -820,7 +820,7 @@
    "kickoff": "2026-12-08T01:15:00Z",
    "home": "SEA",
    "away": "DAL",
-   "made_at": "2026-12-07T03:31:04Z",
+   "made_at": "2026-12-07T03:47:06Z",
    "frozen": false,
    "journal": "journal/2026/week-13/DAL-at-SEA.md",
    "moves": {
