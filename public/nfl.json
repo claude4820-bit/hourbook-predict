@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-08T00:51:14Z",
+ "generated": "2026-12-08T01:49:06Z",
  "games": [
   {
    "id": "2026_13_CIN_CLE",
@@ -824,7 +824,7 @@
    "home": "SEA",
    "away": "DAL",
    "made_at": "2026-12-08T00:51:14Z",
-   "frozen": false,
+   "frozen": true,
    "journal": "journal/2026/week-13/DAL-at-SEA.md",
    "moves": {
     "line_first": 0.7182,
@@ -1108,7 +1108,8 @@
   "MIA @ DEN",
   "CAR @ MIN",
   "BUF @ NE",
-  "HOU @ PIT"
+  "HOU @ PIT",
+  "DAL @ SEA"
  ],
  "unreadable": []
 }
