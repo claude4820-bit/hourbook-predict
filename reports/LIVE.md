@@ -1,6 +1,6 @@
 # Live record
 
-Built 2026-12-07T23:53:05Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
+Built 2026-12-08T00:51:14Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
 
 ## Calls waiting for a result
 
@@ -8,7 +8,7 @@ The latest call for each game, saved before kickoff and frozen at kickoff. Bold 
 
 | Game | Kickoff | Who wins | Spread | Over/under | First call |
 |---|---|---|---|---|---|
-| DAL at SEA | Mon Dec 7, 8:15 PM | SEA (71%) | SEA -6 (50%) | **under 51.5 (57%)** | Thu Dec 3, 4:18 AM |
+| DAL at SEA | Mon Dec 7, 8:15 PM | SEA (71%) | SEA -6 (50%) | **under 51.5 (54%)** | Thu Dec 3, 4:18 AM |
 
 ## Who wins
 
