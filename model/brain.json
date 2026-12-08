@@ -1,14 +1,14 @@
 {
- "data_through": "2026-12-06",
+ "data_through": "2026-12-07",
  "experts_version": "050514bb02",
  "variables_version": "f843dc1d4d",
  "selected": "4a585deefc",
  "weather_archive": 32,
- "built": "2026-12-06T21:42:26Z",
+ "built": "2026-12-08T04:44:30Z",
  "weights": {
   "moneyline": {
    "ratings": 0.0,
-   "form": 0.5824,
+   "form": 0.5659,
    "vs_line": 0.0,
    "scoring": 0.0,
    "h2h": 0.0,
@@ -17,13 +17,13 @@
    "weather": 0.0,
    "referee": 0.0,
    "qb": 0.0,
-   "all_in": 0.4866,
+   "all_in": 0.4643,
    "kalshi": 0.0,
    "line_move": 0.0
   },
   "spread": {
    "ratings": 0.0,
-   "form": 0.7207,
+   "form": 0.7112,
    "vs_line": 0.0,
    "scoring": 0.0,
    "h2h": 0.0,
@@ -31,23 +31,23 @@
    "venue": 0.0,
    "weather": 0.0,
    "referee": 0.0,
-   "qb": 0.0,
+   "qb": 0.3368,
    "all_in": 0.0,
    "kalshi": 0.0,
    "line_move": 0.0
   },
   "totals": {
    "ratings": 0.0,
-   "form": 0.3578,
+   "form": 0.3838,
    "vs_line": 0.0,
    "scoring": 0.0,
    "h2h": 0.0,
    "schedule": 0.0,
    "venue": 0.0,
-   "weather": 0.1229,
+   "weather": 0.1353,
    "referee": 0.0,
-   "qb": 0.4949,
-   "all_in": 0.552,
+   "qb": 0.456,
+   "all_in": 0.5901,
    "kalshi": 0.0,
    "line_move": 0.0
   }
@@ -58,7 +58,8 @@
    "all_in"
   ],
   "spread": [
-   "form"
+   "form",
+   "qb"
   ],
   "totals": [
    "form",
