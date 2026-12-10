@@ -1,6 +1,6 @@
 # Live record
 
-Built 2026-12-10T08:06:56Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
+Built 2026-12-10T09:04:39Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
 
 ## Who wins
 
