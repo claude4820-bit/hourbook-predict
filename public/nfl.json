@@ -1,75 +1,8 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-10T01:19:32Z",
+ "generated": "2026-12-10T02:18:08Z",
  "games": [
-  {
-   "id": "2026_13_HOU_PIT",
-   "espn": "401873107",
-   "kickoff": "2026-12-07T01:20:00Z",
-   "home": "PIT",
-   "away": "HOU",
-   "made_at": "2026-12-07T00:36:35Z",
-   "frozen": true,
-   "journal": "journal/2026/week-13/HOU-at-PIT.md",
-   "moves": {
-    "line_first": 0.4474,
-    "line_now": 0.4573,
-    "since": "2026-12-03T02:12:14Z",
-    "kalshi_first": 0.445,
-    "kalshi_now": 0.4604,
-    "kalshi_since": "2026-12-03T03:07:37Z"
-   },
-   "experts": [
-    {
-     "label": "Everything model",
-     "p": 0.4581,
-     "trust": 0.4866,
-     "why": "nothing stands out, stays near the market"
-    },
-    {
-     "label": "Recent form",
-     "p": 0.4576,
-     "trust": 0.5824,
-     "why": "Points allowed, last 5 games -4.8 \u2192 PIT; Point margin, last 8 games -2.4 \u2192 HOU"
-    },
-    {
-     "label": "Weather",
-     "p": 0.5114,
-     "trust": 0.0,
-     "why": "Rain during the game (mm) +2.7 \u2192 PIT; Wind (mph) +19 \u2192 HOU"
-    },
-    {
-     "label": "Rest and schedule",
-     "p": 0.4904,
-     "trust": 0.0,
-     "why": "Night game +1.0 \u2192 PIT"
-    }
-   ],
-   "moneyline": {
-    "p": 0.4579,
-    "pick": "HOU",
-    "flag": "low",
-    "line": -2.5,
-    "market": 0.4573,
-    "kalshi": 0.4604,
-    "result": "miss"
-   },
-   "spread": {
-    "p": 0.4993,
-    "pick": "HOU -2.5",
-    "flag": "low",
-    "line": -2.5,
-    "result": "miss"
-   },
-   "totals": {
-    "p": 0.4489,
-    "pick": "under 36.5",
-    "flag": "confident",
-    "line": 36.5,
-    "result": "hit"
-   }
-  },
   {
    "id": "2026_13_DAL_SEA",
    "espn": "401873108",
