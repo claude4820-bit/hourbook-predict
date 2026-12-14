@@ -1,6 +1,6 @@
 # Live record
 
-Built 2026-12-13T23:20:55Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
+Built 2026-12-14T00:19:06Z. Only calls logged before kickoff count, scored once the game is played. *vs market* is the log loss saved per game against the market, times 100 (above 0 is better). *Closing line* is how the line moved between our first call and kickoff: a line that keeps moving toward our calls is the quickest sign of a real edge.
 
 ## Who wins
 
@@ -25,4 +25,4 @@ Closing line: moved toward our first call 8 times, against it 3, average +0.79 p
 
 ## Starting-QB guess
 
-48 team-games checked: 7 new starters, 6 flagged, 6 of the flags right.
+50 team-games checked: 7 new starters, 6 flagged, 6 of the flags right.

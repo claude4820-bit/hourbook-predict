@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-13T23:20:55Z",
+ "generated": "2026-12-14T00:19:06Z",
  "games": [],
  "record": {
   "scored": 42,
@@ -187,7 +187,7 @@
    }
   },
   "starters": {
-   "checked": 48,
+   "checked": 50,
    "changes": 7,
    "flagged": 6,
    "right": 6
@@ -210,8 +210,8 @@
    "hit": 0.4961
   },
   "totals": {
-   "n": 1051,
-   "hit": 0.529,
+   "n": 1052,
+   "hit": 0.5295,
    "by": "weather_injuries"
   }
  },
