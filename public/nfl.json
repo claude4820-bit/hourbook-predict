@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-15T03:26:57Z",
+ "generated": "2026-12-15T04:25:06Z",
  "games": [],
  "record": {
   "scored": 42,
@@ -187,7 +187,7 @@
    }
   },
   "starters": {
-   "checked": 56,
+   "checked": 58,
    "changes": 7,
    "flagged": 6,
    "right": 6
@@ -196,22 +196,22 @@
  "backtest": {
   "from": 2023,
   "moneyline": {
-   "n": 1054,
-   "brain_acc": 0.6841,
-   "market_acc": 0.6774,
-   "vs_market": 0.112,
+   "n": 1061,
+   "brain_acc": 0.6843,
+   "market_acc": 0.6777,
+   "vs_market": 0.119,
    "confident": {
-    "n": 65,
-    "won": 38
+    "n": 66,
+    "won": 39
    }
   },
   "spread": {
-   "n": 1030,
-   "hit": 0.4961
+   "n": 1037,
+   "hit": 0.4947
   },
   "totals": {
-   "n": 1055,
-   "hit": 0.5299,
+   "n": 1056,
+   "hit": 0.5303,
    "by": "weather_injuries"
   }
  },
