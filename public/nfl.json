@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-20T22:10:33Z",
+ "generated": "2026-12-20T23:08:41Z",
  "games": [],
  "record": {
   "scored": 42,
@@ -211,7 +211,7 @@
   },
   "totals": {
    "n": 1067,
-   "hit": 0.5305,
+   "hit": 0.5295,
    "by": "weather_injuries"
   }
  },
