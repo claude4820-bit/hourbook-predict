@@ -1,6 +1,6 @@
 # Backtest: Hourbook football model
 
-Data through 2026-12-25. Variables version `f843dc1d4d` (64 variables in hbpredict/variables.py). Generated 2026-12-26T23:58:48Z.
+Data through 2026-12-26. Variables version `f843dc1d4d` (64 variables in hbpredict/variables.py). Generated 2026-12-27T06:27:39Z.
 
 How it was tested: variables were chosen on the 2015-2022 seasons only. Then, from 2023 week 1 to 2026 week 16, the model was refit every week on games played before that week and predicted that week's games. Nothing from the test weeks was used to build it.
 
@@ -8,14 +8,14 @@ How it was tested: variables were chosen on the 2015-2022 seasons only. Then, fr
 
 | Model | Games | Picked winner | Brier (lower is better) | Log loss (lower is better) |
 |---|---|---|---|---|
-| AI (line + kept variables) | 1080 | 68.1% | 0.2096 | 0.6064 |
-| Betting line alone | 1080 | 68.1% | 0.2103 | 0.6082 |
-| Betting line, recalibrated | 1080 | 67.9% | 0.2103 | 0.6080 |
-| Elo ratings alone | 1080 | 64.5% | 0.2202 | 0.6301 |
-| AI without the line | 1080 | 64.1% | 0.2199 | 0.6292 |
-| Always the home team | 1080 | 53.9% | 0.2493 | 0.6917 |
+| AI (line + kept variables) | 1082 | 68.0% | 0.2097 | 0.6066 |
+| Betting line alone | 1082 | 68.0% | 0.2105 | 0.6085 |
+| Betting line, recalibrated | 1082 | 67.8% | 0.2104 | 0.6083 |
+| Elo ratings alone | 1082 | 64.5% | 0.2205 | 0.6306 |
+| AI without the line | 1082 | 64.0% | 0.2201 | 0.6297 |
+| Always the home team | 1082 | 53.8% | 0.2494 | 0.6919 |
 
-AI vs the line: saves 0.0019 log loss per game (90% range -0.0008 to 0.0044; better in 87% of resampled seasons).
+AI vs the line: saves 0.0019 log loss per game (90% range -0.0007 to 0.0044; better in 88% of resampled seasons).
 
 Kept variables: Betting line (home win chance, de-vigged), Point margin this season, Win rate, last 5 games
 
@@ -26,7 +26,7 @@ How sure vs how often right (AI):
 | 50-55% | 149 | 52.8% | 59.1% |
 | 55-60% | 179 | 57.7% | 56.4% |
 | 60-70% | 356 | 64.5% | 68.8% |
-| 70-100% | 396 | 78.3% | 76.0% |
+| 70-100% | 398 | 78.3% | 75.9% |
 
 ## Spread, totals and team-total props
 
@@ -34,14 +34,14 @@ These are close to coin flips by design. Breaking even needs 52.4% at the usual 
 
 | Bet | Kept variables | All picks | Picks at 55%+ | Picks at 60%+ |
 |---|---|---|---|---|
-| Spread (cover) | Point margin this season, Head-to-head margin, last 5 meetings | 524-533 (49.6%) | 17-18 (48.6%) | – |
-| Total points (over/under) | Wind (mph), Indoors (dome or closed roof), Windy (15 mph or more) | 590-486 (54.8%) | 143-112 (56.1%) | 19-8 (70.4%) |
-| Team total points (prop) | Wind (mph), Opponent has a new starting QB | 1141-1001 (53.3%) | 87-87 (50.0%) | 3-0 (100.0%) |
+| Spread (cover) | Point margin this season, Head-to-head margin, last 5 meetings | 525-534 (49.6%) | 17-18 (48.6%) | – |
+| Total points (over/under) | Wind (mph), Indoors (dome or closed roof), Windy (15 mph or more) | 592-486 (54.9%) | 143-112 (56.1%) | 19-8 (70.4%) |
+| Team total points (prop) | Wind (mph), Opponent has a new starting QB | 1143-1003 (53.3%) | 87-87 (50.0%) | 3-0 (100.0%) |
 
 ## Parlays (each week, the AI's most confident moneyline picks)
 
-- 2 legs: hit 53 of 79 weeks. The AI expected 53.2, the line expected 51.6.
-- 3 legs: hit 42 of 76 weeks. The AI expected 40.2, the line expected 38.3.
+- 2 legs: hit 52 of 79 weeks. The AI expected 53.3, the line expected 51.7.
+- 3 legs: hit 41 of 76 weeks. The AI expected 40.4, the line expected 38.5.
 
 ## Which variables helped (moneyline, added one at a time to the line)
 
