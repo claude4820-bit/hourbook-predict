@@ -1,14 +1,14 @@
 {
- "data_through": "2026-12-27",
+ "data_through": "2026-12-28",
  "experts_version": "050514bb02",
  "variables_version": "f843dc1d4d",
  "selected": "4a585deefc",
  "weather_archive": 33,
- "built": "2026-12-28T00:12:48Z",
+ "built": "2026-12-29T13:00:30Z",
  "weights": {
   "moneyline": {
    "ratings": 0.0,
-   "form": 0.5609,
+   "form": 0.5615,
    "vs_line": 0.0,
    "scoring": 0.0,
    "h2h": 0.0,
@@ -17,13 +17,13 @@
    "weather": 0.0,
    "referee": 0.0,
    "qb": 0.0,
-   "all_in": 0.4371,
-   "kalshi": 0.0285,
+   "all_in": 0.4171,
+   "kalshi": 0.0,
    "line_move": 0.0
   },
   "spread": {
    "ratings": 0.0,
-   "form": 0.634,
+   "form": 0.6282,
    "vs_line": 0.0,
    "scoring": 0.0,
    "h2h": 0.0,
@@ -38,16 +38,16 @@
   },
   "totals": {
    "ratings": 0.0,
-   "form": 0.2812,
+   "form": 0.2784,
    "vs_line": 0.0,
    "scoring": 0.0,
    "h2h": 0.0,
    "schedule": 0.0,
    "venue": 0.0,
-   "weather": 0.1547,
+   "weather": 0.1613,
    "referee": 0.0,
-   "qb": 0.5084,
-   "all_in": 0.6104,
+   "qb": 0.5016,
+   "all_in": 0.6057,
    "kalshi": 0.0,
    "line_move": 0.0
   }
