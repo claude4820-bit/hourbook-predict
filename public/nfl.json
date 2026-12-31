@@ -1,7 +1,7 @@
 {
  "v": 2,
  "league": "nfl",
- "generated": "2026-12-31T09:49:25Z",
+ "generated": "2026-12-31T18:05:27Z",
  "games": [],
  "record": {
   "scored": 42,
@@ -219,7 +219,6 @@
   "KC @ LA",
   "DET @ ATL",
   "JAX @ CHI",
-  "CIN @ CLE",
   "GB @ NO",
   "SF @ NYG",
   "LAC @ TB",
