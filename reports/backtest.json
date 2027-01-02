@@ -400,8 +400,8 @@
       "2026": {
        "n": 241,
        "acc": 0.61,
-       "brier": 0.242,
-       "logloss": 0.677
+       "brier": 0.2419,
+       "logloss": 0.6769
       }
      }
     },
@@ -441,15 +441,15 @@
    "ai_bands": [
     {
      "band": "50-55%",
-     "n": 832,
+     "n": 833,
      "expected": 0.519,
-     "hit": 0.536
+     "hit": 0.535
     },
     {
      "band": "55-60%",
-     "n": 230,
+     "n": 229,
      "expected": 0.57,
-     "hit": 0.552
+     "hit": 0.555
     },
     {
      "band": "60-70%",
@@ -465,10 +465,10 @@
     "hit": 0.5436
    },
    "ai_picks_55": {
-    "n": 257,
+    "n": 256,
     "won": 146,
-    "lost": 111,
-    "hit": 0.5681
+    "lost": 110,
+    "hit": 0.5703
    },
    "ai_picks_60": {
     "n": 27,
@@ -515,7 +515,7 @@
       "2026": {
        "n": 477,
        "acc": 0.5618,
-       "brier": 0.2485,
+       "brier": 0.2484,
        "logloss": 0.69
       }
      }
@@ -618,7 +618,7 @@
   "hourbook_-140": 0.5833
  },
  "meta": {
-  "generated": "2027-01-02T00:04:19Z",
+  "generated": "2027-01-02T07:00:17Z",
   "variables_version": "f843dc1d4d",
   "data_through": "2026-12-31",
   "train_from": 2010,
@@ -629,7 +629,7 @@
   "test_from": 2023,
   "test_through": "2026 week 17",
   "variables_total": 64,
-  "weather_archive": 3322
+  "weather_archive": 3323
  },
  "screens": {
   "moneyline": {
