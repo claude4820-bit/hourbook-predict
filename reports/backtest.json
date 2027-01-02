@@ -375,9 +375,9 @@
    "models": {
     "ai": {
      "n": 1089,
-     "acc": 0.5445,
+     "acc": 0.5436,
      "brier": 0.2476,
-     "logloss": 0.6883,
+     "logloss": 0.6884,
      "by_season": {
       "2023": {
        "n": 281,
@@ -399,9 +399,9 @@
       },
       "2026": {
        "n": 241,
-       "acc": 0.6141,
-       "brier": 0.2417,
-       "logloss": 0.6764
+       "acc": 0.61,
+       "brier": 0.242,
+       "logloss": 0.677
       }
      }
     },
@@ -443,26 +443,26 @@
      "band": "50-55%",
      "n": 832,
      "expected": 0.519,
-     "hit": 0.537
+     "hit": 0.536
     },
     {
      "band": "55-60%",
-     "n": 229,
+     "n": 230,
      "expected": 0.57,
-     "hit": 0.55
+     "hit": 0.552
     },
     {
      "band": "60-70%",
-     "n": 28,
+     "n": 27,
      "expected": 0.61,
-     "hit": 0.714
+     "hit": 0.704
     }
    ],
    "ai_picks": {
     "n": 1089,
-    "won": 593,
-    "lost": 496,
-    "hit": 0.5445
+    "won": 592,
+    "lost": 497,
+    "hit": 0.5436
    },
    "ai_picks_55": {
     "n": 257,
@@ -471,10 +471,10 @@
     "hit": 0.5681
    },
    "ai_picks_60": {
-    "n": 28,
-    "won": 20,
+    "n": 27,
+    "won": 19,
     "lost": 8,
-    "hit": 0.7143
+    "hit": 0.7037
    }
   },
   "props": {
@@ -490,9 +490,9 @@
    "models": {
     "ai": {
      "n": 2168,
-     "acc": 0.5318,
+     "acc": 0.5309,
      "brier": 0.2496,
-     "logloss": 0.6923,
+     "logloss": 0.6924,
      "by_season": {
       "2023": {
        "n": 560,
@@ -514,9 +514,9 @@
       },
       "2026": {
        "n": 477,
-       "acc": 0.566,
-       "brier": 0.2483,
-       "logloss": 0.6898
+       "acc": 0.5618,
+       "brier": 0.2485,
+       "logloss": 0.69
       }
      }
     },
@@ -558,7 +558,7 @@
      "band": "50-55%",
      "n": 1996,
      "expected": 0.52,
-     "hit": 0.535
+     "hit": 0.534
     },
     {
      "band": "55-60%",
@@ -575,9 +575,9 @@
    ],
    "ai_picks": {
     "n": 2168,
-    "won": 1153,
-    "lost": 1015,
-    "hit": 0.5318
+    "won": 1151,
+    "lost": 1017,
+    "hit": 0.5309
    },
    "ai_picks_55": {
     "n": 172,
@@ -618,7 +618,7 @@
   "hourbook_-140": 0.5833
  },
  "meta": {
-  "generated": "2027-01-01T07:34:08Z",
+  "generated": "2027-01-02T00:04:19Z",
   "variables_version": "f843dc1d4d",
   "data_through": "2026-12-31",
   "train_from": 2010,
@@ -629,7 +629,7 @@
   "test_from": 2023,
   "test_through": "2026 week 17",
   "variables_total": 64,
-  "weather_archive": 3320
+  "weather_archive": 3322
  },
  "screens": {
   "moneyline": {
